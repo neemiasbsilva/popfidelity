@@ -1,0 +1,29 @@
+[workspace]
+resolver = "3"
+members = ["crates/popfidelity", "crates/popfidelity-py"]
+exclude = ["r"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+repository = "https://github.com/CriticalMaking/popfidelity"
+homepage = "https://criticalmaking.github.io/popfidelity/"
+authors = ["Neemias B. da Silva <neemiasbsilva@gmail.com>"]
+
+[workspace.dependencies]
+popfidelity = { path = "crates/popfidelity", version = "0.1.0" }
+
+[workspace.lints.rust]
+unused_qualifications = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+needless_range_loop = "allow"
+too_many_arguments = "allow"
+type_complexity = "allow"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
