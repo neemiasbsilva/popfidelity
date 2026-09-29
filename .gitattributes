@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.parquet binary
+*.feather binary
+*.xz binary
+*.gz binary
+*.png binary
+*.pdf binary
