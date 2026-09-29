@@ -1,0 +1,57 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-yaml
+      - id: check-toml
+      - id: check-json
+      - id: end-of-file-fixer
+        exclude: ^(r/man/|r/R/extendr-wrappers\.R$)
+      - id: trailing-whitespace
+        exclude: ^(r/man/|LICENSE$)
+      - id: mixed-line-ending
+        args: [--fix=lf]
+      - id: check-added-large-files
+        args: [--maxkb=1024]
+      - id: detect-private-key
+  - repo: local
+    hooks:
+      - id: ruff-format
+        name: ruff format
+        entry: uv run --no-sync ruff format
+        language: system
+        types_or: [python, pyi]
+      - id: ruff-check
+        name: ruff check
+        entry: uv run --no-sync ruff check --fix
+        language: system
+        types_or: [python, pyi]
+      - id: mypy
+        name: mypy strict
+        entry: uv run --no-sync mypy
+        language: system
+        types_or: [python, pyi]
+        pass_filenames: false
+      - id: check-style
+        name: no comments, short public docstrings
+        entry: uv run --no-sync python scripts/check_style.py
+        language: system
+        pass_filenames: false
+      - id: r-sync
+        name: R package copies match their sources
+        entry: scripts/r_sync.sh --check
+        language: system
+        pass_filenames: false
+        files: ^(crates/popfidelity/|examples/toy/|r/src/rust/core/|r/inst/extdata/)
+      - id: cargo-fmt
+        name: cargo fmt
+        entry: cargo fmt --all --check
+        language: system
+        types: [rust]
+        pass_filenames: false
+      - id: cargo-clippy
+        name: cargo clippy
+        entry: cargo clippy --workspace --all-targets -- -D warnings
+        language: system
+        types: [rust]
+        pass_filenames: false
