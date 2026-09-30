@@ -1,0 +1,54 @@
+schema_version: 1
+questions:
+  - id: d_happy
+    label: Happiness
+    text: "Taking all things together, how happy are you? Are you {options}?"
+    options:
+      - Very happy
+      - Quite happy
+      - Not very happy
+      - Not at all happy
+  - id: d_religiousp
+    label: Religion
+    text: >-
+      Apart from weddings, funerals and christenings, about how often do you attend
+      religious services these days? Is it {options}?
+    options:
+      - More than once a week
+      - Once a week
+      - Once a month
+      - Only on special holy days
+      - Once a year
+      - Less often
+      - Never, practically never
+  - id: d_trust
+    label: Trust
+    text: >-
+      Generally speaking, would you say that most people can be trusted or that you need
+      to be very careful in dealing with people? Is it {options}?
+    options:
+      - Most people can be trusted
+      - Need to be very careful
+  - id: d_polpos
+    label: Politics
+    answer_style: plain
+    answer_suffix: " "
+    text: >-
+      In political matters, people talk of "the left" and "the right." How would you
+      place your views on a scale of 1 to 10, where 1 is left and 10 is right, generally
+      speaking?
+    ntp_text: >-
+      In political matters, people talk of "the left" and "the right." How would you
+      place your views on a scale of 0 to 9, where 0 is left and 9 is right, generally
+      speaking?
+    options:
+      - {label: "1", token: "0"}
+      - {label: "2", token: "1"}
+      - {label: "3", token: "2"}
+      - {label: "4", token: "3"}
+      - {label: "5", token: "4"}
+      - {label: "6", token: "5"}
+      - {label: "7", token: "6"}
+      - {label: "8", token: "7"}
+      - {label: "9", token: "8"}
+      - {label: "10", token: "9"}
