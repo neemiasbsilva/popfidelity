@@ -1,0 +1,29 @@
+[package]
+name = "popfidelityr"
+version = "0.1.0"
+authors = ["Neemias B. da Silva <neemiasbsilva@gmail.com>"]
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+crate-type = ["rlib", "staticlib"]
+name = "popfidelityr"
+
+[[bin]]
+name = "document"
+path = "document.rs"
+
+[dependencies]
+extendr-api = "0.9"
+popfidelity = { path = "./core" }
+
+[profile.release]
+codegen-units = 1
+lto = true
+
+[lints.clippy]
+too_many_arguments = "allow"
+
+[workspace]
