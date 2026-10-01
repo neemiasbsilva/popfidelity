@@ -1,0 +1,120 @@
+---
+title: "Population fidelity in R"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Population fidelity in R}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
+```
+
+A language model that answers survey questions can match the average answer of
+a population and still erase the differences between the people in it. The
+Population Fidelity Score (PFS) of da Silva et al. (2026) checks three
+conditions on cells, the subpopulations a survey reports, each with a
+distribution over the answer options:
+
+- **accuracy**: each cell's model distribution is close to the survey's, one
+  minus the mean normalised earth mover's distance (nEMD);
+- **adaptability**: the model's cells differ from one another as much as the
+  survey's do, the ratio of the median pairwise nEMD of the two sides, scored as
+  `min(A, 1/A)`;
+- **structure**: the cells that differ in the survey are the ones that differ in
+  the model, the Spearman correlation of the two pairwise-distance vectors,
+  clipped at zero.
+
+PFS is their geometric mean, so a model fails as soon as one condition fails.
+
+```{r}
+library(popfidelity)
+```
+
+## The paper's toy example
+
+Four cells answer a binary question. Three models have the same accuracy and
+the same centre, and differ in how they spread the cells.
+
+```{r}
+toy <- example_toy()
+toy$survey$shares
+tied <- pfs_variant(round_pairs = 10)
+scores <- do.call(rbind, lapply(c("M1", "M2", "M3"), function(name) {
+  pfs_score(toy$survey, toy[[name]], tied)
+}))
+cbind(model = c("M1", "M2", "M3"), scores[, c("score_accuracy", "score_adaptability", "score_structure", "pfs", "binding_component")])
+```
+
+`M1` compresses the differences between cells, `M2` keeps them and `M3`
+scrambles which cell is which. Rounding the pairwise distances to ten decimals
+restores the exact ties the example is built on.
+
+## Subgroups and paired comparisons
+
+Scores are reported for the pooled population and for every level of every
+demographic family. Facets come from a table with one row per cell, or from a
+YAML spec that reads families off the cell labels.
+
+```{r}
+set.seed(1)
+labels <- sprintf("cell%02d", 1:24)
+draw <- function() {
+  values <- matrix(stats::rgamma(24 * 4, shape = 2), nrow = 24)
+  shares <- values / rowSums(values)
+  dimnames(shares) <- list(labels, c("Never", "Sometimes", "Often", "Always"))
+  shares
+}
+survey <- cells_from_matrix(draw(), question = "habit")
+centre <- colMeans(survey$shares)
+shrunk <- cells_from_matrix(
+  sweep(survey$shares, 2, centre) * 0.4 + matrix(centre, 24, 4, byrow = TRUE, dimnames = dimnames(survey$shares)),
+  question = "habit"
+)
+noisy <- cells_from_matrix(draw(), question = "habit")
+facets <- facets_from_frame(data.frame(
+  cell_id = labels,
+  age = rep(c("18-34", "35-54", "55+"), 8),
+  region = rep(c("North", "South"), each = 12)
+))
+groups <- pfs_score_groups(survey, shrunk, facets)
+groups[, c("group", "level", "n_cells", "score_accuracy", "score_adaptability", "score_structure", "pfs")]
+```
+
+A model shrunk toward the survey centre keeps the arrangement of the cells, so
+its structure stays perfect while its adaptability falls to the shrinkage
+factor. `pfs_compare()` scores a tuned and a base condition on the cells they
+share and adds the changes:
+
+```{r}
+paired <- pfs_compare(survey, shrunk, noisy)
+paired[, c("group", "level", "pfs", "base_pfs", "delta_pfs_vs_base")]
+```
+
+## Other measures
+
+The package also computes the distances and scores of the literature on
+synthetic survey samples. Each measure is catalogued with the paper it comes
+from and the paper that applied it to language models:
+
+```{r}
+registry <- metric_registry()
+head(registry[registry$tier == "1", c("id", "name", "origin", "applied", "r")])
+metric_distance(survey, shrunk, "js_distance")[1:3]
+align_meister(survey, shrunk)
+structure_test(survey, shrunk, permutations = 199)
+```
+
+## Data from files
+
+`read_cells()` reads the long table that the Python package and the
+`popfidelity` command line write, one row per cell and option, and
+`read_records()` reads the raw records of an elicitation run, which
+`aggregate_records()` turns into cells.
+
+```{r}
+questions <- read_questions(example_path("toy", "questions.yaml"))
+survey_cells <- read_cells(example_path("toy", "survey_cells.csv"), questions)
+survey_cells$toy
+```

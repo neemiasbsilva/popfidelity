@@ -1,0 +1,44 @@
+url: https://criticalmaking.github.io/popfidelity/r/
+template:
+  bootstrap: 5
+reference:
+  - title: Population Fidelity
+    contents:
+      - starts_with("pfs_")
+  - title: Cells, questions and facets
+    contents:
+      - starts_with("cells_")
+      - starts_with("facets_")
+      - read_questions
+      - read_facets
+  - title: Reading, writing and aggregating
+    contents:
+      - read_table
+      - write_table
+      - read_cells
+      - write_cells
+      - read_records
+      - starts_with("aggregate_")
+      - retain_cells
+      - report_markdown
+      - plot_components
+  - title: Distances and the measure catalogue
+    contents:
+      - starts_with("metric_")
+      - popfidelity_core_version
+  - title: Alignment scores from the literature
+    contents:
+      - starts_with("align_")
+  - title: Dispersion and structure
+    contents:
+      - starts_with("dispersion_")
+      - starts_with("structure_")
+  - title: Baselines, uncertainty and reliability
+    contents:
+      - starts_with("baseline_")
+      - starts_with("uncertainty_")
+      - starts_with("reliability_")
+  - title: Examples
+    contents:
+      - example_toy
+      - example_path
