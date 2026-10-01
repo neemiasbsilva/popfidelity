@@ -1,0 +1,42 @@
+Package: popfidelity
+Title: Population Fidelity of Language-Model Survey Responses
+Version: 0.1.0
+Authors@R:
+    person("Neemias B.", "da Silva", , "neemiasbsilva@gmail.com", role = c("aut", "cre", "cph"))
+Description: Scores how well the answers of a language model to closed survey
+    questions represent a human population. The Population Fidelity Score
+    combines accuracy, adaptability and structure (da Silva et al., 2026)
+    <doi:10.48550/arXiv.2609.36253> and is reported for the pooled population,
+    for every demographic subgroup and for paired comparisons of a tuned and a
+    base model. The package also computes the distances, alignment scores,
+    dispersion, structure, reliability and uncertainty measures used to compare
+    synthetic and human survey samples, each catalogued with its origin and its
+    application. A 'Rust' core shared with the 'Python' package gives both
+    languages the same numbers.
+License: Apache License (>= 2)
+URL: https://github.com/CriticalMaking/popfidelity,
+    https://criticalmaking.github.io/popfidelity/
+BugReports: https://github.com/CriticalMaking/popfidelity/issues
+Depends:
+    R (>= 4.2)
+Imports:
+    jsonlite,
+    rlang,
+    stats,
+    tibble,
+    tools,
+    utils,
+    yaml
+Suggests:
+    arrow,
+    ggplot2,
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/rextendr/version: 0.5.0
+Config/testthat/edition: 3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+SystemRequirements: Cargo (Rust's package manager), rustc >= 1.85
+Config/roxygen2/version: 8.1.0
