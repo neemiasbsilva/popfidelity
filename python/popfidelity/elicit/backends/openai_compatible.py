@@ -1,0 +1,202 @@
+from __future__ import annotations
+
+import os
+import re
+from typing import Any
+
+from ...questions import Question
+from ..config import BackendConfig
+from .base import Capabilities, NtpResult, option_shares
+
+PRESETS: dict[str, dict[str, Any]] = {
+    "openai": {
+        "base_url": "https://api.openai.com/v1",
+        "api_key_env": "OPENAI_API_KEY",
+        "transport": "chat",
+        "limit_parameter": "max_completion_tokens",
+    },
+    "vllm": {
+        "base_url": "http://localhost:8000/v1",
+        "api_key_env": "VLLM_API_KEY",
+        "transport": "completions",
+    },
+    "ollama": {"base_url": "http://localhost:11434/v1", "api_key_env": None, "transport": "chat"},
+    "llamacpp": {
+        "base_url": "http://localhost:8080/v1",
+        "api_key_env": None,
+        "transport": "completions",
+    },
+    "hf-router": {
+        "base_url": "https://router.huggingface.co/v1",
+        "api_key_env": "HF_TOKEN",
+        "transport": "chat",
+        "max_top_logprobs": 5,
+    },
+    "tgi": {
+        "base_url": "http://localhost:8080/v1",
+        "api_key_env": None,
+        "transport": "chat",
+        "max_top_logprobs": 5,
+    },
+    "openrouter": {
+        "base_url": "https://openrouter.ai/api/v1",
+        "api_key_env": "OPENROUTER_API_KEY",
+        "transport": "chat",
+    },
+    "together": {
+        "base_url": "https://api.together.xyz/v1",
+        "api_key_env": "TOGETHER_API_KEY",
+        "transport": "chat",
+    },
+    "fireworks": {
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "api_key_env": "FIREWORKS_API_KEY",
+        "transport": "chat",
+    },
+    "deepseek": {
+        "base_url": "https://api.deepseek.com",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "transport": "chat",
+    },
+    "gemini-openai": {
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+        "api_key_env": "GEMINI_API_KEY",
+        "transport": "chat",
+    },
+}
+
+OPTIONAL = ("temperature", "seed", "logprobs", "top_logprobs", "reasoning_effort")
+
+UNSUPPORTED = re.compile(
+    r"(unsupported|not supported|does not support|unknown|unrecognized|invalid)", re.IGNORECASE
+)
+
+
+def _unsupported(error: Exception, parameter: str) -> bool:
+    message = str(error)
+    return parameter in message and bool(UNSUPPORTED.search(message))
+
+
+class OpenAICompatibleBackend:
+    """Chat or completions endpoints speaking the OpenAI protocol: OpenAI, vLLM, Ollama, llama.cpp,
+    TGI, routers.
+    """
+
+    def __init__(self, config: BackendConfig, client: Any = None) -> None:
+        preset = PRESETS.get(config.preset or "", {})
+        if config.preset and not preset:
+            raise ValueError(f"unknown preset {config.preset!r}; known: {', '.join(PRESETS)}")
+        self.config = config
+        self.base_url = config.base_url or preset.get("base_url")
+        self.transport = config.transport or preset.get("transport", "chat")
+        self.limit_parameter = str(
+            config.options.get("limit_parameter", preset.get("limit_parameter", "max_tokens"))
+        )
+        self.max_top = int(
+            config.options.get("max_top_logprobs", preset.get("max_top_logprobs", 20))
+        )
+        self.reasoning_effort = config.options.get("reasoning_effort")
+        self.dropped: set[str] = set()
+        if client is None:
+            from openai import OpenAI
+
+            key_name = config.api_key_env or preset.get("api_key_env")
+            key = os.environ.get(key_name, "") if key_name else ""
+            client = OpenAI(
+                base_url=self.base_url,
+                api_key=key or "not-needed",
+                max_retries=int(config.options.get("max_retries", 5)),
+                timeout=float(config.options.get("timeout", 120.0)),
+            )
+        self.client = client
+
+    def capabilities(self) -> Capabilities:
+        """What this endpoint accepted so far."""
+        return Capabilities(
+            logprobs="logprobs" not in self.dropped,
+            max_top_logprobs=self.max_top,
+            seed="seed" not in self.dropped,
+            temperature="temperature" not in self.dropped,
+            transport=self.transport,
+            dropped=tuple(sorted(self.dropped)),
+        )
+
+    def _call(self, **arguments: Any) -> Any:
+        endpoint = (
+            self.client.chat.completions if self.transport == "chat" else self.client.completions
+        )
+        while True:
+            sent = {
+                key: value
+                for key, value in arguments.items()
+                if key not in self.dropped and value is not None
+            }
+            try:
+                return endpoint.create(**sent)
+            except Exception as error:
+                blocked = [name for name in OPTIONAL if name in sent and _unsupported(error, name)]
+                if not blocked:
+                    raise
+                self.dropped.update(blocked)
+
+    def _request(self, prompt: str, **arguments: Any) -> Any:
+        if self.transport == "chat":
+            extra = {"reasoning_effort": self.reasoning_effort} if self.reasoning_effort else {}
+            return self._call(
+                model=self.config.model,
+                messages=[{"role": "user", "content": prompt}],
+                **extra,
+                **arguments,
+            )
+        return self._call(model=self.config.model, prompt=prompt, **arguments)
+
+    def ntp(self, prompt: str, question: Question, *, seed: int | None) -> NtpResult:
+        """Option probabilities from the top log-probabilities of the first generated token."""
+        if "logprobs" in self.dropped:
+            return NtpResult(0.0, None)
+        top = min(self.config.options.get("top_logprobs", 20), self.max_top)
+        limit = {self.limit_parameter: 1}
+        if self.transport == "chat":
+            response = self._request(
+                prompt, logprobs=True, top_logprobs=top, temperature=0.0, seed=seed, **limit
+            )
+            if "logprobs" in self.dropped:
+                return NtpResult(0.0, None)
+            content = getattr(response.choices[0].logprobs, "content", None) or []
+            if not content:
+                return NtpResult(0.0, None)
+            pairs = [(str(entry.token), float(entry.logprob)) for entry in content[0].top_logprobs]
+            return option_shares(pairs, question)
+        response = self._request(prompt, logprobs=top, temperature=0.0, seed=seed, **limit)
+        if "logprobs" in self.dropped:
+            return NtpResult(0.0, None)
+        logprobs = response.choices[0].logprobs
+        tables = getattr(logprobs, "top_logprobs", None) or []
+        if not tables:
+            return NtpResult(0.0, None)
+        return option_shares(
+            [(str(token), float(value)) for token, value in tables[0].items()], question
+        )
+
+    def full_answer(
+        self, prompt: str, *, seed: int | None, temperature: float | None, max_tokens: int
+    ) -> str:
+        """One sampled completion."""
+        limit = {self.limit_parameter: max_tokens}
+        response = self._request(prompt, temperature=temperature, seed=seed, **limit)
+        choice = response.choices[0]
+        if self.transport == "chat":
+            return str(choice.message.content or "")
+        return str(choice.text or "")
+
+    def describe(self) -> dict[str, Any]:
+        """Backend identity for the run manifest; never includes the key."""
+        return {
+            "kind": "openai_compatible",
+            "preset": self.config.preset,
+            "base_url": self.base_url,
+            "model": self.config.model,
+            "transport": self.transport,
+            "limit_parameter": self.limit_parameter,
+            "reasoning_effort": self.reasoning_effort,
+        }
