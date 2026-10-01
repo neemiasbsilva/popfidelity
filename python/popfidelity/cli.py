@@ -1,0 +1,360 @@
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from collections.abc import Sequence
+from dataclasses import replace
+from pathlib import Path
+
+import pandas as pd
+
+from . import _core
+from .aggregate import record_cells, retain, survey_cells
+from .cells import Cells
+from .errors import FidelityError, SpecError
+from .examples import synthetic, toy
+from .facets import Facets, read_facets
+from .io import read_table, write_cells, write_table
+from .metrics import benchmarks, registry
+from .pfs import across_questions, compare, score_cells, score_groups
+from .questions import Question, read_questions
+from .report import markdown
+from .uncertainty import bootstrap
+from .variants import DEFAULT, Variant, variant
+
+USAGE_ERROR = 2
+
+
+def _facets(arguments: argparse.Namespace, labels: Sequence[str]) -> Facets | None:
+    if arguments.facets is None:
+        return None
+    spec = read_facets(arguments.facets)
+    if arguments.facets_table is not None:
+        return spec.from_frame(read_table(arguments.facets_table))
+    if spec.pattern is not None:
+        return spec.from_labels(labels)
+    raise SpecError("the facets spec has no label pattern; pass --facets-table")
+
+
+def _variants(names: Sequence[str] | None) -> list[Variant] | None:
+    if not names:
+        return None
+    if list(names) == ["all"]:
+        from .variants import VARIANTS
+
+        return list(VARIANTS)
+    return [variant(name) for name in names]
+
+
+def _questions(path: Path | None) -> dict[str, Question] | None:
+    return None if path is None else read_questions(path)
+
+
+IDENTITY_COLUMNS = ("source", "model", "mode", "replicate")
+
+
+def _conditions(path: Path) -> list[tuple[dict[str, str], pd.DataFrame]]:
+    frame = read_table(path)
+    keys = [column for column in IDENTITY_COLUMNS if column in frame.columns]
+    if not keys:
+        return [({}, frame)]
+    groups = frame.groupby(keys, sort=True, dropna=False)
+    return [
+        (dict(zip(keys, (str(value) for value in found), strict=True)), block)
+        for found, block in groups
+    ]
+
+
+def _cells(frame: pd.DataFrame, questions: dict[str, Question] | None) -> dict[str, Cells]:
+    names = list(dict.fromkeys(str(value) for value in frame["question"]))
+    return {
+        name: Cells.from_long(
+            frame,
+            question=name,
+            options=None if questions is None or name not in questions else questions[name].labels,
+        )
+        for name in names
+    }
+
+
+def command_score(arguments: argparse.Namespace) -> int:
+    questions = _questions(arguments.questions)
+    survey = _cells(read_table(arguments.survey), questions)
+    chosen = _variants(arguments.variant)
+    if arguments.round_pairs is not None:
+        base_variants = chosen or [DEFAULT]
+        chosen = [replace(item, round_pairs=arguments.round_pairs) for item in base_variants]
+    conditions = [
+        (identity, _cells(frame, questions)) for identity, frame in _conditions(arguments.model)
+    ]
+    out: Path = arguments.out
+    groups: list[pd.DataFrame] = []
+    paired: list[pd.DataFrame] = []
+    cells: list[pd.DataFrame] = []
+    intervals: list[pd.DataFrame] = []
+    base = arguments.base_source
+    for identity, models in conditions:
+        for name, model in models.items():
+            if name not in survey:
+                raise SpecError(f"the survey table has no question {name!r}")
+            reference = survey[name]
+            if arguments.min_valid and model.counts is not None:
+                reference, kept = retain(reference, {"model": model}, min_valid=arguments.min_valid)
+                model = kept["model"]
+            facets = _facets(arguments, reference.labels)
+            labels = {"question": name, **identity}
+            groups.append(score_groups(reference, model, facets, variants=chosen, identity=labels))
+            cells.append(score_cells(reference, model, **labels))
+            if arguments.bootstrap:
+                frame = bootstrap(
+                    reference,
+                    model,
+                    (chosen or [DEFAULT])[0],
+                    draws=arguments.bootstrap,
+                    seed=arguments.seed,
+                )
+                intervals.append(frame.assign(**labels))
+            if base is None or identity.get("source") == base:
+                continue
+            match = {**identity, "source": base}
+            partner = next((found for key, found in conditions if key == match), None)
+            if partner is None or name not in partner:
+                raise SpecError(f"no base condition {match} for question {name!r}")
+            paired.append(
+                compare(reference, model, partner[name], facets, variants=chosen, identity=labels)
+            )
+    table = pd.concat(groups, ignore_index=True)
+    write_table(table, out / "groups.csv")
+    write_table(pd.concat(cells, ignore_index=True), out / "cells.csv")
+    keys = [column for column in table.columns if column in IDENTITY_COLUMNS]
+    keys += ["group", "level", *(["variant"] if "variant" in table.columns else [])]
+    write_table(across_questions(table, keys), out / "overall.csv")
+    written = ["groups.csv", "cells.csv", "overall.csv"]
+    if paired:
+        write_table(pd.concat(paired, ignore_index=True), out / "paired.csv")
+        written.append("paired.csv")
+    if intervals:
+        write_table(pd.concat(intervals, ignore_index=True), out / "bootstrap.csv")
+        written.append("bootstrap.csv")
+    population = table[table["group"].eq("population")]
+    shown = [
+        column
+        for column in (
+            "question",
+            *IDENTITY_COLUMNS,
+            "variant",
+            "pfs",
+            "score_accuracy",
+            "score_adaptability",
+            "score_structure",
+            "score_center",
+            "binding_component",
+        )
+        if column in population.columns
+    ]
+    print(population[shown].to_string(index=False))
+    print(f"wrote {', '.join(written)} to {out}")
+    return 0
+
+
+def command_aggregate_survey(arguments: argparse.Namespace) -> int:
+    questions = read_questions(arguments.questions)
+    people = read_table(arguments.respondents)
+    names = arguments.ask or list(questions)
+    built: list[Cells] = []
+    for name in names:
+        built.append(
+            survey_cells(people, questions[name], cell=arguments.cell, weight=arguments.weight)
+        )
+    write_cells(built, arguments.out, source="survey")
+    print(
+        f"wrote {sum(len(item) for item in built)} cells for {len(built)} questions "
+        f"to {arguments.out}"
+    )
+    return 0
+
+
+def command_aggregate_records(arguments: argparse.Namespace) -> int:
+    from .elicit import profile_ids, read_config
+    from .elicit.records import read_records
+
+    config = read_config(arguments.config)
+    questions = read_questions(config.questions)
+    people = read_table(config.respondents)
+    people = people.assign(profile_id=profile_ids(people, config.context))
+    records = read_records(config.records / config.run)
+    built: list[pd.DataFrame] = []
+    for name in config.ask or tuple(questions):
+        for mode in config.modes:
+            chosen = records[records["question"].eq(name) & records["mode"].eq(mode)]
+            if chosen.empty:
+                continue
+            found = record_cells(
+                records,
+                people,
+                questions[name],
+                mode,
+                cell=config.cell,
+                respondent=config.respondent,
+            )
+            built.append(found.to_long(source=config.run, mode=mode, replicate=config.replicate))
+    if not built:
+        raise SpecError(f"no records under {config.records / config.run}")
+    write_table(pd.concat(built, ignore_index=True), arguments.out)
+    print(f"wrote model cells of run {config.run} to {arguments.out}")
+    return 0
+
+
+def _load_environment() -> None:
+    try:
+        from dotenv import load_dotenv
+    except ImportError:
+        return
+    load_dotenv(Path.cwd() / ".env")
+
+
+def command_elicit(arguments: argparse.Namespace) -> int:
+    from .elicit import read_config, run
+
+    _load_environment()
+    config = read_config(arguments.config)
+    modes = None if arguments.mode == "all" else [arguments.mode]
+    summaries = run(
+        config,
+        limit=arguments.limit,
+        modes=modes,
+        retry_failed=arguments.retry_failed,
+        dry_run=arguments.dry_run,
+        progress=lambda message: print(message, flush=True),
+    )
+    for summary in summaries:
+        print(
+            f"{summary.question}/{summary.mode}: {summary.prompts} prompts, "
+            f"{summary.requested} requested, {summary.ok} ok, {summary.failed} failed"
+            + (f"; {summary.note}" if summary.note else "")
+        )
+    return 0
+
+
+def command_report(arguments: argparse.Namespace) -> int:
+    text = markdown(read_table(arguments.groups), title=arguments.title)
+    if arguments.out is None:
+        print(text)
+    else:
+        arguments.out.parent.mkdir(parents=True, exist_ok=True)
+        arguments.out.write_text(text, encoding="utf-8")
+        print(f"wrote {arguments.out}")
+    return 0
+
+
+def command_fetch_example(arguments: argparse.Namespace) -> int:
+    destination: Path = arguments.dest
+    examples = toy() if arguments.name == "toy" else synthetic(seed=arguments.seed)
+    survey = examples.pop("survey")
+    write_cells([survey], destination / "survey_cells.csv", source="survey")
+    frames = [cells.to_long(source=name) for name, cells in examples.items()]
+    write_table(pd.concat(frames, ignore_index=True), destination / "model_cells.csv")
+    print(f"wrote {destination / 'survey_cells.csv'} and {destination / 'model_cells.csv'}")
+    return 0
+
+
+def command_registry(arguments: argparse.Namespace) -> int:
+    frame = benchmarks() if arguments.benchmarks else registry()
+    if arguments.format == "json":
+        print(json.dumps(frame.to_dict("records"), indent=2, ensure_ascii=False))
+    elif arguments.format == "csv":
+        print(frame.to_csv(index=False), end="")
+    else:
+        columns = ["id", "name", "tier"] if not arguments.benchmarks else ["id", "name", "licence"]
+        print(frame[columns].to_string(index=False))
+    return 0
+
+
+def command_version(arguments: argparse.Namespace) -> int:
+    print(_core.version())
+    return 0
+
+
+def parser() -> argparse.ArgumentParser:
+    root = argparse.ArgumentParser(
+        prog="popfidelity",
+        description=(
+            "Population fidelity of LLM-simulated survey responses (da Silva et al., 2026)."
+        ),
+    )
+    commands = root.add_subparsers(dest="command", required=True)
+
+    scoring = commands.add_parser("score", help="score model cells against survey cells")
+    scoring.add_argument("--survey", type=Path, required=True)
+    scoring.add_argument("--model", type=Path, required=True)
+    scoring.add_argument("--questions", type=Path, default=None)
+    scoring.add_argument("--facets", type=Path, default=None)
+    scoring.add_argument("--facets-table", type=Path, default=None)
+    scoring.add_argument("--base-source", default=None)
+    scoring.add_argument("--variant", nargs="*", default=None)
+    scoring.add_argument("--round-pairs", type=int, default=None)
+    scoring.add_argument("--min-valid", type=int, default=0)
+    scoring.add_argument("--bootstrap", type=int, default=0)
+    scoring.add_argument("--seed", type=int, default=0)
+    scoring.add_argument("--out", type=Path, default=Path("scores"))
+    scoring.set_defaults(handler=command_score)
+
+    aggregation = commands.add_parser("aggregate", help="build cell distributions")
+    targets = aggregation.add_subparsers(dest="target", required=True)
+    from_survey = targets.add_parser("survey", help="from respondent microdata")
+    from_survey.add_argument("--respondents", type=Path, required=True)
+    from_survey.add_argument("--questions", type=Path, required=True)
+    from_survey.add_argument("--cell", default="cell_id")
+    from_survey.add_argument("--weight", default=None)
+    from_survey.add_argument("--ask", nargs="*", default=None)
+    from_survey.add_argument("--out", type=Path, required=True)
+    from_survey.set_defaults(handler=command_aggregate_survey)
+    from_records = targets.add_parser("records", help="from elicited model records")
+    from_records.add_argument("--config", type=Path, required=True)
+    from_records.add_argument("--out", type=Path, required=True)
+    from_records.set_defaults(handler=command_aggregate_records)
+
+    elicitation = commands.add_parser("elicit", help="ask a model the survey questions")
+    elicitation.add_argument("--config", type=Path, required=True)
+    elicitation.add_argument("--limit", type=int, default=None)
+    elicitation.add_argument("--mode", choices=("ntp", "fa", "all"), default="all")
+    elicitation.add_argument("--retry-failed", action="store_true")
+    elicitation.add_argument("--dry-run", action="store_true")
+    elicitation.set_defaults(handler=command_elicit)
+
+    reporting = commands.add_parser("report", help="write a Markdown summary of a groups table")
+    reporting.add_argument("--groups", type=Path, required=True)
+    reporting.add_argument("--title", default="Population fidelity")
+    reporting.add_argument("--out", type=Path, default=None)
+    reporting.set_defaults(handler=command_report)
+
+    fetching = commands.add_parser("fetch-example", help="write a small example dataset")
+    fetching.add_argument("name", choices=("toy", "synthetic"))
+    fetching.add_argument("--dest", type=Path, default=Path("example"))
+    fetching.add_argument("--seed", type=int, default=0)
+    fetching.set_defaults(handler=command_fetch_example)
+
+    listing = commands.add_parser("registry", help="list the catalogued measures")
+    listing.add_argument("--benchmarks", action="store_true")
+    listing.add_argument("--format", choices=("table", "csv", "json"), default="table")
+    listing.set_defaults(handler=command_registry)
+
+    showing = commands.add_parser("version", help="print the library version")
+    showing.set_defaults(handler=command_version)
+    return root
+
+
+def main(argv: Sequence[str] | None = None) -> int:
+    """Entry point of the `popfidelity` and `popfid` commands."""
+    arguments = parser().parse_args(argv)
+    try:
+        status: int = arguments.handler(arguments)
+    except (SpecError, FidelityError, FileNotFoundError, KeyError) as error:
+        print(f"popfidelity: {error}", file=sys.stderr)
+        return USAGE_ERROR
+    return status
+
+
+if __name__ == "__main__":
+    sys.exit(main())
