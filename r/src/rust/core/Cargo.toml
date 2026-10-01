@@ -1,0 +1,11 @@
+[package]
+name = "popfidelity"
+version = "0.1.0"
+authors = ["Neemias B. da Silva <neemiasbsilva@gmail.com>"]
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+path = "src/lib.rs"
