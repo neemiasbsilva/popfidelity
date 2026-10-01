@@ -1,0 +1,10 @@
+*.o
+*.so
+*.dll
+target
+.cargo
+rust/vendor
+rust/vendor.tar.xz
+rust/vendor-config.toml
+Makevars
+Makevars.win
