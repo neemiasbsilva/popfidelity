@@ -27,7 +27,7 @@ jobs:
           target: ${{ matrix.target }}
           manylinux: ${{ matrix.manylinux }}
           args: --release --out dist
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         with:
           name: wheels-${{ matrix.os }}-${{ matrix.target }}
           path: dist
@@ -40,7 +40,7 @@ jobs:
         with:
           command: sdist
           args: --out dist
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         with:
           name: sdist
           path: dist
@@ -64,7 +64,7 @@ jobs:
       - run: R CMD check --as-cran --no-manual popfidelity_*.tar.gz
         env:
           _R_CHECK_CRAN_INCOMING_: "false"
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v7
         with:
           name: r-tarball
           path: popfidelity_*.tar.gz
