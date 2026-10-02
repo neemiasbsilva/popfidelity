@@ -1,0 +1,32 @@
+name: Live elicitation
+
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Ollama model to pull and ask
+        default: qwen3:0.6b
+      limit:
+        description: Respondents asked per question
+        default: "8"
+
+permissions:
+  contents: read
+
+jobs:
+  ollama:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: astral-sh/setup-uv@v7
+      - run: curl -fsSL https://ollama.com/install.sh | sh
+      - run: ollama pull "${{ inputs.model }}"
+      - run: uv sync --locked --group dev
+      - run: |
+          sed "s/model: qwen3-vl:2b/model: ${{ inputs.model }}/; s/run: ollama-qwen3-vl-2b/run: live/" \
+            examples/ces/elicit/ollama.yaml > live.yaml
+          sed -i "s#\.\./#examples/ces/#g" live.yaml
+          uv run --no-sync popfidelity elicit --config live.yaml --limit "${{ inputs.limit }}"
+          uv run --no-sync popfidelity aggregate records --config live.yaml --out live/model_cells.csv
