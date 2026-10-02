@@ -1,0 +1,12 @@
+schema_version: 1
+run: google-gemini
+backend:
+  kind: google
+  model: gemini-2.5-flash
+  concurrency: 4
+questions: ../questions.yaml
+respondents: ../data/respondents_sample.csv
+context: ../context.yaml
+records: ../records
+modes: [fa]
+fa: {temperature: 0.7, max_tokens: 64, attempts: 3, parser: lenient}

@@ -1,0 +1,13 @@
+schema_version: 1
+run: transformers-qwen2.5-0.5b
+backend:
+  kind: transformers
+  model: Qwen/Qwen2.5-0.5B
+  device: cpu
+  concurrency: 1
+questions: ../questions.yaml
+respondents: ../data/respondents_sample.csv
+context: ../context.yaml
+records: ../records
+modes: [ntp, fa]
+fa: {temperature: 0.7, max_tokens: 12, attempts: 20}

@@ -1,0 +1,14 @@
+schema_version: 1
+run: anthropic-claude-haiku-4-5
+backend:
+  kind: anthropic
+  model: claude-haiku-4-5
+  send_temperature: true
+  max_tokens: 64
+  concurrency: 4
+questions: ../questions.yaml
+respondents: ../data/respondents_sample.csv
+context: ../context.yaml
+records: ../records
+modes: [fa]
+fa: {temperature: 0.7, max_tokens: 64, attempts: 3, parser: lenient}
