@@ -1,0 +1,141 @@
+cff-version: 1.2.0
+message: >-
+  If you use popfidelity, please cite the software and the paper that defines the
+  Population Fidelity Score. The measure registry names the work behind every
+  other measure; cite those works when you report their measures.
+title: "popfidelity: Population Fidelity of Language-Model Survey Responses"
+type: software
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/CriticalMaking/popfidelity"
+url: "https://criticalmaking.github.io/popfidelity/"
+abstract: >-
+  popfidelity scores how well the answers of a language model to closed survey
+  questions represent a human population. It computes the Population Fidelity
+  Score, which combines accuracy, adaptability and structure, for the pooled
+  population, every demographic subgroup and paired comparisons, together with
+  the distances, alignment scores, dispersion, structure, reliability and
+  uncertainty measures of the literature. A Rust core serves a Python package, an
+  R package and a command line that also elicits answers from hosted and local
+  models.
+keywords:
+  - large language models
+  - survey research
+  - silicon sampling
+  - population fidelity
+  - distributional alignment
+authors:
+  - family-names: "da Silva"
+    given-names: "Neemias B."
+preferred-citation:
+  type: article
+  title: "Population Fidelity: Evaluating Population Representativeness in LLMs"
+  journal: "arXiv preprint arXiv:2609.36253"
+  year: 2026
+  doi: "10.48550/arXiv.2609.36253"
+  url: "https://arxiv.org/abs/2609.36253"
+  authors:
+    - family-names: "da Silva"
+      given-names: "Neemias B."
+    - family-names: "Lukk"
+      given-names: "Martin"
+    - family-names: "Sutani"
+      given-names: "Ali"
+    - family-names: "Moturu"
+      given-names: "Abhishek"
+    - family-names: "Yang"
+      given-names: "Harris"
+    - family-names: "Silver"
+      given-names: "Daniel"
+    - family-names: "Ratto"
+      given-names: "Matt"
+    - family-names: "Silva"
+      given-names: "Thiago H."
+references:
+  - type: article
+    title: "Machine Bias. How Do Generative Language Models Answer Opinion Polls?"
+    journal: "Sociological Methods & Research"
+    year: 2025
+    volume: 54
+    issue: 3
+    start: 1156
+    end: 1196
+    doi: "10.1177/00491241251330582"
+    authors:
+      - family-names: "Boelaert"
+        given-names: "Julien"
+      - family-names: "Coavoux"
+        given-names: "Samuel"
+      - family-names: "Ollion"
+        given-names: "Étienne"
+      - family-names: "Petev"
+        given-names: "Ivaylo"
+      - family-names: "Präg"
+        given-names: "Patrick"
+  - type: conference-paper
+    title: "Whose Opinions Do Language Models Reflect?"
+    collection-title: "Proceedings of the 40th International Conference on Machine Learning"
+    year: 2023
+    url: "https://proceedings.mlr.press/v202/santurkar23a.html"
+    authors:
+      - family-names: "Santurkar"
+        given-names: "Shibani"
+      - family-names: "Durmus"
+        given-names: "Esin"
+      - family-names: "Ladhak"
+        given-names: "Faisal"
+      - family-names: "Lee"
+        given-names: "Cinoo"
+      - family-names: "Liang"
+        given-names: "Percy"
+      - family-names: "Hashimoto"
+        given-names: "Tatsunori"
+  - type: conference-paper
+    title: "Towards Measuring the Representation of Subjective Global Opinions in Language Models"
+    collection-title: "First Conference on Language Modeling (COLM)"
+    year: 2024
+    url: "https://arxiv.org/abs/2306.16388"
+    authors:
+      - family-names: "Durmus"
+        given-names: "Esin"
+      - name: "and others"
+  - type: conference-paper
+    title: "Benchmarking Distributional Alignment of Large Language Models"
+    collection-title: "Proceedings of NAACL 2025"
+    year: 2025
+    doi: "10.18653/v1/2025.naacl-long.2"
+    authors:
+      - family-names: "Meister"
+        given-names: "Nicole"
+      - family-names: "Guestrin"
+        given-names: "Carlos"
+      - family-names: "Hashimoto"
+        given-names: "Tatsunori"
+  - type: conference-paper
+    title: "Language Model Fine-Tuning on Scaled Survey Data for Predicting Distributions of Public Opinions"
+    collection-title: "Proceedings of ACL 2025"
+    year: 2025
+    doi: "10.18653/v1/2025.acl-long.1028"
+    authors:
+      - family-names: "Suh"
+        given-names: "Joseph"
+      - name: "and others"
+  - type: article
+    title: "Out of One, Many: Using Language Models to Simulate Human Samples"
+    journal: "Political Analysis"
+    year: 2023
+    doi: "10.1017/pan.2023.2"
+    authors:
+      - family-names: "Argyle"
+        given-names: "Lisa P."
+      - name: "and others"
+  - type: article
+    title: "The Detection of Disease Clustering and a Generalized Regression Approach"
+    journal: "Cancer Research"
+    year: 1967
+    volume: 27
+    start: 209
+    end: 220
+    authors:
+      - family-names: "Mantel"
+        given-names: "Nathan"

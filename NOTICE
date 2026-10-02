@@ -1,0 +1,13 @@
+popfidelity
+Copyright 2026 Neemias B. da Silva
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The Population Fidelity Score and its components follow da Silva et al. (2026),
+"Population Fidelity: Evaluating Population Representativeness in LLMs",
+arXiv:2609.36253. Every other measure names the work it comes from in the
+measure registry and in docs/references.bib.
+
+The survey cells and respondent sample in examples/ces are derived from the
+Cooperative Election Study, Cumulative CES Common Content (Harvard Dataverse,
+doi:10.7910/DVN/II2DB6), released under CC0 1.0.

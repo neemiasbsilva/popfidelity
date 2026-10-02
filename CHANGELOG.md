@@ -1,0 +1,38 @@
+# Changelog
+
+All notable changes to popfidelity are listed here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the versions follow
+[Semantic Versioning](https://semver.org/). One version covers the Rust core, the
+Python package and the R package.
+
+## [0.1.0] - unreleased
+
+### Added
+
+- Population Fidelity Score with its accuracy, adaptability and structure
+  components, centre alignment, the binding component and the nine
+  specifications of the paper's sensitivity analysis.
+- Scores for the pooled population and every facet level, paired tuned-against-base
+  comparisons on common cells, replicate pooling with t intervals and
+  cross-question aggregation.
+- Twenty distances and divergences, the OpinionQA, GlobalOpinionQA, Meister,
+  SimBench, SubPOP and WorldValuesBench scores, dispersion and homogenisation
+  measures, the Mantel test, null baselines, cell bootstrap and permutation nulls,
+  and reliability statistics (ICC, Krippendorff's alpha, Fleiss' kappa, Cronbach's
+  alpha).
+- A registry of 126 measures and 17 benchmarks, each with the work it comes from
+  and the work that applied it to language models, read by Python, R and the docs.
+- Elicitation of next-token and full-answer distributions from OpenAI-compatible
+  endpoints (OpenAI, vLLM, llama.cpp, Hugging Face, OpenRouter and others), Ollama,
+  Anthropic, Google and local transformers, with resumable JSON-lines records.
+- The `popfidelity` command line: `score`, `aggregate`, `elicit`, `report`,
+  `fetch-example`, `registry` and `version`.
+- The R package, built on the same Rust core through extendr, with tables equal to
+  the Python ones at 1e-12 in a parity check over 19 tables.
+- A components plot in Python (`plot` extra) and R (ggplot2), and a Markdown report.
+- Examples: the paper's toy models, the Cooperative Election Study with a local
+  Ollama model, the Twin-2K-500 digital twins against a human retest ceiling,
+  GlobalOpinionQA countries fetched at run time, and the Machine Bias specs that
+  recompute the paper's tables.
+- A documentation site with the measure catalogue, the benchmarks and a
+  bibliography whose DOIs and arXiv identifiers are checked against Crossref and arXiv.
