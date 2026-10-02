@@ -5,27 +5,37 @@
 === "Python"
 
     ```bash
-    pip install "popfidelity @ git+https://github.com/CriticalMaking/popfidelity"
-    pip install "popfidelity[api] @ git+https://github.com/CriticalMaking/popfidelity"
+    pip install popfidelity
+    pip install "popfidelity[api]"
     ```
 
     The first line installs the scoring library and the command line; the `api`
     extra adds the clients for hosted models, `local` adds transformers and
-    `parquet` adds Parquet tables. Building from source needs a Rust toolchain.
+    `parquet` adds Parquet tables. PyPI has wheels for Linux, macOS and Windows on
+    Python 3.11 and newer; anywhere else pip builds from source, which needs a Rust
+    toolchain.
 
 === "R"
 
     ```r
-    remotes::install_github("CriticalMaking/popfidelity", subdir = "r")
+    remotes::install_github("neemiasbsilva/popfidelity", subdir = "r")
     ```
 
     The package compiles its Rust core, so it needs Cargo and rustc 1.85 or newer,
     as `SystemRequirements` states.
 
+=== "Rust"
+
+    ```bash
+    cargo add popfidelity
+    ```
+
+    The core crate has no dependencies and needs Rust 1.85 or newer.
+
 === "From a clone"
 
     ```bash
-    git clone https://github.com/CriticalMaking/popfidelity
+    git clone https://github.com/neemiasbsilva/popfidelity
     cd popfidelity
     uv sync --locked --group dev --extra api --extra parquet
     ./run.sh test

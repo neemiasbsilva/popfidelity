@@ -46,22 +46,28 @@ models; 66 ship in this release:
 | Reliability | 7 | ICC, Krippendorff's alpha, Fleiss' kappa, Cronbach's alpha, Spearman-Brown, noise-to-signal |
 | Structure, inference, artefacts | 7 | Mantel test, quality bands, cell bootstrap, permutation nulls, pooled t intervals, mismatch rate |
 
-The [measure catalogue](https://criticalmaking.github.io/popfidelity/measures/)
+The [measure catalogue](https://neemiasbsilva.github.io/popfidelity/measures/)
 lists all 126, including those planned for later releases, and 17 benchmarks.
 
 ## Install
 
 ```bash
-pip install "popfidelity @ git+https://github.com/CriticalMaking/popfidelity"
+pip install popfidelity
 ```
 
 ```r
-remotes::install_github("CriticalMaking/popfidelity", subdir = "r")
+remotes::install_github("neemiasbsilva/popfidelity", subdir = "r")
 ```
 
-Both build the Rust core, so they need Cargo and rustc 1.85 or newer. The Python
-extras `api` (OpenAI, Anthropic, Google clients), `local` (transformers) and
-`parquet` add optional backends and formats.
+```bash
+cargo add popfidelity
+```
+
+PyPI has wheels for Linux, macOS and Windows on Python 3.11 and newer, so pip needs
+no Rust toolchain there. The R package compiles the Rust core, so it needs Cargo and
+rustc 1.85 or newer, as does a Python install from source. The Python extras `api`
+(OpenAI, Anthropic, Google clients), `local` (transformers) and `parquet` add
+optional backends and formats.
 
 ## Quickstart
 
@@ -126,11 +132,11 @@ endpoint returns them and samples full answers otherwise.
 
 | Example | Survey | Model answers |
 | --- | --- | --- |
-| [toy](examples/toy) | the paper's toy cells | models M1 to M3 |
-| [ces](examples/ces) | Cooperative Election Study 2024, 96 cells | qwen3-vl:2b on Ollama, and configurations for six other backends |
-| [twin2k](examples/twin2k) | Twin-2K-500 wave 4, 24 cells | GPT-4.1-mini digital twins and a human retest ceiling |
-| [globalopinionqa](examples/globalopinionqa) | GlobalOpinionQA, 90 countries, fetched at run time | qwen3-vl:2b on Ollama, one country per interview |
-| [machine-bias](examples/machine-bias) | World Values Survey cells | the paper's archived and fine-tuned models |
+| [toy](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/toy) | the paper's toy cells | models M1 to M3 |
+| [ces](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/ces) | Cooperative Election Study 2024, 96 cells | qwen3-vl:2b on Ollama, and configurations for six other backends |
+| [twin2k](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/twin2k) | Twin-2K-500 wave 4, 24 cells | GPT-4.1-mini digital twins and a human retest ceiling |
+| [globalopinionqa](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/globalopinionqa) | GlobalOpinionQA, 90 countries, fetched at run time | qwen3-vl:2b on Ollama, one country per interview |
+| [machine-bias](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/machine-bias) | World Values Survey cells | the paper's archived and fine-tuned models |
 
 On the CES, the local model is close to every cell on average but does not order
 the cells as the survey does, so structure binds and PFS stays at 0.30 or below.
@@ -158,7 +164,8 @@ uv sync --locked --group dev --extra api --extra parquet
 ./run.sh parity   # Python against R
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the conventions.
+See [CONTRIBUTING.md](https://github.com/neemiasbsilva/popfidelity/blob/main/CONTRIBUTING.md)
+for the conventions.
 
 ## Citation
 
@@ -177,8 +184,11 @@ TODO - Demo Paper
 ```
 
 Please also cite the works behind the other measures you report; the registry
-names them. The software citation is in [CITATION.cff](CITATION.cff).
+names them. The software citation is in
+[CITATION.cff](https://github.com/neemiasbsilva/popfidelity/blob/main/CITATION.cff).
 
 ## Licence
 
-Apache License 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Apache License 2.0; see
+[LICENSE](https://github.com/neemiasbsilva/popfidelity/blob/main/LICENSE) and
+[NOTICE](https://github.com/neemiasbsilva/popfidelity/blob/main/NOTICE).
