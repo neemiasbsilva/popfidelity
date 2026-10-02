@@ -1,0 +1,18 @@
+schema_version: 1
+run: ollama-qwen3-vl-2b
+backend:
+  kind: ollama
+  model: qwen3-vl:2b
+  base_url: ${OLLAMA_BASE_URL:-http://localhost:11434}
+  raw: true
+  concurrency: 4
+questions: ../data/questions.yaml
+respondents: ../data/respondents.csv
+context: ../context.yaml
+records: ../records
+cell: cell_id
+modes: [ntp, fa]
+seed: 20240110
+ntp: {top_logprobs: 20}
+fa: {temperature: 0.7, max_tokens: 12, attempts: 20}
+probe: {prompts: 32, min_mass: 0.10, degrade_to_fa: true}
