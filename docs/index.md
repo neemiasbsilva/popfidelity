@@ -6,9 +6,9 @@ population and still erase the differences between the people in it.
 group by group, and gives Python, R and the command line the same numbers from one
 Rust core.
 
-Its flagship measure is the **Population Fidelity Score** (PFS) of da Silva et al.
-(2026), [arXiv:2609.36253](https://arxiv.org/abs/2609.36253). PFS compares the
-survey and the model on cells, the subpopulations a survey reports, and checks three
+Its flagship measure is the **Population Fidelity Score** (PFS) of
+[da Silva et al. (2026)](https://arxiv.org/abs/2609.36253). PFS compares the survey
+and the model on cells, the subpopulations a survey reports, and checks three
 conditions:
 
 | Component | Question it answers | Score |

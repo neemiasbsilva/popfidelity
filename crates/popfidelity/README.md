@@ -1,6 +1,6 @@
 # popfidelity
 
-The Rust core of [popfidelity](https://github.com/CriticalMaking/popfidelity): the
+The Rust core of [popfidelity](https://github.com/neemiasbsilva/popfidelity): the
 Population Fidelity Score and the distances, alignment scores, dispersion,
 structure, reliability and uncertainty measures used to compare language-model
 answers to survey questions with a human population. The Python and R packages
@@ -23,7 +23,7 @@ assert!((scores.pfs - 0.8_f64.cbrt()).abs() < 1e-12);
 
 `score_groups` and `compare` score the pooled population and every level of every
 demographic family, and `registry::METRICS` lists every catalogued measure with
-the work it comes from. The Population Fidelity Score is defined in da Silva et
-al. (2026), [arXiv:2609.36253](https://arxiv.org/abs/2609.36253).
+the work it comes from. The Population Fidelity Score is defined in
+[da Silva et al. (2026)](https://arxiv.org/abs/2609.36253).
 
 Licensed under the Apache License, Version 2.0.
