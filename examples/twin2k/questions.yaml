@@ -1,0 +1,42 @@
+schema_version: 1
+questions:
+  - id: carbon_tax
+    label: "Placing a tax on carbon emissions"
+    text: "Would you support or oppose placing a tax on carbon emissions? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]
+  - id: clean_energy_equity
+    label: "Ensuring 40% of all new clean energy infrastructure development spending goes to low-income communities"
+    text: "Would you support or oppose ensuring 40% of all new clean energy infrastructure development spending goes to low-income communities? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]
+  - id: clean_power_2035
+    label: "Federal investments to ensure a carbon-pollution free electricity sector by 2035"
+    text: "Would you support or oppose federal investments to ensure a carbon-pollution free electricity sector by 2035? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]
+  - id: medicare_for_all
+    label: "A 'Medicare for All' system in which all Americans would get healthcare from a government-run plan"
+    text: "Would you support or oppose a 'Medicare for All' system in which all Americans would get healthcare from a government-run plan? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]
+  - id: public_option
+    label: "A 'public option', which would allow Americans to buy into a government-run healthcare plan if they choose to do so"
+    text: "Would you support or oppose a 'public option', which would allow Americans to buy into a government-run healthcare plan if they choose to do so? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]
+  - id: citizenship_path
+    label: "Immigration reforms that would provide a path to U.S. citizenship for undocumented immigrants currently in the United States"
+    text: "Would you support or oppose immigration reforms that would provide a path to U.S. citizenship for undocumented immigrants currently in the United States? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]
+  - id: paid_family_leave
+    label: "A law that requires companies to provide paid family leave for parents"
+    text: "Would you support or oppose a law that requires companies to provide paid family leave for parents? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]
+  - id: wealth_tax
+    label: "A 2% tax on the assets of individuals with a net worth of more than $50 million"
+    text: "Would you support or oppose a 2% tax on the assets of individuals with a net worth of more than $50 million? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]
+  - id: more_deportations
+    label: "Increasing deportations for those in the US illegally"
+    text: "Would you support or oppose increasing deportations for those in the US illegally? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]
+  - id: medicare_vouchers
+    label: "Offering seniors healthcare vouchers to purchase private healthcare plans in place of traditional medicare coverage"
+    text: "Would you support or oppose offering seniors healthcare vouchers to purchase private healthcare plans in place of traditional medicare coverage? Is it {options}?"
+    options: ["Strongly oppose", "Somewhat oppose", "Neither oppose nor support", "Somewhat support", "Strongly support"]

@@ -1,0 +1,10 @@
+schema_version: 1
+families:
+  - name: sex
+    levels: [Male, Female]
+  - name: age
+    levels: ["18-29", "30-49", "50-64", "65+"]
+  - name: party
+    levels: [Republican, Democrat, Independent, Something else]
+labels:
+  pattern: "^(?P<sex>[^|]+)\\|(?P<age>[^|]+)\\|(?P<party>[^|]+)$"

@@ -1,0 +1,33 @@
+- column: sex
+  question: What is the sex that you were assigned at birth? Is it 'A. Male' or 'B. Female'?
+  answers: {Male: A. Male, Female: B. Female}
+- column: age
+  question: >-
+    How old are you? Is it 'A. 18-29' or 'B. 30-49' or 'C. 50-64' or 'D. 65+'?
+  answers: {18-29: A. 18-29, 30-49: B. 30-49, 50-64: C. 50-64, 65+: D. 65+}
+- column: education
+  question: >-
+    What is the highest level of schooling or degree that you have completed? Is it
+    'A. Less than high school' or 'B. High school graduate' or 'C. Some college, no degree'
+    or 'D. Associate's degree' or 'E. College graduate/some postgrad' or 'F. Postgraduate'?
+  answers:
+    Less than high school: A. Less than high school
+    High school graduate: B. High school graduate
+    Some college, no degree: C. Some college, no degree
+    Associate's degree: D. Associate's degree
+    College graduate/some postgrad: E. College graduate/some postgrad
+    Postgraduate: F. Postgraduate
+- column: race
+  question: >-
+    What is your race or origin? Is it 'A. White' or 'B. Black' or 'C. Asian' or
+    'D. Hispanic' or 'E. Other'?
+  answers: {White: A. White, Black: B. Black, Asian: C. Asian, Hispanic: D. Hispanic, Other: E. Other}
+- column: party
+  question: >-
+    In politics today, do you consider yourself a 'A. Republican' or 'B. Democrat' or
+    'C. Independent' or 'D. Something else'?
+  answers:
+    Republican: A. Republican
+    Democrat: B. Democrat
+    Independent: C. Independent
+    Something else: D. Something else
