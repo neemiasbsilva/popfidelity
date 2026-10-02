@@ -1,0 +1,577 @@
+question,source,mode,replicate,cell_id,nemd,score_accuracy,quality_band
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|Black|College degree,0.12917201080641208,0.870827989193588,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|Black|High school or less,0.12821387968018333,0.8717861203198167,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|Black|Some college,0.07263822929536337,0.9273617707046367,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|Hispanic|College degree,0.09253395659322906,0.907466043406771,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|Hispanic|High school or less,0.08285626169857298,0.917143738301427,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|Hispanic|Some college,0.13587234439829643,0.8641276556017036,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|Other|College degree,0.11938623797586237,0.8806137620241377,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|Other|High school or less,0.06114000591435394,0.938859994085646,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|Other|Some college,0.07750894809951912,0.9224910519004809,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|White|College degree,0.10790737370727689,0.8920926262927231,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|White|High school or less,0.18238757809565032,0.8176124219043497,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|18-29|White|Some college,0.1367896429336796,0.8632103570663204,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|Black|College degree,0.16958897210881918,0.8304110278911808,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|Black|High school or less,0.17726507251838264,0.8227349274816174,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|Black|Some college,0.08686746094598843,0.9131325390540116,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|Hispanic|College degree,0.10054911549772197,0.8994508845022781,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|Hispanic|High school or less,0.09042641306208273,0.9095735869379172,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|Hispanic|Some college,0.0809957082855246,0.9190042917144754,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|Other|College degree,0.1592215951310105,0.8407784048689895,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|Other|High school or less,0.20056735292211625,0.7994326470778838,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|Other|Some college,0.11883307190978415,0.8811669280902159,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|White|College degree,0.06253240135960633,0.9374675986403936,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|White|High school or less,0.20444066590618387,0.7955593340938161,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|30-44|White|Some college,0.1505423552654281,0.8494576447345719,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|Black|College degree,0.10085375817915009,0.8991462418208499,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|Black|High school or less,0.0923768534957316,0.9076231465042683,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|Black|Some college,0.07691400108708617,0.9230859989129139,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|Hispanic|College degree,0.11796058634342632,0.8820394136565737,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|Hispanic|High school or less,0.13084536591434315,0.8691546340856569,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|Hispanic|Some college,0.08611929196844131,0.9138807080315587,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|Other|College degree,0.09958503998649455,0.9004149600135054,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|Other|High school or less,0.07546294138382806,0.924537058616172,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|Other|Some college,0.08865779101708945,0.9113422089829105,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|White|College degree,0.2113591314434864,0.7886408685565136,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|White|High school or less,0.1607945600665,0.8392054399335,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|45-64|White|Some college,0.14066011154082877,0.8593398884591712,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|Black|College degree,0.109452862728033,0.890547137271967,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|Black|High school or less,0.06491487562715481,0.9350851243728452,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|Black|Some college,0.11594550022141895,0.8840544997785811,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|Hispanic|College degree,0.1575320103033824,0.8424679896966176,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|Hispanic|High school or less,0.10581484125039556,0.8941851587496045,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|Hispanic|Some college,0.056702951738484164,0.9432970482615158,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|Other|College degree,0.13005793746487232,0.8699420625351277,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|Other|High school or less,0.13620137085290493,0.863798629147095,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|Other|Some college,0.14322031162468182,0.8567796883753181,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|White|College degree,0.0827366995844845,0.9172633004155155,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|White|High school or less,0.2697848574289247,0.7302151425710752,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Female|65+|White|Some college,0.21767015483430102,0.782329845165699,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|Black|College degree,0.14453005760933446,0.8554699423906655,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|Black|High school or less,0.139562041784184,0.860437958215816,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|Black|Some college,0.11368886889147163,0.8863111311085283,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|Hispanic|College degree,0.15958055043098068,0.8404194495690194,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|Hispanic|High school or less,0.14154627708007628,0.8584537229199237,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|Hispanic|Some college,0.09280851997917414,0.9071914800208258,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|Other|College degree,0.06907449522028922,0.9309255047797108,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|Other|High school or less,0.14279678383338515,0.8572032161666149,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|Other|Some college,0.03264111872314443,0.9673588812768555,very good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|White|College degree,0.0891316034221511,0.9108683965778489,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|White|High school or less,0.1083221410822975,0.8916778589177025,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|18-29|White|Some college,0.0953995128081975,0.9046004871918025,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|Black|College degree,0.10959584798998936,0.8904041520100107,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|Black|High school or less,0.13055308392808126,0.8694469160719187,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|Black|Some college,0.11402858419094263,0.8859714158090574,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|Hispanic|College degree,0.11521007099674538,0.8847899290032546,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|Hispanic|High school or less,0.04798931910148111,0.9520106808985189,very good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|Hispanic|Some college,0.06286173237697175,0.9371382676230282,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|Other|College degree,0.09780925428228411,0.9021907457177158,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|Other|High school or less,0.0669814711288925,0.9330185288711075,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|Other|Some college,0.10858926489827565,0.8914107351017243,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|White|College degree,0.10342555300396739,0.8965744469960326,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|White|High school or less,0.1670504510302794,0.8329495489697206,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|30-44|White|Some college,0.09392675679260681,0.9060732432073932,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|Black|College degree,0.09450162335996835,0.9054983766400316,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|Black|High school or less,0.09640328456798572,0.9035967154320143,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|Black|Some college,0.161996184779553,0.838003815220447,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|Hispanic|College degree,0.1414020841929731,0.8585979158070269,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|Hispanic|High school or less,0.09358943719824979,0.9064105628017503,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|Hispanic|Some college,0.08200393151462783,0.9179960684853722,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|Other|College degree,0.09764815751958558,0.9023518424804144,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|Other|High school or less,0.17899109333435287,0.8210089066656472,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|Other|Some college,0.09408716759118738,0.9059128324088126,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|White|College degree,0.1291443955688239,0.8708556044311762,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|White|High school or less,0.23846398806548308,0.7615360119345169,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|45-64|White|Some college,0.17258451172995704,0.827415488270043,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|Black|College degree,0.15347410480311857,0.8465258951968815,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|Black|High school or less,0.24149843323817324,0.7585015667618268,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|Black|Some college,0.07799748754447924,0.9220025124555208,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|Hispanic|College degree,0.13440151239755757,0.8655984876024424,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|Hispanic|High school or less,0.0820529854954458,0.9179470145045542,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|Hispanic|Some college,0.09698514914376095,0.903014850856239,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|Other|College degree,0.08071346019786327,0.9192865398021367,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|Other|High school or less,0.1390920568812699,0.8609079431187301,mediocre
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|Other|Some college,0.16239452691251496,0.837605473087485,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|White|College degree,0.068645244365421,0.931354755634579,good
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|White|High school or less,0.22593316716658235,0.7740668328334177,bad
+ideo5,ollama-qwen3-vl-2b,fa,1,Male|65+|White|Some college,0.11214630712579741,0.8878536928742026,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|Black|College degree,0.12657602669718027,0.8734239733028197,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|Black|High school or less,0.1555671544011059,0.8444328455988941,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|Black|Some college,0.08417405512332918,0.9158259448766708,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|Hispanic|College degree,0.059825252489266255,0.9401747475107337,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|Hispanic|High school or less,0.17704545510347866,0.8229545448965213,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|Hispanic|Some college,0.14166572008824863,0.8583342799117514,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|Other|College degree,0.1669168820050119,0.8330831179949881,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|Other|High school or less,0.23921871477443862,0.7607812852255613,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|Other|Some college,0.12195675425252017,0.8780432457474798,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|White|College degree,0.07804838121079635,0.9219516187892036,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|White|High school or less,0.14212762644500546,0.8578723735549946,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|18-29|White|Some college,0.1224233641307867,0.8775766358692133,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|Black|College degree,0.1348776008279385,0.8651223991720615,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|Black|High school or less,0.1775169727456077,0.8224830272543923,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|Black|Some college,0.05858841223017919,0.9414115877698208,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|Hispanic|College degree,0.10856462279914751,0.8914353772008525,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|Hispanic|High school or less,0.10592548367507053,0.8940745163249295,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|Hispanic|Some college,0.10091701232952058,0.8990829876704794,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|Other|College degree,0.09288570048863944,0.9071142995113606,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|Other|High school or less,0.23233133087444702,0.767668669125553,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|Other|Some college,0.12494316698484076,0.8750568330151592,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|White|College degree,0.10448083026353747,0.8955191697364625,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|White|High school or less,0.14421537370426388,0.8557846262957362,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|30-44|White|Some college,0.09809155507626809,0.9019084449237319,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|Black|College degree,0.09290444953758265,0.9070955504624174,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|Black|High school or less,0.16730198456801276,0.8326980154319872,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|Black|Some college,0.09789467333030936,0.9021053266696907,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|Hispanic|College degree,0.09022760485035597,0.909772395149644,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|Hispanic|High school or less,0.1986241581271077,0.8013758418728922,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|Hispanic|Some college,0.07330324928985266,0.9266967507101473,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|Other|College degree,0.10565536137528239,0.8943446386247176,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|Other|High school or less,0.1281498519757959,0.8718501480242041,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|Other|Some college,0.09261786110050976,0.9073821388994903,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|White|College degree,0.14479745576504302,0.855202544234957,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|White|High school or less,0.11011352200153227,0.8898864779984678,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|45-64|White|Some college,0.12094874797155246,0.8790512520284476,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|Black|College degree,0.203435803796368,0.7965641962036321,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|Black|High school or less,0.2564836793658789,0.7435163206341211,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|Black|Some college,0.18105097491752062,0.8189490250824794,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|Hispanic|College degree,0.19479888287433522,0.8052011171256648,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|Hispanic|High school or less,0.17651731587645028,0.8234826841235497,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|Hispanic|Some college,0.1618665736558197,0.8381334263441803,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|Other|College degree,0.15092561501699508,0.8490743849830049,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|Other|High school or less,0.14032879059699435,0.8596712094030057,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|Other|Some college,0.16353499306030064,0.8364650069396994,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|White|College degree,0.19549747929718525,0.8045025207028147,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|White|High school or less,0.15107673461217144,0.8489232653878286,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Female|65+|White|Some college,0.21077090037431914,0.7892290996256809,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|Black|College degree,0.27436125808731004,0.72563874191269,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|Black|High school or less,0.15511774576096732,0.8448822542390326,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|Black|Some college,0.15298810290398765,0.8470118970960123,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|Hispanic|College degree,0.04158274979247353,0.9584172502075264,very good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|Hispanic|High school or less,0.16701058213305392,0.8329894178669461,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|Hispanic|Some college,0.09071857790575552,0.9092814220942445,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|Other|College degree,0.058737390967049594,0.9412626090329504,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|Other|High school or less,0.15790490410913013,0.8420950958908698,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|Other|Some college,0.1192611582370515,0.8807388417629485,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|White|College degree,0.12367783264898995,0.8763221673510101,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|White|High school or less,0.12197823457964803,0.8780217654203519,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|18-29|White|Some college,0.11092948957604998,0.88907051042395,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|Black|College degree,0.12695785624623643,0.8730421437537635,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|Black|High school or less,0.0959242643435471,0.9040757356564529,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|Black|Some college,0.05419832239091334,0.9458016776090866,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|Hispanic|College degree,0.15936611433892886,0.8406338856610711,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|Hispanic|High school or less,0.11445775201169373,0.8855422479883063,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|Hispanic|Some college,0.11694151557609819,0.8830584844239018,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|Other|College degree,0.13409207355579172,0.8659079264442082,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|Other|High school or less,0.19086953220415895,0.8091304677958411,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|Other|Some college,0.1435350110616867,0.8564649889383134,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|White|College degree,0.10166024453412296,0.8983397554658771,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|White|High school or less,0.1445620264792732,0.8554379735207268,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|30-44|White|Some college,0.20958241444682982,0.7904175855531702,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|Black|College degree,0.10438370628107543,0.8956162937189246,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|Black|High school or less,0.06269295393411824,0.9373070460658818,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|Black|Some college,0.059112627153534957,0.9408873728464651,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|Hispanic|College degree,0.09719428002892469,0.9028057199710753,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|Hispanic|High school or less,0.08906798624008994,0.9109320137599101,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|Hispanic|Some college,0.11094471505315302,0.8890552849468469,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|Other|College degree,0.09274585846417832,0.9072541415358217,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|Other|High school or less,0.20170219208848744,0.7982978079115126,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|Other|Some college,0.08636884982780182,0.9136311501721982,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|White|College degree,0.08749528204979708,0.9125047179502029,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|White|High school or less,0.09718157040059201,0.902818429599408,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|45-64|White|Some college,0.11284145209562342,0.8871585479043765,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|Black|College degree,0.05874391858741357,0.9412560814125864,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|Black|High school or less,0.3197240213687821,0.6802759786312179,very bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|Black|Some college,0.10671437411437149,0.8932856258856285,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|Hispanic|College degree,0.12339088220451504,0.876609117795485,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|Hispanic|High school or less,0.2569182635599746,0.7430817364400254,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|Hispanic|Some college,0.10569970301076226,0.8943002969892377,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|Other|College degree,0.22515726119135074,0.7748427388086493,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|Other|High school or less,0.08848682364521744,0.9115131763547826,good
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|Other|Some college,0.16603869271439473,0.8339613072856052,bad
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|White|College degree,0.11030263822575785,0.8896973617742422,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|White|High school or less,0.11468002733863289,0.8853199726613671,mediocre
+relig_church,ollama-qwen3-vl-2b,fa,1,Male|65+|White|Some college,0.17175575502631213,0.8282442449736879,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|Black|College degree,0.44745491027479783,0.5525450897252022,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|Black|High school or less,0.4214467926221789,0.5785532073778211,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|Black|Some college,0.40576296946890134,0.5942370305310987,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|Hispanic|College degree,0.24313270618589003,0.75686729381411,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|Hispanic|High school or less,0.531873755355037,0.468126244644963,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|Hispanic|Some college,0.5353991565109444,0.4646008434890556,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|Other|College degree,0.4353870455794796,0.5646129544205204,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|Other|High school or less,0.4649055401159422,0.5350944598840578,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|Other|Some college,0.3541815117160533,0.6458184882839467,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|White|College degree,0.2945728666027147,0.7054271333972852,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|White|High school or less,0.5521242154682345,0.44787578453176546,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|18-29|White|Some college,0.49726367240967234,0.5027363275903276,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|Black|College degree,0.21481866791010903,0.7851813320898909,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|Black|High school or less,0.2869699491286776,0.7130300508713223,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|Black|Some college,0.3172060003807402,0.6827939996192598,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|Hispanic|College degree,0.3248776141261833,0.6751223858738167,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|Hispanic|High school or less,0.34917669323155787,0.6508233067684421,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|Hispanic|Some college,0.43180059696291156,0.5681994030370885,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|Other|College degree,0.16003423325914712,0.8399657667408529,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|Other|High school or less,0.4518917107461599,0.54810828925384,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|Other|Some college,0.44059396467467243,0.5594060353253276,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|White|College degree,0.16907987640040803,0.830920123599592,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|White|High school or less,0.44247732909682547,0.5575226709031745,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|30-44|White|Some college,0.39191349971325945,0.6080865002867406,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|Black|College degree,0.1394919081753886,0.8605080918246114,mediocre
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|Black|High school or less,0.3706987996206391,0.6293012003793609,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|Black|Some college,0.22959212179718613,0.7704078782028139,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|Hispanic|College degree,0.1674354668522432,0.8325645331477568,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|Hispanic|High school or less,0.3244067575237914,0.6755932424762086,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|Hispanic|Some college,0.34636675045122234,0.6536332495487777,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|Other|College degree,0.1842806638790105,0.8157193361209896,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|Other|High school or less,0.40340794186110973,0.5965920581388903,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|Other|Some college,0.2996897553633172,0.7003102446366828,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|White|College degree,0.3147587212341362,0.6852412787658638,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|White|High school or less,0.4266828244281111,0.5733171755718889,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|45-64|White|Some college,0.410120438101391,0.589879561898609,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|Black|College degree,0.06162055687533057,0.9383794431246695,good
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|Black|High school or less,0.22956207912256993,0.7704379208774301,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|Black|Some college,0.050612226191399316,0.9493877738086007,good
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|Hispanic|College degree,0.0812488755801163,0.9187511244198837,good
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|Hispanic|High school or less,0.2595327167911219,0.7404672832088781,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|Hispanic|Some college,0.35321499387948024,0.6467850061205198,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|Other|College degree,0.19518028020560113,0.8048197197943989,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|Other|High school or less,0.3690953719847503,0.6309046280152497,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|Other|Some college,0.255941355186257,0.744058644813743,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|White|College degree,0.16888037050595966,0.8311196294940404,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|White|High school or less,0.3819465871725817,0.6180534128274183,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Female|65+|White|Some college,0.30369048967522116,0.6963095103247788,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|Black|College degree,0.16212290024346426,0.8378770997565357,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|Black|High school or less,0.4221505167141087,0.5778494832858914,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|Black|Some college,0.23081078941600475,0.7691892105839953,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|Hispanic|College degree,0.27439214175977356,0.7256078582402264,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|Hispanic|High school or less,0.41648556817139215,0.5835144318286078,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|Hispanic|Some college,0.24950948733076497,0.750490512669235,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|Other|College degree,0.17207700854180158,0.8279229914581985,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|Other|High school or less,0.3899706402887068,0.6100293597112931,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|Other|Some college,0.22489143089324504,0.775108569106755,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|White|College degree,0.1801092864653232,0.8198907135346768,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|White|High school or less,0.4193287464715676,0.5806712535284324,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|18-29|White|Some college,0.3174490833034612,0.6825509166965388,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|Black|College degree,0.14405053598610312,0.8559494640138969,mediocre
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|Black|High school or less,0.1899460545343592,0.8100539454656408,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|Black|Some college,0.3137643839318369,0.6862356160681631,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|Hispanic|College degree,0.15989426619736113,0.8401057338026389,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|Hispanic|High school or less,0.30889415256861685,0.6911058474313831,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|Hispanic|Some college,0.235685045286328,0.7643149547136721,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|Other|College degree,0.24059015408714718,0.7594098459128529,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|Other|High school or less,0.44130192649277705,0.5586980735072229,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|Other|Some college,0.29261070017565005,0.70738929982435,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|White|College degree,0.17058786619171065,0.8294121338082894,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|White|High school or less,0.37983807675838716,0.6201619232416129,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|30-44|White|Some college,0.25441748459117086,0.7455825154088291,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|Black|College degree,0.08144038127459226,0.9185596187254077,good
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|Black|High school or less,0.16493361982369187,0.8350663801763081,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|Black|Some college,0.11808308458505903,0.881916915414941,mediocre
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|Hispanic|College degree,0.14098292031968696,0.859017079680313,mediocre
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|Hispanic|High school or less,0.2958746783072979,0.7041253216927021,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|Hispanic|Some college,0.27561300198379995,0.7243869980162001,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|Other|College degree,0.2251008781314106,0.7748991218685894,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|Other|High school or less,0.44063102230747664,0.5593689776925234,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|Other|Some college,0.29977158442172563,0.7002284155782743,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|White|College degree,0.27707028700032615,0.7229297129996739,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|White|High school or less,0.3795459605612586,0.6204540394387414,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|45-64|White|Some college,0.3301940709162317,0.6698059290837683,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|Black|College degree,0.08246708296883654,0.9175329170311635,good
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|Black|High school or less,0.1491923224673103,0.8508076775326897,mediocre
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|Black|Some college,0.07088274999122138,0.9291172500087787,good
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|Hispanic|College degree,0.15981322839991763,0.8401867716000824,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|Hispanic|High school or less,0.19311279966688388,0.8068872003331161,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|Hispanic|Some college,0.2649848931405576,0.7350151068594424,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|Other|College degree,0.1505751537265939,0.8494248462734061,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|Other|High school or less,0.2341029126606313,0.7658970873393687,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|Other|Some college,0.2788974153833875,0.7211025846166125,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|White|College degree,0.16946866379673553,0.8305313362032645,bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|White|High school or less,0.3562682339972171,0.6437317660027829,very bad
+economy_retro,ollama-qwen3-vl-2b,fa,1,Male|65+|White|Some college,0.32555158867156464,0.6744484113284354,very bad
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Black|College degree,0.1034604237545578,0.8965395762454422,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Black|High school or less,0.11705484144819595,0.882945158551804,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Black|Some college,0.06028253714118927,0.9397174628588107,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Hispanic|College degree,0.11891381529652316,0.8810861847034769,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Hispanic|High school or less,0.07812037924158567,0.9218796207584143,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Hispanic|Some college,0.05623031658176553,0.9437696834182345,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Other|College degree,0.11972265457745593,0.8802773454225441,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Other|High school or less,0.05832173786301547,0.9416782621369846,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Other|Some college,0.06908663585733524,0.9309133641426648,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|White|College degree,0.06988129250695668,0.9301187074930433,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|White|High school or less,0.11453359260141475,0.8854664073985853,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|18-29|White|Some college,0.10319609203233857,0.8968039079676614,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Black|College degree,0.10976296380236031,0.8902370361976397,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Black|High school or less,0.11764400018118412,0.8823559998188159,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Black|Some college,0.072229988846237,0.927770011153763,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Hispanic|College degree,0.09000228884885256,0.9099977111511475,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Hispanic|High school or less,0.08797942919850574,0.9120205708014942,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Hispanic|Some college,0.07320369275287401,0.926796307247126,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Other|College degree,0.11640113447747832,0.8835988655225216,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Other|High school or less,0.17460675119368374,0.8253932488063163,bad
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Other|Some college,0.05439026740647915,0.9456097325935209,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|White|College degree,0.06244365356431785,0.9375563464356822,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|White|High school or less,0.15947607761032673,0.8405239223896732,bad
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|30-44|White|Some college,0.12291124562771678,0.8770887543722832,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Black|College degree,0.12529811726902895,0.874701882730971,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Black|High school or less,0.09409339726188566,0.9059066027381143,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Black|Some college,0.08708716641031324,0.9129128335896868,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Hispanic|College degree,0.06706449153506744,0.9329355084649326,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Hispanic|High school or less,0.08951788319095771,0.9104821168090422,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Hispanic|Some college,0.09753937503455914,0.9024606249654409,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Other|College degree,0.06801632203377239,0.9319836779662276,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Other|High school or less,0.10849362737475887,0.8915063726252411,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Other|Some college,0.073630031375397,0.926369968624603,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|White|College degree,0.12255962210320936,0.8774403778967906,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|White|High school or less,0.20526331067140127,0.7947366893285988,bad
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|45-64|White|Some college,0.14213938797133305,0.8578606120286669,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|Black|College degree,0.1252309516513734,0.8747690483486266,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|Black|High school or less,0.04861557105285298,0.951384428947147,very good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|Black|Some college,0.07599593679099169,0.9240040632090083,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|Hispanic|College degree,0.0765234526984028,0.9234765473015972,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|Hispanic|High school or less,0.10100085367277686,0.8989991463272231,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|Hispanic|Some college,0.06498804347487865,0.9350119565251214,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|Other|College degree,0.07146817595750826,0.9285318240424918,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|Other|High school or less,0.08942925081712554,0.9105707491828745,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|Other|Some college,0.08411431851027788,0.9158856814897222,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|White|College degree,0.05011539371752706,0.949884606282473,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|White|High school or less,0.2084628936767488,0.7915371063232512,bad
+ideo5,ollama-qwen3-vl-2b,ntp,1,Female|65+|White|Some college,0.1497481386019215,0.8502518613980785,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Black|College degree,0.08248677422609813,0.9175132257739018,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Black|High school or less,0.09497370194320551,0.9050262980567945,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Black|Some college,0.10961643107068743,0.8903835689293126,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Hispanic|College degree,0.08241617450488731,0.9175838254951127,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Hispanic|High school or less,0.12224043935030283,0.8777595606496972,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Hispanic|Some college,0.06867005381084479,0.9313299461891552,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Other|College degree,0.10259821160789898,0.897401788392101,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Other|High school or less,0.08516202032611751,0.9148379796738825,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Other|Some college,0.03423068645894386,0.9657693135410561,very good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|White|College degree,0.05275984102959261,0.9472401589704074,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|White|High school or less,0.12176947220591663,0.8782305277940834,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|18-29|White|Some college,0.07570326601067684,0.9242967339893231,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Black|College degree,0.08669718231577614,0.9133028176842238,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Black|High school or less,0.0983279764910777,0.9016720235089223,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Black|Some college,0.09680688624713762,0.9031931137528624,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Hispanic|College degree,0.07761759044767565,0.9223824095523243,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Hispanic|High school or less,0.07121075393253332,0.9287892460674667,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Hispanic|Some college,0.050351396671133,0.949648603328867,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Other|College degree,0.08212033695990038,0.9178796630400996,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Other|High school or less,0.06617022267350069,0.9338297773264993,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Other|Some college,0.09592796137554851,0.9040720386244515,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|White|College degree,0.07742458663489016,0.9225754133651098,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|White|High school or less,0.12138029580408952,0.8786197041959105,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|30-44|White|Some college,0.09317873761426469,0.9068212623857353,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Black|College degree,0.07426007834451868,0.9257399216554814,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Black|High school or less,0.07699989235734986,0.9230001076426502,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Black|Some college,0.09184557786259492,0.908154422137405,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Hispanic|College degree,0.07214145986237579,0.9278585401376243,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Hispanic|High school or less,0.0774529195857107,0.9225470804142893,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Hispanic|Some college,0.04065410724083911,0.9593458927591609,very good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Other|College degree,0.08154725332084073,0.9184527466791592,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Other|High school or less,0.14461146396044663,0.8553885360395533,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Other|Some college,0.07546803658895647,0.9245319634110435,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|White|College degree,0.07777247482171479,0.9222275251782852,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|White|High school or less,0.2190816140842307,0.7809183859157693,bad
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|45-64|White|Some college,0.16035768805385453,0.8396423119461455,bad
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|Black|College degree,0.14123180209932207,0.8587681979006779,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|Black|High school or less,0.13517686732233608,0.8648231326776639,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|Black|Some college,0.1021085626661433,0.8978914373338567,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|Hispanic|College degree,0.10366539087892304,0.896334609121077,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|Hispanic|High school or less,0.06838347050888798,0.9316165294911121,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|Hispanic|Some college,0.05965573176097548,0.9403442682390245,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|Other|College degree,0.04644108696169731,0.9535589130383026,very good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|Other|High school or less,0.1414374561459228,0.8585625438540772,mediocre
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|Other|Some college,0.16814781953670072,0.8318521804632992,bad
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|White|College degree,0.09225102524878978,0.9077489747512102,good
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|White|High school or less,0.23917466119868153,0.7608253388013184,bad
+ideo5,ollama-qwen3-vl-2b,ntp,1,Male|65+|White|Some college,0.1997309308451999,0.8002690691548001,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Black|College degree,0.09542779853350847,0.9045722014664915,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Black|High school or less,0.12313380781175139,0.8768661921882486,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Black|Some college,0.04356418871968261,0.9564358112803174,very good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Hispanic|College degree,0.12043954505320116,0.8795604549467988,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Hispanic|High school or less,0.10787412013474351,0.8921258798652565,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Hispanic|Some college,0.0617137844926241,0.9382862155073759,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Other|College degree,0.06744305542393987,0.9325569445760601,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Other|High school or less,0.17212996394464777,0.8278700360553523,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Other|Some college,0.1056159810700242,0.8943840189299758,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|White|College degree,0.10239433976557336,0.8976056602344267,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|White|High school or less,0.10306588450637869,0.8969341154936213,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|18-29|White|Some college,0.09776972826106568,0.9022302717389343,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Black|College degree,0.11483123087616191,0.8851687691238381,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Black|High school or less,0.09925551850557088,0.9007444814944291,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Black|Some college,0.0891231837501149,0.9108768162498851,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Hispanic|College degree,0.08327583181892055,0.9167241681810795,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Hispanic|High school or less,0.09034823720532073,0.9096517627946793,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Hispanic|Some college,0.07774030733013335,0.9222596926698666,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Other|College degree,0.08280892762090178,0.9171910723790982,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Other|High school or less,0.1531819832002274,0.8468180167997725,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Other|Some college,0.16393779136114264,0.8360622086388574,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|White|College degree,0.08421010900096548,0.9157898909990345,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|White|High school or less,0.10703525670854416,0.8929647432914558,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|30-44|White|Some college,0.12324683099478403,0.8767531690052159,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Black|College degree,0.1015253812284072,0.8984746187715928,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Black|High school or less,0.1433324172987846,0.8566675827012153,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Black|Some college,0.09386797028484681,0.9061320297151532,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Hispanic|College degree,0.051489906760502066,0.948510093239498,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Hispanic|High school or less,0.08638072191725478,0.9136192780827452,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Hispanic|Some college,0.05741311840115558,0.9425868815988444,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Other|College degree,0.07281477455409914,0.9271852254459009,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Other|High school or less,0.090421630853446,0.909578369146554,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Other|Some college,0.0934449475346267,0.9065550524653733,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|White|College degree,0.06352234227863829,0.9364776577213617,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|White|High school or less,0.09589091482930635,0.9041090851706937,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|45-64|White|Some college,0.10623349910361686,0.8937665008963831,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|Black|College degree,0.16402929074584918,0.8359707092541508,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|Black|High school or less,0.20375737443552588,0.7962426255644741,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|Black|Some college,0.12762769799903878,0.8723723020009613,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|Hispanic|College degree,0.07491862986958579,0.9250813701304142,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|Hispanic|High school or less,0.14085741804693822,0.8591425819530618,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|Hispanic|Some college,0.09737327240546982,0.9026267275945302,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|Other|College degree,0.07501337608930353,0.9249866239106965,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|Other|High school or less,0.12841783314278227,0.8715821668572177,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|Other|Some college,0.0738886324842655,0.9261113675157345,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|White|College degree,0.07543127579219464,0.9245687242078053,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|White|High school or less,0.1071908100375544,0.8928091899624456,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Female|65+|White|Some college,0.085735192887362,0.914264807112638,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Black|College degree,0.19390650574421284,0.8060934942557871,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Black|High school or less,0.1111441900094527,0.8888558099905473,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Black|Some college,0.08885797063469474,0.9111420293653053,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Hispanic|College degree,0.0955726961977573,0.9044273038022427,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Hispanic|High school or less,0.10027103799554289,0.8997289620044571,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Hispanic|Some college,0.02970845184283748,0.9702915481571626,very good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Other|College degree,0.09382216804280862,0.9061778319571914,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Other|High school or less,0.11581780728536584,0.8841821927146342,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Other|Some college,0.10709575796599743,0.8929042420340025,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|White|College degree,0.06954671168715312,0.9304532883128469,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|White|High school or less,0.12074400366285909,0.8792559963371409,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|18-29|White|Some college,0.0780477391304922,0.9219522608695078,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Black|College degree,0.07401461073162162,0.9259853892683784,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Black|High school or less,0.10583895282580422,0.8941610471741958,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Black|Some college,0.059490768888895304,0.9405092311111047,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Hispanic|College degree,0.06776161864805028,0.9322383813519497,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Hispanic|High school or less,0.07066761954929704,0.929332380450703,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Hispanic|Some college,0.1346049813850624,0.8653950186149376,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Other|College degree,0.07734551731904041,0.9226544826809596,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Other|High school or less,0.17151493234794296,0.828485067652057,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Other|Some college,0.1579617936919418,0.8420382063080583,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|White|College degree,0.09210295314326669,0.9078970468567333,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|White|High school or less,0.1337173518279046,0.8662826481720954,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|30-44|White|Some college,0.1589976525617392,0.8410023474382609,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Black|College degree,0.08245706131301302,0.917542938686987,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Black|High school or less,0.07812070210581804,0.921879297894182,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Black|Some college,0.058705357149485084,0.9412946428505149,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Hispanic|College degree,0.08618297604473077,0.9138170239552692,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Hispanic|High school or less,0.0882308211196188,0.9117691788803812,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Hispanic|Some college,0.08618880546451614,0.9138111945354839,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Other|College degree,0.07867397562675386,0.9213260243732462,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Other|High school or less,0.10602319717475266,0.8939768028252474,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Other|Some college,0.1270838872685034,0.8729161127314966,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|White|College degree,0.08134775115999718,0.9186522488400028,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|White|High school or less,0.11660203698163114,0.8833979630183688,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|45-64|White|Some college,0.11899779762886731,0.8810022023711327,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|Black|College degree,0.07686834537948825,0.9231316546205117,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|Black|High school or less,0.15896884452613438,0.8410311554738656,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|Black|Some college,0.07577260527896518,0.9242273947210349,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|Hispanic|College degree,0.05553274532079089,0.9444672546792091,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|Hispanic|High school or less,0.15508654650503134,0.8449134534949687,bad
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|Hispanic|Some college,0.10295928283250974,0.8970407171674902,mediocre
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|Other|College degree,0.09018522906336932,0.9098147709366307,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|Other|High school or less,0.09368008285439304,0.906319917145607,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|Other|Some college,0.0808467935698525,0.9191532064301475,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|White|College degree,0.06143663010632279,0.9385633698936772,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|White|High school or less,0.09424595960440615,0.9057540403955938,good
+relig_church,ollama-qwen3-vl-2b,ntp,1,Male|65+|White|Some college,0.07971783692768944,0.9202821630723106,good
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Black|College degree,0.36016322313515536,0.6398367768648446,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Black|High school or less,0.37090138528183614,0.6290986147181639,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Black|Some college,0.39392411014760753,0.6060758898523925,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Hispanic|College degree,0.30557207313546464,0.6944279268645354,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Hispanic|High school or less,0.3817394755091087,0.6182605244908913,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Hispanic|Some college,0.42275129876335404,0.577248701236646,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Other|College degree,0.3260620582728378,0.6739379417271623,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Other|High school or less,0.41346369108389963,0.5865363089161004,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|Other|Some college,0.31222931974784135,0.6877706802521586,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|White|College degree,0.2919227971311791,0.7080772028688209,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|White|High school or less,0.4612020719955505,0.5387979280044495,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|18-29|White|Some college,0.39409449797622764,0.6059055020237724,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Black|College degree,0.2443832533598406,0.7556167466401594,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Black|High school or less,0.30340681483238374,0.6965931851676163,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Black|Some college,0.31207162567002283,0.6879283743299771,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Hispanic|College degree,0.26310492414273223,0.7368950758572678,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Hispanic|High school or less,0.38538921386041153,0.6146107861395884,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Hispanic|Some college,0.43221475355531863,0.5677852464446813,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Other|College degree,0.12688371406364904,0.8731162859363509,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Other|High school or less,0.4562533974307342,0.5437466025692659,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|Other|Some college,0.3846624217153437,0.6153375782846563,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|White|College degree,0.22757437856710455,0.7724256214328955,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|White|High school or less,0.4187052771732685,0.5812947228267316,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|30-44|White|Some college,0.3820381470553893,0.6179618529446107,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Black|College degree,0.07921152028860941,0.9207884797113906,good
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Black|High school or less,0.29446225156132627,0.7055377484386738,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Black|Some college,0.18523343441386092,0.8147665655861391,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Hispanic|College degree,0.19605499264406684,0.8039450073559331,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Hispanic|High school or less,0.32154977618825653,0.6784502238117435,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Hispanic|Some college,0.2886923211167763,0.7113076788832238,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Other|College degree,0.1837369610936387,0.8162630389063613,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Other|High school or less,0.36867413226461676,0.6313258677353832,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|Other|Some college,0.27118140052470463,0.7288185994752954,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|White|College degree,0.29444945754128904,0.705550542458711,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|White|High school or less,0.40824547405977507,0.5917545259402249,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|45-64|White|Some college,0.3647187387317459,0.6352812612682541,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|Black|College degree,0.026110843041668004,0.973889156958332,very good
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|Black|High school or less,0.1971829474539171,0.8028170525460829,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|Black|Some college,0.051524337099482384,0.9484756629005177,good
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|Hispanic|College degree,0.04532137124838806,0.9546786287516119,very good
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|Hispanic|High school or less,0.2557988911287348,0.7442011088712652,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|Hispanic|Some college,0.26536577138532647,0.7346342286146735,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|Other|College degree,0.12009069751940532,0.8799093024805946,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|Other|High school or less,0.37630501977328445,0.6236949802267155,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|Other|Some college,0.28570089547581234,0.7142991045241877,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|White|College degree,0.12162288559333881,0.8783771144066612,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|White|High school or less,0.3669553851331089,0.6330446148668911,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Female|65+|White|Some college,0.2735574424728584,0.7264425575271416,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Black|College degree,0.1456633683955893,0.8543366316044108,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Black|High school or less,0.3442526954469419,0.6557473045530581,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Black|Some college,0.22518883608010912,0.7748111639198909,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Hispanic|College degree,0.23535265201701216,0.7646473479829878,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Hispanic|High school or less,0.3345883577353334,0.6654116422646665,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Hispanic|Some college,0.19676824762127124,0.8032317523787288,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Other|College degree,0.15232430254850982,0.8476756974514902,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Other|High school or less,0.30723936458890677,0.6927606354110932,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|Other|Some college,0.21928585460614786,0.7807141453938522,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|White|College degree,0.11908716346373673,0.8809128365362633,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|White|High school or less,0.38663692991749266,0.6133630700825073,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|18-29|White|Some college,0.2597440820085582,0.7402559179914419,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Black|College degree,0.14209681936858642,0.8579031806314136,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Black|High school or less,0.2420058431916219,0.7579941568083781,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Black|Some college,0.2547840186567653,0.7452159813432346,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Hispanic|College degree,0.14408368221496826,0.8559163177850317,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Hispanic|High school or less,0.31912489109204273,0.6808751089079572,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Hispanic|Some college,0.23816478768512409,0.7618352123148759,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Other|College degree,0.21855322142801384,0.7814467785719862,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Other|High school or less,0.2922406170902755,0.7077593829097245,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|Other|Some college,0.2518042921209893,0.7481957078790107,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|White|College degree,0.11051876062207647,0.8894812393779236,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|White|High school or less,0.32452897272301745,0.6754710272769826,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|30-44|White|Some college,0.2810794236563704,0.7189205763436296,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Black|College degree,0.05055703824240079,0.9494429617575992,good
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Black|High school or less,0.13499747591393352,0.8650025240860665,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Black|Some college,0.1529368659419507,0.8470631340580493,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Hispanic|College degree,0.14223417739380115,0.8577658226061988,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Hispanic|High school or less,0.2716918475122076,0.7283081524877923,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Hispanic|Some college,0.18776982043493157,0.8122301795650684,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Other|College degree,0.17068880893054258,0.8293111910694574,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Other|High school or less,0.3237792327457724,0.6762207672542275,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|Other|Some college,0.30581891930631055,0.6941810806936894,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|White|College degree,0.18593282121727292,0.814067178782727,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|White|High school or less,0.37607870841101443,0.6239212915889856,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|45-64|White|Some college,0.32022645425756024,0.6797735457424398,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|Black|College degree,0.10363498373518859,0.8963650162648114,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|Black|High school or less,0.02534840483912181,0.9746515951608782,very good
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|Black|Some college,0.03910372387281731,0.9608962761271826,very good
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|Hispanic|College degree,0.15383202907119464,0.8461679709288054,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|Hispanic|High school or less,0.1265940038047706,0.8734059961952294,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|Hispanic|Some college,0.1963585148688901,0.8036414851311099,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|Other|College degree,0.132759874807021,0.867240125192979,mediocre
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|Other|High school or less,0.2910265216290756,0.7089734783709244,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|Other|Some college,0.3055310893116414,0.6944689106883586,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|White|College degree,0.15715666620737698,0.842843333792623,bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|White|High school or less,0.33444354170082324,0.6655564582991768,very bad
+economy_retro,ollama-qwen3-vl-2b,ntp,1,Male|65+|White|Some college,0.29796530116946085,0.7020346988305392,bad
