@@ -1,0 +1,35 @@
+- column: year
+  question: What year is it?
+- column: state
+  question: In which state of the United States do you live?
+- column: age
+  question: How old are you?
+- column: gender
+  question: What is your gender? Is it 'A. Male' or 'B. Female'?
+  answers: {Male: A. Male, Female: B. Female}
+- column: race
+  question: >-
+    What racial or ethnic group best describes you? Is it 'A. White' or 'B. Black' or
+    'C. Hispanic' or 'D. Asian' or 'E. Native American' or 'F. Mixed' or 'G. Other' or
+    'H. Middle Eastern'?
+  answers:
+    White: A. White
+    Black: B. Black
+    Hispanic: C. Hispanic
+    Asian: D. Asian
+    Native American: E. Native American
+    Mixed: F. Mixed
+    Other: G. Other
+    Middle Eastern: H. Middle Eastern
+- column: educ
+  question: >-
+    What is the highest level of education you have completed? Is it 'A. No high school'
+    or 'B. High school graduate' or 'C. Some college' or 'D. 2-year degree' or
+    'E. 4-year degree' or 'F. Post-graduate'?
+  answers:
+    No HS: A. No high school
+    High School Graduate: B. High school graduate
+    Some College: C. Some college
+    2-Year: D. 2-year degree
+    4-Year: E. 4-year degree
+    Post-Grad: F. Post-graduate
