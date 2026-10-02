@@ -1,0 +1,1997 @@
+pid,cell_id,sex,age,party,education,race,ideology
+1,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",Black,Moderate
+2,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Very liberal
+3,Male|65+|Independent,Male,65+,Independent,"Some college, no degree",White,Moderate
+4,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+5,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,White,Moderate
+6,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+7,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+8,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,Black,Liberal
+9,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+10,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Other,Very liberal
+11,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+12,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Conservative
+13,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+14,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+15,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,White,Moderate
+16,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Conservative
+17,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+18,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Liberal
+19,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Liberal
+20,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,White,Conservative
+21,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Moderate
+22,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Other,Liberal
+23,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Moderate
+24,Male|18-29|Republican,Male,18-29,Republican,High school graduate,White,Very conservative
+25,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Moderate
+26,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Very liberal
+27,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",White,Liberal
+28,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Liberal
+29,Female|65+|Independent,Female,65+,Independent,High school graduate,White,Liberal
+30,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+31,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+32,Male|30-49|Independent,Male,30-49,Independent,High school graduate,Hispanic,Very liberal
+33,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+34,Female|18-29|Independent,Female,18-29,Independent,High school graduate,Black,Moderate
+35,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Very conservative
+36,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+37,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Other,Very liberal
+38,Female|50-64|Independent,Female,50-64,Independent,High school graduate,White,Conservative
+39,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Very conservative
+40,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,White,Conservative
+41,Female|18-29|Republican,Female,18-29,Republican,College graduate/some postgrad,White,Conservative
+42,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,White,Moderate
+43,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Black,Moderate
+44,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Hispanic,Very liberal
+45,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+46,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Asian,Moderate
+47,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+48,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,Black,Conservative
+49,Female|30-49|Independent,Female,30-49,Independent,High school graduate,White,Moderate
+50,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Liberal
+51,Male|50-64|Independent,Male,50-64,Independent,High school graduate,White,Moderate
+52,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+53,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Moderate
+54,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Conservative
+55,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+56,Female|65+|Republican,Female,65+,Republican,High school graduate,White,Conservative
+57,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,Black,Liberal
+58,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Moderate
+59,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+60,Male|50-64|Republican,Male,50-64,Republican,High school graduate,White,Conservative
+61,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+62,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+63,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Very conservative
+64,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,White,Conservative
+65,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",Hispanic,Very liberal
+66,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Asian,Moderate
+67,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Very liberal
+68,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+69,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+70,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+71,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Hispanic,Moderate
+72,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+73,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,White,Liberal
+74,Male|65+|Democrat,Male,65+,Democrat,Associate's degree,White,Moderate
+75,Female|50-64|Democrat,Female,50-64,Democrat,High school graduate,White,Moderate
+76,Female|65+|Republican,Female,65+,Republican,"Some college, no degree",White,Very conservative
+77,Female|50-64|Independent,Female,50-64,Independent,High school graduate,White,Moderate
+78,Male|65+|Republican,Male,65+,Republican,Associate's degree,White,Very conservative
+79,Male|65+|Independent,Male,65+,Independent,Associate's degree,White,Moderate
+80,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,White,Very conservative
+81,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+82,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Liberal
+83,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Moderate
+84,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Liberal
+85,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Conservative
+86,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+87,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Liberal
+88,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Conservative
+89,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Liberal
+90,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Asian,Very liberal
+91,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+92,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",White,Moderate
+93,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,Asian,Liberal
+94,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Asian,Moderate
+95,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+96,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",Other,Moderate
+97,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Liberal
+99,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,Other,Moderate
+100,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Very liberal
+101,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,White,Liberal
+102,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,Black,Very conservative
+103,Female|18-29|Republican,Female,18-29,Republican,College graduate/some postgrad,White,Very conservative
+104,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,White,Conservative
+105,Male|50-64|Independent,Male,50-64,Independent,High school graduate,White,Moderate
+106,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+107,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+108,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Moderate
+109,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Conservative
+110,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Very conservative
+111,Male|18-29|Republican,Male,18-29,Republican,High school graduate,Black,Conservative
+112,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Asian,Liberal
+113,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+114,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+115,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Asian,Liberal
+116,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Moderate
+117,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Liberal
+118,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Conservative
+119,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+120,Male|65+|Independent,Male,65+,Independent,Associate's degree,White,Very conservative
+121,Male|65+|Independent,Male,65+,Independent,Associate's degree,White,Conservative
+122,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Conservative
+123,Male|65+|Republican,Male,65+,Republican,"Some college, no degree",White,Conservative
+124,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+125,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Very conservative
+126,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Moderate
+128,Female|65+|Republican,Female,65+,Republican,Postgraduate,White,Conservative
+129,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,Asian,Very liberal
+130,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Other,Moderate
+131,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+132,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Conservative
+133,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Hispanic,Moderate
+134,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+135,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Very liberal
+136,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Moderate
+137,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+138,Female|30-49|Independent,Female,30-49,Independent,High school graduate,White,Liberal
+139,Male|30-49|Republican,Male,30-49,Republican,High school graduate,White,Conservative
+140,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Conservative
+141,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Liberal
+142,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+143,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,Black,Very liberal
+144,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+145,Female|18-29|Democrat,Female,18-29,Democrat,Associate's degree,Hispanic,Moderate
+146,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Moderate
+147,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Hispanic,Conservative
+148,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+149,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,White,Liberal
+150,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Very liberal
+151,Male|18-29|Republican,Male,18-29,Republican,High school graduate,Hispanic,Conservative
+152,Female|50-64|Independent,Female,50-64,Independent,High school graduate,White,Very conservative
+153,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+154,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+155,Female|18-29|Republican,Female,18-29,Republican,High school graduate,Black,Conservative
+156,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",White,Very liberal
+157,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Liberal
+158,Male|65+|Democrat,Male,65+,Democrat,Associate's degree,White,Liberal
+159,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+160,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+161,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Conservative
+162,Female|18-29|Republican,Female,18-29,Republican,Associate's degree,White,Very conservative
+163,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+164,Female|50-64|Independent,Female,50-64,Independent,Less than high school,White,Moderate
+165,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,Hispanic,Very conservative
+166,Male|65+|Republican,Male,65+,Republican,"Some college, no degree",White,Conservative
+167,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Moderate
+168,Female|65+|Republican,Female,65+,Republican,College graduate/some postgrad,White,Very conservative
+169,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Moderate
+170,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Conservative
+171,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+172,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+173,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+174,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Moderate
+175,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+176,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Liberal
+177,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+178,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Other,Moderate
+179,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+180,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Moderate
+181,Male|50-64|Democrat,Male,50-64,Democrat,Associate's degree,White,Liberal
+182,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+183,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+184,Female|65+|Republican,Female,65+,Republican,"Some college, no degree",White,Conservative
+185,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+186,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Black,Very liberal
+187,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,White,Very liberal
+188,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+189,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Moderate
+190,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+191,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+192,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+193,Female|65+|Republican,Female,65+,Republican,High school graduate,White,Very conservative
+194,Female|65+|Independent,Female,65+,Independent,Associate's degree,White,Moderate
+195,Male|50-64|Democrat,Male,50-64,Democrat,Associate's degree,White,Very liberal
+196,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+197,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+198,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Very liberal
+199,Female|65+|Independent,Female,65+,Independent,"Some college, no degree",White,Moderate
+200,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Very conservative
+201,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Liberal
+202,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Black,Liberal
+203,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Very conservative
+204,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Liberal
+205,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Hispanic,Moderate
+206,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Very conservative
+207,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Black,Conservative
+208,Female|65+|Republican,Female,65+,Republican,High school graduate,White,Conservative
+209,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Conservative
+210,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,Black,Moderate
+211,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,White,Conservative
+212,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Other,Conservative
+213,Female|65+|Democrat,Female,65+,Democrat,High school graduate,White,Liberal
+214,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,Black,Moderate
+215,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Liberal
+216,Male|18-29|Republican,Male,18-29,Republican,High school graduate,Black,Conservative
+217,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+218,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+219,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+220,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Very conservative
+221,Male|65+|Republican,Male,65+,Republican,"Some college, no degree",White,Very conservative
+222,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+223,Male|65+|Republican,Male,65+,Republican,"Some college, no degree",Black,Very conservative
+224,Male|50-64|Democrat,Male,50-64,Democrat,Associate's degree,Black,Liberal
+225,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+226,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,Black,Moderate
+227,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Black,Liberal
+228,Female|50-64|Independent,Female,50-64,Independent,High school graduate,Other,Conservative
+229,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Very liberal
+230,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Moderate
+231,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Very conservative
+232,Female|65+|Republican,Female,65+,Republican,"Some college, no degree",White,Very conservative
+233,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,Hispanic,Liberal
+234,Female|65+|Independent,Female,65+,Independent,"Some college, no degree",White,Moderate
+235,Male|18-29|Independent,Male,18-29,Independent,Associate's degree,White,Moderate
+237,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,White,Very liberal
+238,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Liberal
+239,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Moderate
+240,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Other,Moderate
+241,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Asian,Moderate
+242,Female|18-29|Republican,Female,18-29,Republican,Postgraduate,White,Very conservative
+243,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+244,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+245,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Moderate
+246,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+247,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,Black,Conservative
+248,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Very conservative
+249,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+250,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+251,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+252,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+253,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+254,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Conservative
+255,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+256,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,Black,Conservative
+257,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,Asian,Conservative
+258,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Very conservative
+259,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,White,Moderate
+260,Male|65+|Republican,Male,65+,Republican,Postgraduate,Black,Very conservative
+261,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+262,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Very conservative
+263,Female|30-49|Republican,Female,30-49,Republican,High school graduate,White,Very conservative
+264,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Liberal
+266,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Moderate
+267,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Hispanic,Moderate
+268,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Very liberal
+269,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Asian,Moderate
+270,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+271,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Liberal
+272,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Liberal
+273,Male|65+|Republican,Male,65+,Republican,Associate's degree,Hispanic,Conservative
+274,Female|18-29|Republican,Female,18-29,Republican,Associate's degree,White,Very conservative
+275,Male|65+|Democrat,Male,65+,Democrat,"Some college, no degree",White,Liberal
+276,Male|50-64|Independent,Male,50-64,Independent,High school graduate,White,Moderate
+277,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+278,Male|65+|Democrat,Male,65+,Democrat,"Some college, no degree",White,Liberal
+279,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+280,Male|65+|Democrat,Male,65+,Democrat,Associate's degree,White,Very liberal
+281,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Black,Moderate
+282,Male|18-29|Democrat,Male,18-29,Democrat,Postgraduate,White,Very liberal
+283,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+284,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Black,Moderate
+285,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Conservative
+286,Male|65+|Republican,Male,65+,Republican,Postgraduate,Black,Very conservative
+287,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Very conservative
+288,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,Black,Very liberal
+289,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Moderate
+290,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Hispanic,Very liberal
+291,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Conservative
+292,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Moderate
+293,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Very liberal
+294,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Black,Liberal
+295,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,White,Very liberal
+296,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,Hispanic,Conservative
+297,Female|65+|Republican,Female,65+,Republican,Associate's degree,White,Conservative
+298,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Conservative
+299,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,Black,Liberal
+300,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+301,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+302,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Other,Conservative
+303,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Liberal
+304,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+305,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Hispanic,Conservative
+306,Male|65+|Independent,Male,65+,Independent,High school graduate,White,Liberal
+307,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Very conservative
+308,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,Asian,Very liberal
+309,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+310,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Liberal
+311,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Moderate
+312,Female|50-64|Republican,Female,50-64,Republican,High school graduate,Hispanic,Conservative
+313,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Very liberal
+314,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Very conservative
+315,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+316,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+317,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Other,Liberal
+318,Female|30-49|Republican,Female,30-49,Republican,High school graduate,White,Conservative
+319,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,Black,Moderate
+320,Male|65+|Independent,Male,65+,Independent,"Some college, no degree",White,Liberal
+321,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Moderate
+322,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Black,Liberal
+323,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,Black,Liberal
+324,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+325,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+326,Female|65+|Republican,Female,65+,Republican,Associate's degree,White,Conservative
+327,Male|65+|Republican,Male,65+,Republican,Associate's degree,White,Very conservative
+328,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Asian,Moderate
+329,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Liberal
+330,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Other,Liberal
+331,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Conservative
+332,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,Hispanic,Conservative
+333,Female|65+|Republican,Female,65+,Republican,Postgraduate,White,Very liberal
+334,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+335,Male|65+|Republican,Male,65+,Republican,Associate's degree,Asian,Conservative
+336,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Hispanic,Conservative
+337,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Conservative
+338,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Black,Conservative
+339,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Black,Liberal
+340,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Conservative
+341,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+342,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Asian,Liberal
+343,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+344,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Hispanic,Liberal
+345,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+346,Male|30-49|Independent,Male,30-49,Independent,High school graduate,Black,Moderate
+347,Female|65+|Independent,Female,65+,Independent,Associate's degree,White,Moderate
+348,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Black,Very conservative
+349,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+350,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,Hispanic,Conservative
+351,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Asian,Liberal
+352,Female|65+|Independent,Female,65+,Independent,Associate's degree,White,Moderate
+353,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,Hispanic,Very conservative
+354,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+355,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,Hispanic,Moderate
+356,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,Other,Moderate
+357,Male|30-49|Republican,Male,30-49,Republican,High school graduate,White,Conservative
+358,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+359,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Moderate
+360,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Conservative
+361,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Liberal
+362,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+364,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Moderate
+365,Female|18-29|Republican,Female,18-29,Republican,Postgraduate,Black,Moderate
+366,Female|50-64|Independent,Female,50-64,Independent,High school graduate,White,Moderate
+367,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+368,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+369,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",White,Moderate
+370,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+371,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+372,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Conservative
+373,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Very liberal
+374,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+375,Male|65+|Democrat,Male,65+,Democrat,Associate's degree,White,Liberal
+376,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Black,Liberal
+377,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Black,Conservative
+378,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Asian,Liberal
+379,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Other,Moderate
+380,Female|18-29|Republican,Female,18-29,Republican,College graduate/some postgrad,White,Conservative
+381,Male|30-49|Independent,Male,30-49,Independent,Postgraduate,White,Moderate
+382,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+383,Male|65+|Republican,Male,65+,Republican,Associate's degree,White,Conservative
+384,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,Black,Moderate
+385,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+386,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+388,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+389,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Moderate
+390,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Conservative
+391,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Conservative
+392,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",Black,Very liberal
+393,Male|50-64|Democrat,Male,50-64,Democrat,Associate's degree,Hispanic,Moderate
+394,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+395,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,Black,Very conservative
+396,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,Hispanic,Liberal
+397,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+398,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,Hispanic,Moderate
+399,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,Other,Liberal
+400,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+401,Male|18-29|Independent,Male,18-29,Independent,Less than high school,Hispanic,Moderate
+402,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,Asian,Conservative
+403,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Black,Very liberal
+404,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Conservative
+405,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+406,Male|18-29|Independent,Male,18-29,Independent,High school graduate,White,Moderate
+407,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Hispanic,Moderate
+408,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+409,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+410,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Asian,Liberal
+411,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+412,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+413,Female|30-49|Independent,Female,30-49,Independent,High school graduate,White,Moderate
+414,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+415,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+416,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+417,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,White,Liberal
+418,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Conservative
+419,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+420,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Moderate
+421,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Very conservative
+422,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+423,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Black,Conservative
+424,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,Other,Moderate
+425,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Conservative
+426,Female|18-29|Republican,Female,18-29,Republican,College graduate/some postgrad,White,Moderate
+427,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,Black,Liberal
+428,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Black,Conservative
+429,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Very liberal
+430,Female|30-49|Republican,Female,30-49,Republican,High school graduate,White,Conservative
+431,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Moderate
+432,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+433,Female|18-29|Independent,Female,18-29,Independent,High school graduate,White,Moderate
+434,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Liberal
+435,Male|50-64|Republican,Male,50-64,Republican,High school graduate,White,Conservative
+436,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Liberal
+437,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Liberal
+438,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Hispanic,Liberal
+439,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+440,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,White,Moderate
+441,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,Black,Conservative
+442,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+443,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Black,Very liberal
+444,Male|18-29|Republican,Male,18-29,Republican,Postgraduate,White,Very conservative
+445,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Moderate
+446,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Liberal
+447,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,Asian,Conservative
+448,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Moderate
+449,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+450,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,White,Liberal
+451,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+452,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,White,Conservative
+453,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",Black,Moderate
+454,Male|30-49|Independent,Male,30-49,Independent,Postgraduate,White,Moderate
+455,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,Asian,Conservative
+456,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Liberal
+457,Female|65+|Republican,Female,65+,Republican,Associate's degree,White,Conservative
+458,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,Black,Moderate
+459,Female|50-64|Democrat,Female,50-64,Democrat,High school graduate,White,Liberal
+460,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Liberal
+461,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Very liberal
+462,Female|65+|Republican,Female,65+,Republican,"Some college, no degree",White,Conservative
+463,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+464,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Hispanic,Liberal
+465,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Liberal
+466,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Liberal
+467,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Liberal
+468,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+469,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Black,Conservative
+470,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Hispanic,Liberal
+471,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Moderate
+472,Male|65+|Republican,Male,65+,Republican,"Some college, no degree",White,Conservative
+473,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Very liberal
+475,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Moderate
+476,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+477,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+478,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Moderate
+479,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Very conservative
+480,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Conservative
+481,Female|18-29|Republican,Female,18-29,Republican,High school graduate,White,Conservative
+482,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Liberal
+483,Female|30-49|Republican,Female,30-49,Republican,High school graduate,White,Conservative
+484,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,Other,Moderate
+485,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+486,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Asian,Liberal
+487,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",Black,Conservative
+488,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+490,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Moderate
+491,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,White,Liberal
+492,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+493,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+494,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Liberal
+495,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,Black,Moderate
+496,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,White,Moderate
+497,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+499,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+500,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Other,Very liberal
+501,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Liberal
+502,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Liberal
+503,Female|65+|Independent,Female,65+,Independent,High school graduate,White,Liberal
+504,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,Other,Moderate
+505,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+506,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Very conservative
+507,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Black,Conservative
+508,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,Hispanic,Liberal
+509,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+510,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,White,Conservative
+511,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Moderate
+512,Female|18-29|Republican,Female,18-29,Republican,College graduate/some postgrad,White,Very conservative
+513,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Asian,Very liberal
+514,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Moderate
+515,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Asian,Moderate
+516,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,Other,Liberal
+517,Female|18-29|Independent,Female,18-29,Independent,Associate's degree,Hispanic,Liberal
+518,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Moderate
+519,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Conservative
+520,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Conservative
+521,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Liberal
+522,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Very liberal
+523,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Conservative
+524,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Very liberal
+525,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,Asian,Moderate
+526,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Very conservative
+527,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",White,Moderate
+528,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Very liberal
+529,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+530,Male|65+|Independent,Male,65+,Independent,High school graduate,White,Moderate
+531,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Moderate
+532,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Asian,Liberal
+533,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Liberal
+534,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Moderate
+535,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Black,Very liberal
+536,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Very conservative
+537,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Hispanic,Very liberal
+539,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Liberal
+540,Female|65+|Independent,Female,65+,Independent,College graduate/some postgrad,Asian,Moderate
+541,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Moderate
+542,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+543,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Asian,Moderate
+544,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,Hispanic,Liberal
+545,Female|50-64|Democrat,Female,50-64,Democrat,High school graduate,Hispanic,Moderate
+546,Male|30-49|Republican,Male,30-49,Republican,High school graduate,Hispanic,Conservative
+547,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Moderate
+548,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,Other,Conservative
+549,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Liberal
+550,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+551,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Black,Moderate
+552,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+553,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Conservative
+554,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Moderate
+555,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",White,Moderate
+557,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Asian,Moderate
+558,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very liberal
+559,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,White,Very liberal
+560,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+561,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Other,Liberal
+562,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Liberal
+563,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+564,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Hispanic,Moderate
+565,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Hispanic,Liberal
+566,Female|18-29|Independent,Female,18-29,Independent,High school graduate,Black,Conservative
+567,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Very liberal
+568,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+569,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,Hispanic,Conservative
+570,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Very liberal
+571,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Asian,Moderate
+572,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Conservative
+573,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+574,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Conservative
+575,Female|65+|Republican,Female,65+,Republican,Postgraduate,White,Very conservative
+576,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+578,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+579,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+580,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Conservative
+581,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Conservative
+582,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,Hispanic,Moderate
+583,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+584,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Black,Conservative
+585,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,Asian,Conservative
+586,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Moderate
+587,Male|18-29|Independent,Male,18-29,Independent,High school graduate,White,Moderate
+588,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,Hispanic,Very liberal
+589,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Liberal
+590,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,Asian,Liberal
+591,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Moderate
+593,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Moderate
+594,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Liberal
+595,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,Black,Liberal
+596,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+597,Female|50-64|Democrat,Female,50-64,Democrat,High school graduate,White,Very liberal
+598,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+599,Male|65+|Independent,Male,65+,Independent,"Some college, no degree",White,Moderate
+600,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Very liberal
+601,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Very liberal
+602,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",White,Very liberal
+603,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Very liberal
+604,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,Asian,Conservative
+605,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Black,Liberal
+606,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Moderate
+607,Male|30-49|Independent,Male,30-49,Independent,Less than high school,Black,Liberal
+608,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Moderate
+609,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Moderate
+610,Male|50-64|Democrat,Male,50-64,Democrat,Associate's degree,White,Liberal
+611,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Hispanic,Liberal
+612,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Moderate
+613,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+614,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,Hispanic,Liberal
+615,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+616,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+617,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Liberal
+618,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Hispanic,Liberal
+619,Male|65+|Republican,Male,65+,Republican,"Some college, no degree",White,Conservative
+620,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+621,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Other,Liberal
+622,Female|65+|Independent,Female,65+,Independent,Associate's degree,White,Moderate
+623,Male|65+|Republican,Male,65+,Republican,"Some college, no degree",White,Very conservative
+624,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Liberal
+625,Male|30-49|Independent,Male,30-49,Independent,High school graduate,Black,Liberal
+626,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+627,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,Asian,Very conservative
+628,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Black,Moderate
+630,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Very liberal
+631,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Liberal
+632,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Moderate
+633,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Other,Moderate
+634,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,White,Very liberal
+635,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+636,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",White,Moderate
+637,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Liberal
+638,Female|65+|Republican,Female,65+,Republican,"Some college, no degree",White,Conservative
+640,Male|50-64|Independent,Male,50-64,Independent,High school graduate,White,Moderate
+641,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,Asian,Moderate
+642,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",Black,Conservative
+643,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Very liberal
+644,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+645,Male|65+|Republican,Male,65+,Republican,Associate's degree,White,Conservative
+646,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Very liberal
+647,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Other,Moderate
+648,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Black,Liberal
+651,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,White,Moderate
+652,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+653,Male|18-29|Republican,Male,18-29,Republican,High school graduate,Hispanic,Very conservative
+654,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Black,Liberal
+655,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Black,Liberal
+656,Female|30-49|Republican,Female,30-49,Republican,High school graduate,White,Very liberal
+657,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Moderate
+658,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Moderate
+659,Male|30-49|Independent,Male,30-49,Independent,Postgraduate,White,Moderate
+660,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+661,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+662,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+663,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Very conservative
+664,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",Other,Moderate
+665,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+666,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Black,Very liberal
+667,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+668,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+669,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Conservative
+670,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+672,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+673,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+674,Male|30-49|Republican,Male,30-49,Republican,High school graduate,White,Conservative
+675,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Very liberal
+676,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",Hispanic,Moderate
+677,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",White,Liberal
+678,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,Black,Liberal
+679,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",White,Moderate
+680,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Very liberal
+681,Female|18-29|Independent,Female,18-29,Independent,High school graduate,White,Moderate
+682,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Very liberal
+683,Female|65+|Independent,Female,65+,Independent,College graduate/some postgrad,White,Conservative
+684,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,White,Very liberal
+685,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Very liberal
+686,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+687,Female|18-29|Republican,Female,18-29,Republican,High school graduate,White,Conservative
+688,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",Hispanic,Very conservative
+689,Male|18-29|Republican,Male,18-29,Republican,Postgraduate,White,Very conservative
+690,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,Black,Very liberal
+691,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Moderate
+692,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+693,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Other,Liberal
+694,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+695,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",White,Very liberal
+696,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Very conservative
+697,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+698,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Very liberal
+699,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Other,Very liberal
+700,Male|65+|Independent,Male,65+,Independent,"Some college, no degree",White,Moderate
+701,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+702,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,Hispanic,Moderate
+703,Male|30-49|Independent,Male,30-49,Independent,High school graduate,Black,Moderate
+704,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,Hispanic,Moderate
+705,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+706,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Very liberal
+707,Female|30-49|Democrat,Female,30-49,Democrat,Less than high school,White,Very liberal
+708,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Very conservative
+709,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Asian,Liberal
+710,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Other,Moderate
+711,Female|65+|Republican,Female,65+,Republican,High school graduate,White,Very conservative
+712,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Conservative
+713,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+714,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,Asian,Very liberal
+715,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Liberal
+716,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,Black,Moderate
+717,Female|65+|Republican,Female,65+,Republican,Postgraduate,White,Conservative
+718,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Moderate
+719,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Very liberal
+720,Female|65+|Republican,Female,65+,Republican,College graduate/some postgrad,White,Very conservative
+721,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Asian,Very liberal
+722,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,White,Moderate
+723,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+724,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+725,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+726,Male|50-64|Independent,Male,50-64,Independent,Less than high school,White,Conservative
+727,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Liberal
+728,Female|50-64|Independent,Female,50-64,Independent,High school graduate,White,Moderate
+729,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",White,Liberal
+730,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Liberal
+731,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Black,Liberal
+732,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Liberal
+733,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Liberal
+734,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Liberal
+735,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Other,Very liberal
+736,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Moderate
+737,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Other,Liberal
+739,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+740,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Moderate
+741,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Moderate
+742,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+743,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Conservative
+744,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+745,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+746,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Liberal
+747,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Hispanic,Liberal
+748,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Other,Liberal
+749,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Conservative
+750,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+751,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+752,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",Black,Very liberal
+753,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Hispanic,Moderate
+754,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Very liberal
+755,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Black,Moderate
+756,Male|30-49|Republican,Male,30-49,Republican,High school graduate,White,Conservative
+757,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Liberal
+758,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",Black,Moderate
+759,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Hispanic,Very liberal
+760,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+761,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Very liberal
+762,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",Black,Moderate
+763,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Liberal
+764,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Conservative
+765,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Liberal
+766,Female|18-29|Republican,Female,18-29,Republican,Postgraduate,White,Conservative
+767,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+768,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Very conservative
+769,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Asian,Liberal
+770,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Very conservative
+771,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+772,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Conservative
+773,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Hispanic,Very liberal
+774,Male|65+|Democrat,Male,65+,Democrat,High school graduate,White,Liberal
+775,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+776,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Asian,Very liberal
+777,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+778,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Moderate
+779,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Liberal
+780,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Conservative
+781,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+782,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Liberal
+783,Female|30-49|Republican,Female,30-49,Republican,High school graduate,White,Conservative
+784,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Asian,Moderate
+786,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,White,Liberal
+787,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Black,Moderate
+788,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+789,Female|50-64|Republican,Female,50-64,Republican,High school graduate,Black,Conservative
+790,Female|50-64|Democrat,Female,50-64,Democrat,High school graduate,Black,Moderate
+791,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Very conservative
+792,Female|30-49|Republican,Female,30-49,Republican,High school graduate,White,Moderate
+793,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Liberal
+794,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Asian,Very liberal
+795,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Black,Very liberal
+796,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,White,Liberal
+797,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Hispanic,Very liberal
+798,Female|30-49|Independent,Female,30-49,Independent,High school graduate,White,Very liberal
+799,Male|18-29|Democrat,Male,18-29,Democrat,Associate's degree,Hispanic,Very liberal
+800,Female|50-64|Republican,Female,50-64,Republican,High school graduate,Hispanic,Conservative
+801,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",Black,Liberal
+802,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+803,Male|30-49|Independent,Male,30-49,Independent,High school graduate,Other,Liberal
+804,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+805,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Conservative
+806,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Very liberal
+807,Female|18-29|Republican,Female,18-29,Republican,"Some college, no degree",White,Conservative
+808,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,Asian,Moderate
+809,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Moderate
+810,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+811,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",Other,Moderate
+812,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,White,Liberal
+813,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+814,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+815,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+816,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",Hispanic,Moderate
+817,Male|18-29|Republican,Male,18-29,Republican,Associate's degree,White,Moderate
+818,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+819,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",White,Liberal
+820,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Hispanic,Moderate
+821,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Other,Moderate
+822,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,Hispanic,Very conservative
+823,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+824,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Liberal
+825,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Conservative
+826,Female|65+|Independent,Female,65+,Independent,"Some college, no degree",White,Liberal
+827,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+828,Male|65+|Independent,Male,65+,Independent,Associate's degree,White,Moderate
+829,Male|65+|Democrat,Male,65+,Democrat,"Some college, no degree",White,Liberal
+830,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Liberal
+831,Male|50-64|Republican,Male,50-64,Republican,High school graduate,White,Very conservative
+832,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",White,Liberal
+833,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Liberal
+834,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Other,Moderate
+835,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Very liberal
+836,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Very liberal
+837,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Very liberal
+838,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Moderate
+839,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Black,Moderate
+840,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,White,Moderate
+841,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,Black,Conservative
+842,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Asian,Moderate
+843,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Very liberal
+844,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Asian,Moderate
+845,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Liberal
+846,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",White,Very liberal
+847,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+848,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Asian,Liberal
+849,Male|65+|Democrat,Male,65+,Democrat,"Some college, no degree",White,Liberal
+850,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+851,Female|65+|Independent,Female,65+,Independent,Associate's degree,Other,Moderate
+852,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Asian,Moderate
+854,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Moderate
+855,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,White,Moderate
+856,Female|65+|Republican,Female,65+,Republican,"Some college, no degree",Black,Moderate
+857,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Liberal
+858,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Black,Very liberal
+859,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Other,Conservative
+860,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+861,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+862,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Hispanic,Liberal
+863,Male|65+|Democrat,Male,65+,Democrat,Associate's degree,Hispanic,Moderate
+864,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Very conservative
+865,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+866,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+867,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Other,Moderate
+868,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Very conservative
+869,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Conservative
+870,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,Asian,Conservative
+871,Female|65+|Republican,Female,65+,Republican,Postgraduate,Hispanic,Conservative
+872,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",Black,Liberal
+873,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+874,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Moderate
+875,Male|18-29|Independent,Male,18-29,Independent,High school graduate,Black,Moderate
+876,Female|65+|Independent,Female,65+,Independent,Associate's degree,Black,Moderate
+877,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Very liberal
+878,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+879,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+880,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+881,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Conservative
+882,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Hispanic,Liberal
+883,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,White,Moderate
+884,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Other,Moderate
+885,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Liberal
+886,Female|65+|Independent,Female,65+,Independent,Postgraduate,White,Moderate
+888,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Very liberal
+889,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Very liberal
+890,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Very conservative
+891,Female|65+|Republican,Female,65+,Republican,College graduate/some postgrad,White,Conservative
+892,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Black,Moderate
+893,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+894,Female|65+|Independent,Female,65+,Independent,Associate's degree,White,Moderate
+895,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,Asian,Moderate
+896,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,Black,Liberal
+897,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Moderate
+898,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Conservative
+899,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+900,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+901,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Black,Moderate
+902,Female|65+|Independent,Female,65+,Independent,Associate's degree,White,Moderate
+903,Female|18-29|Republican,Female,18-29,Republican,"Some college, no degree",Hispanic,Conservative
+904,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",White,Liberal
+905,Male|50-64|Independent,Male,50-64,Independent,High school graduate,White,Moderate
+906,Male|18-29|Republican,Male,18-29,Republican,Associate's degree,White,Moderate
+907,Female|50-64|Democrat,Female,50-64,Democrat,High school graduate,Other,Moderate
+908,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,Asian,Liberal
+909,Female|50-64|Independent,Female,50-64,Independent,High school graduate,White,Moderate
+910,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Conservative
+911,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+912,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Moderate
+913,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+914,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,Hispanic,Conservative
+915,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+916,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,White,Very conservative
+917,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Very liberal
+918,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Conservative
+919,Female|65+|Republican,Female,65+,Republican,Postgraduate,White,Conservative
+920,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Black,Moderate
+921,Female|30-49|Independent,Female,30-49,Independent,High school graduate,Hispanic,Moderate
+922,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Moderate
+923,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Very liberal
+924,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+925,Female|65+|Independent,Female,65+,Independent,Associate's degree,White,Moderate
+926,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Moderate
+927,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Conservative
+928,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,White,Liberal
+929,Male|18-29|Republican,Male,18-29,Republican,Associate's degree,White,Conservative
+930,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Moderate
+931,Female|65+|Independent,Female,65+,Independent,High school graduate,White,Moderate
+932,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,Hispanic,Liberal
+933,Female|65+|Republican,Female,65+,Republican,"Some college, no degree",Other,Conservative
+934,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Moderate
+935,Male|30-49|Independent,Male,30-49,Independent,Postgraduate,White,Moderate
+936,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+937,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Black,Liberal
+938,Male|30-49|Democrat,Male,30-49,Democrat,Less than high school,White,Liberal
+939,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",Hispanic,Moderate
+940,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",White,Liberal
+941,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",Black,Moderate
+942,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,White,Liberal
+943,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+944,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Moderate
+945,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,White,Liberal
+947,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,Other,Moderate
+948,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+949,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+950,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Hispanic,Liberal
+951,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",Hispanic,Conservative
+952,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Black,Liberal
+953,Male|50-64|Republican,Male,50-64,Republican,High school graduate,White,Conservative
+954,Female|18-29|Republican,Female,18-29,Republican,Associate's degree,Hispanic,Conservative
+955,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+956,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Liberal
+957,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,Hispanic,Moderate
+958,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Moderate
+959,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,Black,Moderate
+960,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Other,Very liberal
+961,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,Black,Moderate
+962,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Black,Liberal
+963,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,Asian,Liberal
+964,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Conservative
+965,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Black,Liberal
+966,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Conservative
+967,Female|65+|Republican,Female,65+,Republican,Associate's degree,White,Conservative
+968,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Black,Liberal
+969,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Conservative
+970,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,Hispanic,Liberal
+971,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Moderate
+973,Male|30-49|Independent,Male,30-49,Independent,Postgraduate,Black,Liberal
+974,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Very liberal
+975,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+976,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Conservative
+977,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,Black,Very liberal
+978,Female|18-29|Independent,Female,18-29,Independent,High school graduate,Black,Moderate
+979,Female|50-64|Democrat,Female,50-64,Democrat,High school graduate,Black,Liberal
+980,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Conservative
+981,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Asian,Moderate
+982,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Moderate
+983,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Very conservative
+984,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Very liberal
+985,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+986,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",Black,Moderate
+987,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Liberal
+988,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Black,Liberal
+989,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,Other,Moderate
+990,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+991,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+992,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Black,Liberal
+993,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+994,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+995,Male|65+|Republican,Male,65+,Republican,"Some college, no degree",White,Conservative
+996,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+997,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Moderate
+998,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Very liberal
+999,Female|65+|Republican,Female,65+,Republican,Less than high school,White,Conservative
+1001,Male|18-29|Republican,Male,18-29,Republican,Less than high school,Hispanic,Conservative
+1002,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1003,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1004,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Black,Moderate
+1006,Female|65+|Republican,Female,65+,Republican,College graduate/some postgrad,White,Conservative
+1007,Male|30-49|Independent,Male,30-49,Independent,High school graduate,Black,Liberal
+1008,Male|65+|Independent,Male,65+,Independent,"Some college, no degree",White,Moderate
+1009,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Liberal
+1010,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,Hispanic,Moderate
+1011,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,Other,Moderate
+1012,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1013,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+1014,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Other,Moderate
+1015,Female|18-29|Independent,Female,18-29,Independent,Associate's degree,White,Very liberal
+1016,Female|18-29|Independent,Female,18-29,Independent,Associate's degree,White,Liberal
+1017,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Liberal
+1018,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Other,Very liberal
+1019,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,Hispanic,Moderate
+1020,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,Black,Very liberal
+1021,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+1022,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Liberal
+1023,Male|18-29|Independent,Male,18-29,Independent,High school graduate,Black,Moderate
+1024,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Very conservative
+1025,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1026,Female|65+|Independent,Female,65+,Independent,College graduate/some postgrad,White,Moderate
+1027,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,White,Liberal
+1028,Female|30-49|Independent,Female,30-49,Independent,High school graduate,White,Liberal
+1029,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,Black,Liberal
+1030,Female|30-49|Independent,Female,30-49,Independent,High school graduate,Other,Moderate
+1031,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Asian,Moderate
+1032,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Moderate
+1033,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,White,Very liberal
+1034,Male|65+|Democrat,Male,65+,Democrat,High school graduate,Black,Liberal
+1035,Male|30-49|Republican,Male,30-49,Republican,High school graduate,White,Conservative
+1036,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Other,Very liberal
+1037,Female|18-29|Republican,Female,18-29,Republican,"Some college, no degree",White,Conservative
+1038,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1039,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,Asian,Very liberal
+1040,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Other,Very liberal
+1041,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,White,Very liberal
+1042,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Moderate
+1043,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Conservative
+1044,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Conservative
+1045,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Moderate
+1046,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+1047,Female|65+|Republican,Female,65+,Republican,Postgraduate,White,Conservative
+1048,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Moderate
+1049,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Other,Very liberal
+1050,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Moderate
+1052,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1053,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Moderate
+1054,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Conservative
+1055,Male|30-49|Independent,Male,30-49,Independent,Postgraduate,White,Liberal
+1056,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,Black,Liberal
+1058,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Liberal
+1059,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Very conservative
+1060,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+1061,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1062,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1063,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Asian,Moderate
+1064,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+1065,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",Hispanic,Conservative
+1066,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+1067,Male|50-64|Republican,Male,50-64,Republican,High school graduate,White,Very conservative
+1068,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,Other,Conservative
+1069,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Black,Very conservative
+1070,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+1071,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",Black,Moderate
+1072,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Hispanic,Liberal
+1073,Male|65+|Independent,Male,65+,Independent,"Some college, no degree",White,Liberal
+1074,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Very conservative
+1075,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",White,Moderate
+1076,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1077,Female|65+|Republican,Female,65+,Republican,College graduate/some postgrad,White,Conservative
+1078,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+1079,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,Black,Liberal
+1080,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1081,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1082,Female|30-49|Independent,Female,30-49,Independent,High school graduate,Black,Conservative
+1083,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Moderate
+1084,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Liberal
+1085,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",Black,Very liberal
+1086,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",Black,Liberal
+1087,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Liberal
+1088,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,Black,Liberal
+1089,Female|65+|Independent,Female,65+,Independent,"Some college, no degree",White,Liberal
+1090,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Moderate
+1091,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,White,Conservative
+1092,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1093,Female|50-64|Independent,Female,50-64,Independent,High school graduate,White,Moderate
+1094,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Liberal
+1095,Male|18-29|Independent,Male,18-29,Independent,High school graduate,White,Moderate
+1096,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Moderate
+1097,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Hispanic,Moderate
+1099,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Liberal
+1100,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Liberal
+1101,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Other,Liberal
+1102,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Very liberal
+1103,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Asian,Liberal
+1104,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+1105,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Other,Liberal
+1106,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Black,Conservative
+1107,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+1108,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1109,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1110,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,Asian,Conservative
+1111,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Very liberal
+1112,Male|65+|Democrat,Male,65+,Democrat,Associate's degree,White,Liberal
+1113,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,Black,Liberal
+1114,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Other,Moderate
+1115,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",White,Moderate
+1116,Male|18-29|Independent,Male,18-29,Independent,Less than high school,White,Moderate
+1117,Male|30-49|Independent,Male,30-49,Independent,Postgraduate,Other,Very liberal
+1118,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Liberal
+1119,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Moderate
+1120,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+1121,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Liberal
+1122,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Hispanic,Conservative
+1123,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Moderate
+1124,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",Black,Very liberal
+1125,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Asian,Very liberal
+1126,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",Hispanic,Moderate
+1127,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+1128,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Liberal
+1129,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Very conservative
+1130,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+1131,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1132,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,Hispanic,Moderate
+1133,Female|65+|Independent,Female,65+,Independent,College graduate/some postgrad,White,Conservative
+1134,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1135,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1136,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",Hispanic,Conservative
+1137,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Asian,Liberal
+1138,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+1139,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+1140,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+1141,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Liberal
+1142,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,Black,Conservative
+1143,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,White,Moderate
+1144,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1145,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Asian,Moderate
+1146,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Other,Moderate
+1147,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Liberal
+1148,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Hispanic,Conservative
+1149,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",White,Very liberal
+1150,Male|18-29|Independent,Male,18-29,Independent,High school graduate,White,Liberal
+1151,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1152,Male|18-29|Independent,Male,18-29,Independent,Less than high school,Other,Moderate
+1153,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+1154,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1155,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1156,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+1157,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Moderate
+1158,Male|30-49|Independent,Male,30-49,Independent,High school graduate,Black,Moderate
+1159,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+1160,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Hispanic,Moderate
+1161,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Moderate
+1162,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Moderate
+1163,Male|50-64|Independent,Male,50-64,Independent,High school graduate,White,Conservative
+1164,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Very liberal
+1165,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Other,Moderate
+1166,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",White,Very liberal
+1168,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1169,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Other,Liberal
+1170,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",Black,Moderate
+1171,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+1172,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,Other,Conservative
+1173,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+1175,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,Hispanic,Liberal
+1176,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Liberal
+1177,Female|65+|Republican,Female,65+,Republican,College graduate/some postgrad,White,Moderate
+1178,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1179,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+1180,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Liberal
+1181,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,Asian,Very liberal
+1182,Male|50-64|Republican,Male,50-64,Republican,High school graduate,White,Conservative
+1183,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+1184,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Very liberal
+1185,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Liberal
+1186,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Moderate
+1187,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",White,Liberal
+1188,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Asian,Very liberal
+1189,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Asian,Very liberal
+1190,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,White,Liberal
+1191,Male|50-64|Independent,Male,50-64,Independent,High school graduate,White,Liberal
+1192,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Asian,Moderate
+1193,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,Hispanic,Conservative
+1194,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Very liberal
+1195,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Very liberal
+1196,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Black,Moderate
+1197,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1198,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Very conservative
+1199,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,Black,Very liberal
+1200,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,White,Conservative
+1201,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Hispanic,Moderate
+1202,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Very conservative
+1203,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Asian,Conservative
+1204,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,Hispanic,Very liberal
+1205,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+1206,Female|65+|Independent,Female,65+,Independent,High school graduate,White,Conservative
+1207,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Asian,Liberal
+1208,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Asian,Conservative
+1209,Female|65+|Democrat,Female,65+,Democrat,High school graduate,White,Very liberal
+1210,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Conservative
+1211,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,White,Very liberal
+1212,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,Hispanic,Conservative
+1213,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Other,Very liberal
+1214,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",Hispanic,Moderate
+1215,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,Other,Moderate
+1216,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Conservative
+1217,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,Hispanic,Liberal
+1218,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",Hispanic,Very conservative
+1219,Male|50-64|Independent,Male,50-64,Independent,High school graduate,White,Moderate
+1220,Male|18-29|Independent,Male,18-29,Independent,High school graduate,Hispanic,Moderate
+1221,Male|18-29|Democrat,Male,18-29,Democrat,Associate's degree,Hispanic,Liberal
+1222,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Hispanic,Liberal
+1223,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Liberal
+1224,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,Other,Very conservative
+1225,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Conservative
+1226,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Very liberal
+1227,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Hispanic,Very conservative
+1228,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+1230,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+1231,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,White,Conservative
+1232,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Hispanic,Conservative
+1233,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1234,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",White,Very liberal
+1235,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,Black,Liberal
+1236,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+1238,Female|50-64|Democrat,Female,50-64,Democrat,High school graduate,White,Liberal
+1239,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Asian,Liberal
+1240,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,White,Liberal
+1242,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Conservative
+1243,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1244,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1245,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+1246,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Black,Liberal
+1247,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Asian,Moderate
+1248,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,White,Very liberal
+1249,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+1250,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",White,Conservative
+1251,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,Asian,Liberal
+1252,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,Asian,Conservative
+1253,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Black,Liberal
+1254,Male|18-29|Republican,Male,18-29,Republican,Associate's degree,White,Conservative
+1255,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1256,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",Hispanic,Moderate
+1257,Male|18-29|Independent,Male,18-29,Independent,Less than high school,Hispanic,Liberal
+1258,Male|18-29|Republican,Male,18-29,Republican,High school graduate,Hispanic,Moderate
+1259,Male|18-29|Republican,Male,18-29,Republican,High school graduate,White,Very conservative
+1260,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1261,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,Other,Very conservative
+1262,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Hispanic,Very liberal
+1263,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1264,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",White,Moderate
+1265,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+1266,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Asian,Liberal
+1267,Male|65+|Independent,Male,65+,Independent,"Some college, no degree",White,Moderate
+1268,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",Black,Moderate
+1269,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Other,Conservative
+1270,Female|18-29|Republican,Female,18-29,Republican,Associate's degree,White,Very conservative
+1271,Female|30-49|Republican,Female,30-49,Republican,High school graduate,White,Very conservative
+1272,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Moderate
+1273,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1274,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1275,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Asian,Conservative
+1276,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",Black,Conservative
+1277,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,White,Liberal
+1278,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Very liberal
+1279,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Hispanic,Liberal
+1280,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Very conservative
+1281,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1282,Female|65+|Republican,Female,65+,Republican,Associate's degree,White,Conservative
+1283,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Very conservative
+1284,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Asian,Very liberal
+1286,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Moderate
+1287,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Other,Very liberal
+1288,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Hispanic,Moderate
+1289,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Liberal
+1290,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Very liberal
+1291,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",White,Very liberal
+1292,Female|18-29|Independent,Female,18-29,Independent,High school graduate,Black,Liberal
+1293,Female|65+|Independent,Female,65+,Independent,Associate's degree,Black,Moderate
+1294,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Hispanic,Moderate
+1295,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Asian,Liberal
+1296,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Liberal
+1297,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Conservative
+1298,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",Black,Liberal
+1299,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1300,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Very conservative
+1301,Female|30-49|Independent,Female,30-49,Independent,High school graduate,Black,Moderate
+1302,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+1303,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1304,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,Asian,Moderate
+1305,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Very liberal
+1306,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1307,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Very liberal
+1308,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Moderate
+1309,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+1310,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",White,Liberal
+1311,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+1312,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Black,Liberal
+1313,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+1314,Male|30-49|Republican,Male,30-49,Republican,High school graduate,White,Conservative
+1315,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1316,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Very conservative
+1317,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Black,Moderate
+1318,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Liberal
+1319,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Very conservative
+1320,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",Black,Conservative
+1321,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+1322,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,Hispanic,Liberal
+1323,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Liberal
+1324,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Liberal
+1325,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Very conservative
+1326,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Asian,Liberal
+1327,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Very liberal
+1328,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Black,Liberal
+1329,Female|18-29|Independent,Female,18-29,Independent,High school graduate,White,Very liberal
+1330,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",White,Moderate
+1331,Female|65+|Independent,Female,65+,Independent,Postgraduate,White,Liberal
+1332,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,Hispanic,Liberal
+1333,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+1334,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,Other,Very liberal
+1335,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1336,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+1337,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1339,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Very liberal
+1340,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1341,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Liberal
+1342,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Liberal
+1343,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1344,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Conservative
+1345,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Asian,Very liberal
+1346,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+1347,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Asian,Liberal
+1348,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1349,Female|65+|Republican,Female,65+,Republican,College graduate/some postgrad,White,Conservative
+1350,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Asian,Very liberal
+1351,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Conservative
+1353,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Very liberal
+1354,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1355,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Liberal
+1356,Male|50-64|Democrat,Male,50-64,Democrat,Associate's degree,White,Liberal
+1357,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Very liberal
+1358,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Moderate
+1359,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Conservative
+1360,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,Other,Conservative
+1362,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",White,Very liberal
+1363,Female|50-64|Democrat,Female,50-64,Democrat,High school graduate,White,Liberal
+1364,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Conservative
+1365,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,White,Very liberal
+1366,Male|65+|Republican,Male,65+,Republican,High school graduate,White,Conservative
+1367,Female|18-29|Democrat,Female,18-29,Democrat,Associate's degree,White,Very liberal
+1369,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+1370,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1371,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1372,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Liberal
+1373,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Moderate
+1374,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+1375,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Liberal
+1376,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+1377,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1378,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Very conservative
+1379,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1380,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Liberal
+1381,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Very conservative
+1383,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Other,Liberal
+1384,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+1386,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Hispanic,Liberal
+1387,Female|18-29|Independent,Female,18-29,Independent,High school graduate,White,Moderate
+1388,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,Black,Very liberal
+1389,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Very liberal
+1390,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1391,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Very conservative
+1392,Female|65+|Independent,Female,65+,Independent,Postgraduate,White,Moderate
+1393,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Other,Moderate
+1394,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+1395,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,Asian,Moderate
+1396,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+1397,Female|65+|Democrat,Female,65+,Democrat,High school graduate,White,Liberal
+1398,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",Black,Moderate
+1399,Male|65+|Independent,Male,65+,Independent,"Some college, no degree",Black,Moderate
+1400,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",White,Liberal
+1401,Female|50-64|Independent,Female,50-64,Independent,Less than high school,White,Moderate
+1402,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,White,Moderate
+1403,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+1404,Male|18-29|Independent,Male,18-29,Independent,High school graduate,Other,Conservative
+1405,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1406,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",White,Moderate
+1407,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Moderate
+1408,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1409,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Black,Liberal
+1410,Male|18-29|Independent,Male,18-29,Independent,High school graduate,White,Moderate
+1411,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Very liberal
+1412,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1413,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+1414,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,Asian,Conservative
+1415,Male|18-29|Independent,Male,18-29,Independent,High school graduate,Black,Moderate
+1416,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+1417,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1418,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Liberal
+1420,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,White,Moderate
+1421,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+1422,Female|65+|Independent,Female,65+,Independent,"Some college, no degree",Other,Liberal
+1423,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Conservative
+1424,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,White,Liberal
+1425,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1426,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+1427,Female|65+|Democrat,Female,65+,Democrat,High school graduate,White,Moderate
+1428,Female|65+|Democrat,Female,65+,Democrat,High school graduate,Black,Liberal
+1429,Female|18-29|Republican,Female,18-29,Republican,"Some college, no degree",White,Conservative
+1430,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Very conservative
+1431,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+1432,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Very liberal
+1433,Male|18-29|Independent,Male,18-29,Independent,High school graduate,Hispanic,Moderate
+1435,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,Black,Liberal
+1436,Male|18-29|Independent,Male,18-29,Independent,High school graduate,White,Moderate
+1437,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1438,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Very liberal
+1439,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+1440,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+1441,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Other,Liberal
+1442,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Conservative
+1443,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Very liberal
+1444,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Asian,Moderate
+1445,Female|18-29|Republican,Female,18-29,Republican,"Some college, no degree",White,Moderate
+1446,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1447,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Black,Very liberal
+1448,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,White,Liberal
+1449,Female|18-29|Democrat,Female,18-29,Democrat,Associate's degree,Hispanic,Very liberal
+1450,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Liberal
+1451,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,Hispanic,Very liberal
+1452,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Liberal
+1453,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1454,Female|18-29|Republican,Female,18-29,Republican,"Some college, no degree",White,Moderate
+1455,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Black,Liberal
+1456,Male|30-49|Republican,Male,30-49,Republican,High school graduate,Black,Conservative
+1457,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,White,Very liberal
+1458,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Moderate
+1459,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",White,Very liberal
+1460,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Conservative
+1461,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1462,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Conservative
+1463,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Black,Very liberal
+1464,Male|65+|Republican,Male,65+,Republican,"Some college, no degree",White,Conservative
+1465,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Liberal
+1466,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Very conservative
+1467,Male|65+|Independent,Male,65+,Independent,College graduate/some postgrad,White,Conservative
+1468,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Hispanic,Moderate
+1469,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,Black,Very conservative
+1470,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Very liberal
+1471,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Very liberal
+1472,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Very liberal
+1473,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,Black,Moderate
+1474,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,White,Liberal
+1475,Female|18-29|Democrat,Female,18-29,Democrat,Associate's degree,Black,Very liberal
+1476,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Black,Moderate
+1477,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Hispanic,Moderate
+1478,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Conservative
+1481,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,White,Very conservative
+1482,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+1483,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",White,Moderate
+1484,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Conservative
+1485,Female|30-49|Republican,Female,30-49,Republican,High school graduate,White,Moderate
+1486,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+1487,Female|18-29|Republican,Female,18-29,Republican,College graduate/some postgrad,White,Conservative
+1489,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Conservative
+1490,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Very liberal
+1491,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Moderate
+1492,Female|30-49|Democrat,Female,30-49,Democrat,Less than high school,White,Very liberal
+1493,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Black,Very liberal
+1494,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",White,Moderate
+1495,Male|50-64|Republican,Male,50-64,Republican,Associate's degree,White,Conservative
+1496,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Conservative
+1498,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Conservative
+1499,Male|50-64|Democrat,Male,50-64,Democrat,Associate's degree,Black,Liberal
+1500,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,Other,Very liberal
+1501,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Very conservative
+1502,Male|30-49|Independent,Male,30-49,Independent,High school graduate,Hispanic,Conservative
+1503,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+1504,Male|50-64|Democrat,Male,50-64,Democrat,Associate's degree,White,Very liberal
+1505,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",White,Very liberal
+1506,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Very conservative
+1507,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Very conservative
+1508,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Other,Moderate
+1509,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Very liberal
+1510,Female|18-29|Independent,Female,18-29,Independent,High school graduate,White,Moderate
+1511,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Hispanic,Moderate
+1512,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Conservative
+1513,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,White,Moderate
+1514,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Moderate
+1515,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Asian,Very liberal
+1516,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Liberal
+1517,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Liberal
+1518,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Very conservative
+1519,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Other,Very liberal
+1520,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,White,Moderate
+1521,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Asian,Very liberal
+1522,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,Hispanic,Liberal
+1523,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Conservative
+1524,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Liberal
+1525,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Liberal
+1526,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,Hispanic,Moderate
+1527,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Liberal
+1528,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Black,Moderate
+1529,Male|18-29|Independent,Male,18-29,Independent,High school graduate,Hispanic,Moderate
+1530,Male|65+|Republican,Male,65+,Republican,Postgraduate,White,Conservative
+1531,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1532,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",White,Moderate
+1533,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Moderate
+1534,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Black,Moderate
+1535,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",White,Conservative
+1536,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Black,Moderate
+1537,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+1538,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Other,Liberal
+1539,Female|18-29|Independent,Female,18-29,Independent,High school graduate,White,Very liberal
+1540,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Moderate
+1541,Female|18-29|Republican,Female,18-29,Republican,High school graduate,White,Very conservative
+1542,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1543,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Moderate
+1544,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Hispanic,Moderate
+1545,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Moderate
+1546,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+1547,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",Asian,Conservative
+1548,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Black,Very liberal
+1549,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1550,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1551,Female|65+|Independent,Female,65+,Independent,"Some college, no degree",White,Very liberal
+1552,Male|18-29|Republican,Male,18-29,Republican,High school graduate,White,Conservative
+1553,Female|65+|Republican,Female,65+,Republican,High school graduate,White,Very conservative
+1554,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",Hispanic,Moderate
+1555,Female|18-29|Independent,Female,18-29,Independent,Associate's degree,Asian,Moderate
+1556,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Black,Very liberal
+1557,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Black,Very liberal
+1558,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+1559,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+1560,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Moderate
+1561,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,Asian,Liberal
+1562,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,White,Liberal
+1563,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1564,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Liberal
+1565,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Liberal
+1566,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,Hispanic,Conservative
+1567,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1568,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Black,Liberal
+1569,Male|30-49|Republican,Male,30-49,Republican,High school graduate,White,Moderate
+1570,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",White,Liberal
+1571,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Conservative
+1572,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1573,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Hispanic,Liberal
+1574,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Moderate
+1575,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Asian,Moderate
+1576,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Liberal
+1577,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Asian,Moderate
+1578,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Moderate
+1579,Female|65+|Republican,Female,65+,Republican,"Some college, no degree",White,Conservative
+1580,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Other,Liberal
+1581,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",Black,Conservative
+1582,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1583,Male|18-29|Democrat,Male,18-29,Democrat,Postgraduate,Other,Liberal
+1584,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Asian,Very liberal
+1585,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1586,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1588,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Asian,Liberal
+1589,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+1590,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Hispanic,Moderate
+1591,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",White,Liberal
+1592,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Moderate
+1593,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",White,Moderate
+1594,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+1595,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,Hispanic,Liberal
+1596,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1597,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+1598,Male|18-29|Independent,Male,18-29,Independent,High school graduate,White,Moderate
+1599,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",Other,Very conservative
+1600,Male|30-49|Democrat,Male,30-49,Democrat,Less than high school,White,Very liberal
+1601,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,Black,Conservative
+1602,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Liberal
+1603,Female|65+|Independent,Female,65+,Independent,High school graduate,Black,Moderate
+1604,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1605,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1606,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Asian,Very liberal
+1607,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,White,Conservative
+1608,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1609,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Conservative
+1610,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",Black,Moderate
+1611,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Asian,Moderate
+1612,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Moderate
+1613,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",Black,Liberal
+1614,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Conservative
+1615,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Asian,Liberal
+1616,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+1617,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Moderate
+1618,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1619,Male|18-29|Independent,Male,18-29,Independent,High school graduate,Hispanic,Very liberal
+1620,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Conservative
+1621,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Hispanic,Very liberal
+1622,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,Black,Moderate
+1623,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Very liberal
+1624,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,White,Moderate
+1625,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,Hispanic,Very liberal
+1626,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,Black,Liberal
+1627,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Black,Liberal
+1628,Female|65+|Republican,Female,65+,Republican,"Some college, no degree",White,Conservative
+1629,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,Asian,Liberal
+1630,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Liberal
+1631,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Conservative
+1632,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Other,Very liberal
+1633,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Hispanic,Conservative
+1634,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1635,Male|18-29|Republican,Male,18-29,Republican,Postgraduate,Asian,Conservative
+1636,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,Black,Liberal
+1637,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",Black,Moderate
+1638,Female|18-29|Independent,Female,18-29,Independent,High school graduate,Black,Very liberal
+1639,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Conservative
+1640,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1641,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Moderate
+1642,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Moderate
+1643,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Conservative
+1644,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1645,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Asian,Moderate
+1646,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Black,Moderate
+1647,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Moderate
+1648,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Very conservative
+1649,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1650,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Very liberal
+1651,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Hispanic,Liberal
+1652,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Other,Moderate
+1653,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Conservative
+1654,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Hispanic,Very liberal
+1655,Female|65+|Democrat,Female,65+,Democrat,High school graduate,Black,Liberal
+1656,Male|50-64|Republican,Male,50-64,Republican,High school graduate,White,Moderate
+1657,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1659,Male|18-29|Democrat,Male,18-29,Democrat,Associate's degree,Asian,Liberal
+1660,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,Asian,Moderate
+1661,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Liberal
+1662,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+1663,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1665,Male|65+|Democrat,Male,65+,Democrat,Postgraduate,White,Very liberal
+1666,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",Other,Moderate
+1667,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Liberal
+1668,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,Other,Moderate
+1669,Female|65+|Independent,Female,65+,Independent,College graduate/some postgrad,White,Liberal
+1670,Female|18-29|Democrat,Female,18-29,Democrat,Associate's degree,Hispanic,Moderate
+1671,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Moderate
+1672,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",White,Conservative
+1673,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+1674,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1675,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",Black,Moderate
+1676,Female|18-29|Republican,Female,18-29,Republican,College graduate/some postgrad,Asian,Conservative
+1677,Female|50-64|Republican,Female,50-64,Republican,Less than high school,White,Very conservative
+1678,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Asian,Liberal
+1679,Male|50-64|Independent,Male,50-64,Independent,Less than high school,White,Conservative
+1680,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+1681,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Hispanic,Liberal
+1682,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,Hispanic,Moderate
+1683,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Black,Moderate
+1684,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Conservative
+1685,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Liberal
+1686,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Conservative
+1687,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+1688,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Hispanic,Moderate
+1689,Female|50-64|Independent,Female,50-64,Independent,Associate's degree,White,Moderate
+1690,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1691,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Very liberal
+1692,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Very liberal
+1693,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,White,Liberal
+1694,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",White,Moderate
+1695,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Liberal
+1696,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Asian,Very liberal
+1697,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,Black,Liberal
+1698,Male|18-29|Independent,Male,18-29,Independent,High school graduate,Hispanic,Moderate
+1699,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Asian,Liberal
+1700,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1701,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+1702,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1703,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Very liberal
+1705,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Asian,Moderate
+1706,Male|18-29|Republican,Male,18-29,Republican,High school graduate,Hispanic,Conservative
+1707,Male|30-49|Independent,Male,30-49,Independent,Postgraduate,White,Moderate
+1708,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Moderate
+1709,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,White,Moderate
+1710,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+1711,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Black,Liberal
+1712,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Very liberal
+1713,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,Asian,Conservative
+1714,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Conservative
+1715,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Liberal
+1716,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Very liberal
+1717,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1718,Male|18-29|Republican,Male,18-29,Republican,High school graduate,White,Conservative
+1719,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,Asian,Conservative
+1720,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Black,Liberal
+1721,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Conservative
+1722,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1723,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Liberal
+1724,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Black,Moderate
+1725,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Liberal
+1727,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Black,Moderate
+1728,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,White,Liberal
+1729,Female|65+|Independent,Female,65+,Independent,Postgraduate,Black,Moderate
+1730,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1731,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Very conservative
+1732,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",Other,Moderate
+1733,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Conservative
+1734,Female|65+|Democrat,Female,65+,Democrat,"Some college, no degree",White,Very liberal
+1735,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Other,Moderate
+1736,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1737,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1738,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1739,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Very liberal
+1740,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Moderate
+1741,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Other,Liberal
+1742,Male|50-64|Independent,Male,50-64,Independent,Less than high school,Black,Moderate
+1743,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1744,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,White,Very liberal
+1745,Female|65+|Independent,Female,65+,Independent,Postgraduate,White,Moderate
+1746,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Very liberal
+1747,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1748,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,Other,Moderate
+1749,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,Black,Conservative
+1750,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Liberal
+1751,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Conservative
+1752,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+1753,Male|18-29|Republican,Male,18-29,Republican,High school graduate,Other,Conservative
+1754,Female|65+|Republican,Female,65+,Republican,Postgraduate,White,Moderate
+1755,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+1756,Male|65+|Independent,Male,65+,Independent,Postgraduate,White,Conservative
+1757,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Moderate
+1758,Male|30-49|Independent,Male,30-49,Independent,Postgraduate,White,Moderate
+1759,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1760,Male|50-64|Democrat,Male,50-64,Democrat,High school graduate,Black,Liberal
+1761,Female|18-29|Independent,Female,18-29,Independent,Postgraduate,White,Moderate
+1763,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,Hispanic,Conservative
+1764,Male|18-29|Democrat,Male,18-29,Democrat,Postgraduate,Hispanic,Very liberal
+1765,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+1766,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Liberal
+1767,Female|18-29|Republican,Female,18-29,Republican,"Some college, no degree",Other,Conservative
+1768,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Very liberal
+1769,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+1770,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Liberal
+1771,Male|18-29|Independent,Male,18-29,Independent,Associate's degree,Black,Liberal
+1772,Female|50-64|Democrat,Female,50-64,Democrat,Postgraduate,Asian,Liberal
+1773,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Hispanic,Liberal
+1774,Female|50-64|Democrat,Female,50-64,Democrat,Associate's degree,White,Very liberal
+1775,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+1776,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Very liberal
+1777,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Liberal
+1778,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Moderate
+1779,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",Other,Moderate
+1780,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+1781,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Liberal
+1782,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Liberal
+1783,Female|50-64|Independent,Female,50-64,Independent,High school graduate,White,Conservative
+1784,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,Other,Moderate
+1785,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+1786,Male|50-64|Democrat,Male,50-64,Democrat,"Some college, no degree",White,Liberal
+1787,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Hispanic,Very liberal
+1788,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+1789,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Conservative
+1790,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",Black,Liberal
+1791,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Asian,Moderate
+1792,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+1793,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",Asian,Moderate
+1794,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,White,Moderate
+1795,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1796,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+1797,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+1798,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+1799,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,Black,Moderate
+1800,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,White,Very liberal
+1802,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Other,Liberal
+1803,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Very liberal
+1804,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,Hispanic,Conservative
+1805,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Black,Moderate
+1806,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+1807,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Hispanic,Moderate
+1808,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,White,Liberal
+1809,Male|18-29|Independent,Male,18-29,Independent,High school graduate,White,Liberal
+1810,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,Black,Moderate
+1811,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,White,Liberal
+1812,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1813,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Very liberal
+1814,Female|18-29|Republican,Female,18-29,Republican,Associate's degree,White,Very conservative
+1815,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Very liberal
+1816,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1817,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1818,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Asian,Liberal
+1819,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1820,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Liberal
+1821,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,Hispanic,Very liberal
+1822,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1823,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Moderate
+1824,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",Hispanic,Moderate
+1825,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Liberal
+1826,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,White,Moderate
+1827,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,White,Conservative
+1828,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+1829,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+1830,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,White,Moderate
+1831,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Moderate
+1832,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Moderate
+1833,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Hispanic,Liberal
+1834,Female|50-64|Independent,Female,50-64,Independent,College graduate/some postgrad,White,Moderate
+1835,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Conservative
+1836,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,White,Conservative
+1837,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Hispanic,Moderate
+1838,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1839,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Asian,Very liberal
+1840,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",Hispanic,Moderate
+1841,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Very liberal
+1842,Male|50-64|Independent,Male,50-64,Independent,"Some college, no degree",Black,Conservative
+1843,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,White,Very conservative
+1844,Male|18-29|Independent,Male,18-29,Independent,Associate's degree,White,Moderate
+1845,Female|50-64|Independent,Female,50-64,Independent,Postgraduate,Asian,Moderate
+1846,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Very liberal
+1847,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,Asian,Conservative
+1848,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,Asian,Moderate
+1850,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Asian,Moderate
+1851,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Liberal
+1852,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Conservative
+1853,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",Hispanic,Conservative
+1854,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1855,Female|18-29|Republican,Female,18-29,Republican,"Some college, no degree",White,Conservative
+1856,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Moderate
+1857,Male|30-49|Republican,Male,30-49,Republican,Postgraduate,White,Conservative
+1858,Female|50-64|Republican,Female,50-64,Republican,"Some college, no degree",White,Very conservative
+1859,Male|18-29|Republican,Male,18-29,Republican,High school graduate,White,Conservative
+1860,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Liberal
+1861,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1862,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,White,Very liberal
+1863,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Other,Moderate
+1864,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Conservative
+1865,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",White,Conservative
+1866,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Conservative
+1867,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Moderate
+1868,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,Asian,Conservative
+1869,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Hispanic,Liberal
+1870,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Moderate
+1871,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Very liberal
+1872,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+1873,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Asian,Moderate
+1875,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,White,Very liberal
+1876,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Very liberal
+1877,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1878,Male|30-49|Republican,Male,30-49,Republican,High school graduate,White,Moderate
+1879,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Very conservative
+1880,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Very liberal
+1881,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Conservative
+1882,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Moderate
+1883,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",White,Moderate
+1884,Male|50-64|Republican,Male,50-64,Republican,College graduate/some postgrad,White,Conservative
+1885,Male|65+|Democrat,Male,65+,Democrat,Associate's degree,White,Very liberal
+1886,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Conservative
+1887,Male|18-29|Independent,Male,18-29,Independent,Postgraduate,Hispanic,Moderate
+1888,Male|65+|Democrat,Male,65+,Democrat,College graduate/some postgrad,White,Liberal
+1889,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Moderate
+1890,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Conservative
+1891,Female|18-29|Independent,Female,18-29,Independent,High school graduate,Hispanic,Moderate
+1892,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Very liberal
+1893,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Hispanic,Liberal
+1894,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",Asian,Liberal
+1895,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Black,Very liberal
+1896,Female|65+|Republican,Female,65+,Republican,Postgraduate,White,Conservative
+1897,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+1899,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Moderate
+1900,Male|50-64|Independent,Male,50-64,Independent,Associate's degree,White,Moderate
+1901,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Very conservative
+1902,Male|50-64|Independent,Male,50-64,Independent,College graduate/some postgrad,Other,Moderate
+1903,Female|30-49|Independent,Female,30-49,Independent,Postgraduate,White,Moderate
+1904,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Moderate
+1906,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Asian,Liberal
+1907,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Asian,Liberal
+1908,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,White,Moderate
+1909,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Hispanic,Liberal
+1910,Female|18-29|Republican,Female,18-29,Republican,College graduate/some postgrad,White,Conservative
+1911,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,White,Liberal
+1912,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,Asian,Liberal
+1913,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,Other,Very liberal
+1914,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1915,Female|18-29|Independent,Female,18-29,Independent,"Some college, no degree",White,Very liberal
+1916,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Very conservative
+1917,Female|18-29|Democrat,Female,18-29,Democrat,Associate's degree,White,Liberal
+1919,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Conservative
+1920,Male|18-29|Republican,Male,18-29,Republican,High school graduate,Hispanic,Moderate
+1921,Male|18-29|Republican,Male,18-29,Republican,High school graduate,White,Conservative
+1922,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Moderate
+1923,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Hispanic,Moderate
+1924,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,Black,Very liberal
+1925,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Very conservative
+1926,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1927,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Conservative
+1928,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1929,Female|65+|Independent,Female,65+,Independent,College graduate/some postgrad,White,Conservative
+1930,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",White,Liberal
+1931,Male|50-64|Republican,Male,50-64,Republican,High school graduate,White,Conservative
+1932,Female|18-29|Republican,Female,18-29,Republican,"Some college, no degree",White,Conservative
+1933,Female|18-29|Independent,Female,18-29,Independent,High school graduate,White,Liberal
+1934,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+1935,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Conservative
+1936,Female|50-64|Republican,Female,50-64,Republican,High school graduate,Black,Conservative
+1937,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Other,Moderate
+1938,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",Black,Liberal
+1939,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,White,Moderate
+1940,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+1941,Female|18-29|Republican,Female,18-29,Republican,College graduate/some postgrad,White,Conservative
+1942,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Conservative
+1943,Female|18-29|Democrat,Female,18-29,Democrat,High school graduate,White,Very liberal
+1944,Male|18-29|Democrat,Male,18-29,Democrat,Associate's degree,White,Liberal
+1945,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,White,Moderate
+1946,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+1947,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Moderate
+1948,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Other,Liberal
+1949,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Hispanic,Very liberal
+1950,Female|65+|Democrat,Female,65+,Democrat,College graduate/some postgrad,White,Very liberal
+1951,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+1952,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,White,Liberal
+1953,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1954,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Moderate
+1955,Female|30-49|Independent,Female,30-49,Independent,Associate's degree,Hispanic,Conservative
+1956,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+1957,Female|30-49|Independent,Female,30-49,Independent,"Some college, no degree",White,Moderate
+1958,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Very conservative
+1959,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,Black,Liberal
+1960,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,Other,Liberal
+1961,Female|65+|Democrat,Female,65+,Democrat,Associate's degree,Other,Liberal
+1962,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,Asian,Moderate
+1963,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Very liberal
+1964,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+1965,Male|50-64|Republican,Male,50-64,Republican,"Some college, no degree",White,Conservative
+1966,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Hispanic,Very liberal
+1967,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Hispanic,Liberal
+1969,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Very liberal
+1970,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",Black,Liberal
+1971,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+1972,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Black,Moderate
+1973,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Hispanic,Moderate
+1974,Male|30-49|Independent,Male,30-49,Independent,College graduate/some postgrad,Black,Moderate
+1975,Male|30-49|Democrat,Male,30-49,Democrat,High school graduate,White,Liberal
+1976,Female|30-49|Republican,Female,30-49,Republican,"Some college, no degree",White,Conservative
+1977,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,Black,Conservative
+1978,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+1979,Female|65+|Democrat,Female,65+,Democrat,Postgraduate,White,Liberal
+1980,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Liberal
+1981,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+1982,Male|30-49|Independent,Male,30-49,Independent,"Some college, no degree",White,Moderate
+1983,Male|30-49|Republican,Male,30-49,Republican,"Some college, no degree",White,Conservative
+1984,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Conservative
+1985,Male|18-29|Democrat,Male,18-29,Democrat,"Some college, no degree",Black,Liberal
+1986,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,White,Conservative
+1987,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",White,Moderate
+1988,Female|30-49|Independent,Female,30-49,Independent,High school graduate,White,Moderate
+1989,Female|30-49|Republican,Female,30-49,Republican,Postgraduate,White,Moderate
+1990,Male|50-64|Democrat,Male,50-64,Democrat,College graduate/some postgrad,White,Very liberal
+1991,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Asian,Very liberal
+1992,Female|50-64|Republican,Female,50-64,Republican,Associate's degree,White,Very conservative
+1993,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,Asian,Liberal
+1994,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Asian,Moderate
+1995,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,Black,Liberal
+1996,Female|50-64|Independent,Female,50-64,Independent,"Some college, no degree",White,Moderate
+1997,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,White,Very liberal
+1998,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+1999,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+2000,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Conservative
+2001,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,White,Liberal
+2002,Male|18-29|Independent,Male,18-29,Independent,"Some college, no degree",Asian,Conservative
+2003,Male|18-29|Republican,Male,18-29,Republican,High school graduate,White,Conservative
+2004,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,Asian,Very conservative
+2005,Male|50-64|Independent,Male,50-64,Independent,Postgraduate,White,Liberal
+2006,Male|30-49|Republican,Male,30-49,Republican,Associate's degree,White,Conservative
+2007,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Black,Very liberal
+2009,Female|50-64|Republican,Female,50-64,Republican,High school graduate,White,Conservative
+2010,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Very liberal
+2011,Male|18-29|Independent,Male,18-29,Independent,Associate's degree,Hispanic,Moderate
+2012,Male|30-49|Republican,Male,30-49,Republican,College graduate/some postgrad,Asian,Moderate
+2013,Female|30-49|Democrat,Female,30-49,Democrat,College graduate/some postgrad,White,Liberal
+2014,Male|30-49|Independent,Male,30-49,Independent,High school graduate,White,Liberal
+2015,Female|18-29|Independent,Female,18-29,Independent,College graduate/some postgrad,White,Liberal
+2016,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",Black,Conservative
+2017,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,White,Liberal
+2018,Male|18-29|Independent,Male,18-29,Independent,College graduate/some postgrad,Hispanic,Moderate
+2019,Female|50-64|Democrat,Female,50-64,Democrat,"Some college, no degree",White,Very liberal
+2020,Female|65+|Republican,Female,65+,Republican,College graduate/some postgrad,White,Very conservative
+2021,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Very conservative
+2022,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Moderate
+2023,Female|30-49|Democrat,Female,30-49,Democrat,High school graduate,Black,Moderate
+2024,Female|50-64|Democrat,Female,50-64,Democrat,College graduate/some postgrad,Black,Liberal
+2025,Male|65+|Democrat,Male,65+,Democrat,High school graduate,White,Liberal
+2026,Male|30-49|Democrat,Male,30-49,Democrat,"Some college, no degree",White,Very liberal
+2027,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,Asian,Moderate
+2028,Female|18-29|Democrat,Female,18-29,Democrat,Postgraduate,White,Liberal
+2029,Male|30-49|Democrat,Male,30-49,Democrat,Associate's degree,White,Very liberal
+2030,Female|65+|Democrat,Female,65+,Democrat,High school graduate,White,Moderate
+2031,Male|30-49|Independent,Male,30-49,Independent,Associate's degree,White,Conservative
+2032,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,White,Very liberal
+2033,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Very liberal
+2034,Male|30-49|Democrat,Male,30-49,Democrat,College graduate/some postgrad,White,Liberal
+2035,Female|18-29|Independent,Female,18-29,Independent,Associate's degree,Other,Moderate
+2036,Male|18-29|Republican,Male,18-29,Republican,High school graduate,White,Moderate
+2037,Female|50-64|Republican,Female,50-64,Republican,College graduate/some postgrad,White,Conservative
+2038,Female|30-49|Republican,Female,30-49,Republican,Associate's degree,White,Very conservative
+2039,Male|50-64|Republican,Male,50-64,Republican,High school graduate,White,Conservative
+2040,Female|30-49|Independent,Female,30-49,Independent,College graduate/some postgrad,White,Liberal
+2041,Male|50-64|Democrat,Male,50-64,Democrat,Postgraduate,White,Very liberal
+2042,Female|30-49|Democrat,Female,30-49,Democrat,Associate's degree,White,Liberal
+2043,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Liberal
+2044,Male|18-29|Republican,Male,18-29,Republican,"Some college, no degree",Black,Conservative
+2045,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Other,Moderate
+2046,Male|18-29|Democrat,Male,18-29,Democrat,College graduate/some postgrad,Hispanic,Very liberal
+2047,Female|30-49|Republican,Female,30-49,Republican,College graduate/some postgrad,White,Very conservative
+2048,Female|30-49|Democrat,Female,30-49,Democrat,"Some college, no degree",White,Moderate
+2049,Female|18-29|Democrat,Female,18-29,Democrat,"Some college, no degree",Black,Liberal
+2050,Male|50-64|Republican,Male,50-64,Republican,Postgraduate,White,Very conservative
+2051,Female|50-64|Republican,Female,50-64,Republican,Postgraduate,White,Very conservative
+2052,Male|18-29|Democrat,Male,18-29,Democrat,High school graduate,White,Very liberal
+2053,Male|65+|Republican,Male,65+,Republican,College graduate/some postgrad,White,Very conservative
+2054,Female|30-49|Democrat,Female,30-49,Democrat,Postgraduate,Black,Very liberal
+2056,Male|18-29|Republican,Male,18-29,Republican,College graduate/some postgrad,White,Liberal
+2057,Female|18-29|Democrat,Female,18-29,Democrat,College graduate/some postgrad,Asian,Liberal
+2058,Male|30-49|Democrat,Male,30-49,Democrat,Postgraduate,Asian,Liberal
