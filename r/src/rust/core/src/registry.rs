@@ -79,7 +79,7 @@ pub static METRICS: &[MetricSpec] = &[
         "popfidelity.score_groups", "pfs_score_groups"),
     measure!("pfs_center", "Centre alignment", "pfs", "1", "survey and model cells", "[0, 1]", "higher",
         "S_center = 1 - nEMD(mean_i s_i, mean_i m_i); reported beside PFS, not inside it",
-        ["dasilva2026population"], ["dasilva2026population", "boelaert2025machine"],
+        ["boelaert2025machine"], ["boelaert2025machine", "dasilva2026population"],
         "popfidelity.score_groups", "pfs_score_groups"),
     measure!("pfs_binding", "Limiting component", "pfs", "1", "PFS components", "accuracy | adaptability | structure", "diagnostic",
         "argmin of S_acc, S_adapt, S_struct, skipping undefined components; the first wins ties",
