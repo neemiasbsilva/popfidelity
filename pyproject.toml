@@ -42,9 +42,9 @@ parquet = ["pyarrow>=17"]
 plot = ["matplotlib>=3.8,<4"]
 
 [project.urls]
-Homepage = "https://criticalmaking.github.io/popfidelity/"
-Repository = "https://github.com/CriticalMaking/popfidelity"
-Issues = "https://github.com/CriticalMaking/popfidelity/issues"
+Homepage = "https://neemiasbsilva.github.io/popfidelity/"
+Repository = "https://github.com/neemiasbsilva/popfidelity"
+Issues = "https://github.com/neemiasbsilva/popfidelity/issues"
 Paper = "https://arxiv.org/abs/2609.36253"
 
 [project.scripts]

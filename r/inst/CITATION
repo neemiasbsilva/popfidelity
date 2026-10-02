@@ -31,9 +31,9 @@ bibentry(
   author = person("Neemias B.", "da Silva"),
   year = "2026",
   note = paste("R package version", meta$Version),
-  url = "https://github.com/CriticalMaking/popfidelity",
+  url = "https://github.com/neemiasbsilva/popfidelity",
   textVersion = paste0(
     "da Silva, N. B. (2026). popfidelity: Population Fidelity of Language-Model Survey ",
-    "Responses. R package version ", meta$Version, ". https://github.com/CriticalMaking/popfidelity"
+    "Responses. R package version ", meta$Version, ". https://github.com/neemiasbsilva/popfidelity"
   )
 )

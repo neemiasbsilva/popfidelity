@@ -8,8 +8,8 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
 license = "Apache-2.0"
-repository = "https://github.com/CriticalMaking/popfidelity"
-homepage = "https://criticalmaking.github.io/popfidelity/"
+repository = "https://github.com/neemiasbsilva/popfidelity"
+homepage = "https://neemiasbsilva.github.io/popfidelity/"
 authors = ["Neemias B. da Silva <neemiasbsilva@gmail.com>"]
 
 [workspace.dependencies]

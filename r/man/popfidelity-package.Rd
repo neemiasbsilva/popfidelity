@@ -11,9 +11,9 @@ Scores how well the answers of a language model to closed survey questions repre
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://github.com/CriticalMaking/popfidelity}
-  \item \url{https://criticalmaking.github.io/popfidelity/}
-  \item Report bugs at \url{https://github.com/CriticalMaking/popfidelity/issues}
+  \item \url{https://github.com/neemiasbsilva/popfidelity}
+  \item \url{https://neemiasbsilva.github.io/popfidelity/}
+  \item Report bugs at \url{https://github.com/neemiasbsilva/popfidelity/issues}
 }
 
 }

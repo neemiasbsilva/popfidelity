@@ -1,8 +1,8 @@
 site_name: popfidelity
 site_description: Population fidelity of language-model survey responses, in Python, R and Rust
-site_url: https://criticalmaking.github.io/popfidelity/
-repo_url: https://github.com/CriticalMaking/popfidelity
-repo_name: CriticalMaking/popfidelity
+site_url: https://neemiasbsilva.github.io/popfidelity/
+repo_url: https://github.com/neemiasbsilva/popfidelity
+repo_name: neemiasbsilva/popfidelity
 edit_uri: edit/main/docs/
 copyright: Copyright 2026 Neemias B. da Silva, Apache License 2.0
 

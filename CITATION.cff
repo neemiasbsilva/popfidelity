@@ -7,8 +7,8 @@ title: "popfidelity: Population Fidelity of Language-Model Survey Responses"
 type: software
 version: "0.1.0"
 license: Apache-2.0
-repository-code: "https://github.com/CriticalMaking/popfidelity"
-url: "https://criticalmaking.github.io/popfidelity/"
+repository-code: "https://github.com/neemiasbsilva/popfidelity"
+url: "https://neemiasbsilva.github.io/popfidelity/"
 abstract: >-
   popfidelity scores how well the answers of a language model to closed survey
   questions represent a human population. It computes the Population Fidelity
