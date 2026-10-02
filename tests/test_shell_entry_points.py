@@ -1,9 +1,14 @@
 from __future__ import annotations
 
 import subprocess
+import sys
 from pathlib import Path
 
 import pytest
+
+pytestmark = pytest.mark.skipif(
+    sys.platform == "win32", reason="the entry points are bash scripts for Linux and macOS"
+)
 
 ENTRY_POINTS = (
     "run.sh",
