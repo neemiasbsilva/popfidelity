@@ -38,7 +38,7 @@ jobs:
         env:
           NOT_CRAN: "true"
       - run: Rscript -e 'pkgdown::build_site_github_pages("r", dest_dir = "../site/r", new_process = FALSE, install = FALSE)'
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
