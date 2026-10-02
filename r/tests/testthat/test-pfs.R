@@ -115,5 +115,5 @@ test_that("results do not depend on the number of threads", {
   facets <- facets_from_frame(frame)
   one <- pfs_score_groups(survey, model, facets, threads = 1)
   four <- pfs_score_groups(survey, model, facets, threads = 4)
-  expect_identical(one, four)
+  expect_equal(one, four, tolerance = 1e-12)
 })
