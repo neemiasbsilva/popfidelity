@@ -1,0 +1,69 @@
+site_name: popfidelity
+site_description: Population fidelity of language-model survey responses, in Python, R and Rust
+site_url: https://criticalmaking.github.io/popfidelity/
+repo_url: https://github.com/CriticalMaking/popfidelity
+repo_name: CriticalMaking/popfidelity
+edit_uri: edit/main/docs/
+copyright: Copyright 2026 Neemias B. da Silva, Apache License 2.0
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+exclude_docs: |
+  gen_registry.py
+  bibliography.py
+
+plugins:
+  - search
+  - gen-files:
+      scripts:
+        - docs/gen_registry.py
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [python]
+          options:
+            show_source: false
+            show_root_heading: true
+            show_root_full_path: false
+            members_order: source
+            show_signature_annotations: true
+            separate_signature: true
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Concepts: concepts.md
+  - Eliciting answers: elicitation.md
+  - Examples: examples.md
+  - Measures: measures.md
+  - Benchmarks: benchmarks.md
+  - Python API: python-api.md
+  - R and Rust: r-and-rust.md
+  - References: references.md
