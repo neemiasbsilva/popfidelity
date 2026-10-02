@@ -1,0 +1,55 @@
+{
+  "run": "ollama-qwen3-vl-2b",
+  "question": "economy_retro",
+  "replicate": 1,
+  "seed": 20240110,
+  "replicate_seed": 20240110,
+  "modes_requested": [
+    "ntp",
+    "fa"
+  ],
+  "modes_run": [
+    "ntp",
+    "fa"
+  ],
+  "notes": {},
+  "probe": {
+    "prompts": 32,
+    "mean_mass": 0.9980135907483175,
+    "min_mass": 0.1
+  },
+  "sampling": {
+    "fa_temperature": 0.7,
+    "fa_max_tokens": 12,
+    "fa_attempts": 20,
+    "top_logprobs": 20,
+    "lenient_parser": false
+  },
+  "backend": {
+    "kind": "ollama",
+    "url": "http://localhost:11434",
+    "model": "qwen3-vl:2b",
+    "raw": true
+  },
+  "capabilities": {
+    "logprobs": true,
+    "max_top_logprobs": 20,
+    "seed": true,
+    "temperature": true,
+    "transport": "ollama-generate",
+    "dropped": []
+  },
+  "respondents": "../../../data/respondents_sample.csv",
+  "respondents_sha256": "1a9d5ed9e12fc822b0d669f7bcb62bd64d5877089b7d9b15aa70b634c832aad1",
+  "respondent_sample": 2400,
+  "context_columns": [
+    "year",
+    "state",
+    "age",
+    "gender",
+    "race",
+    "educ"
+  ],
+  "library_version": "0.1.0",
+  "updated_at": "2026-10-02T02:42:59+00:00"
+}
