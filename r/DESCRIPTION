@@ -1,6 +1,6 @@
 Package: popfidelity
 Title: Population Fidelity of Language-Model Survey Responses
-Version: 0.1.0
+Version: 0.1.1
 Authors@R:
     person("Neemias B.", "da Silva", , "neemiasbsilva@gmail.com", role = c("aut", "cre", "cph"))
 Description: Scores how well the answers of a language model to closed survey

@@ -5,7 +5,26 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
-## [0.1.0] - unreleased
+## [0.1.1] - 2026-10-03
+
+### Added
+
+- The Python and R packages ship the toy and CES example files that the quickstart
+  reads, found with `popfidelity.examples.path()` in Python and `example_path()` in
+  R, so the quickstart runs after an install without a clone of the repository.
+- `popfidelity fetch-example ces` writes the CES survey cells, model cells,
+  questions and facets to a folder for the command-line quickstart.
+
+### Fixed
+
+- The registry credits centre alignment to Boelaert et al. (2025), who introduced
+  it, instead of da Silva et al. (2026).
+- The getting-started guide scores subgroups on the CES cells; it applied the CES
+  facets to the toy cells, whose labels do not match their pattern.
+- The README and the documentation say that the examples run end to end from a
+  clone of the repository.
+
+## [0.1.0] - 2026-10-02
 
 ### Added
 
