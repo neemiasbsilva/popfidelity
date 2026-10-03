@@ -1,0 +1,34 @@
+schema_version: 1
+questions:
+  - id: ideo5
+    label: Ideology
+    text: >-
+      Thinking about politics these days, how would you describe your own political
+      viewpoint? Is it {options}?
+    options:
+      - Very liberal
+      - Liberal
+      - Moderate
+      - Conservative
+      - Very conservative
+  - id: relig_church
+    label: Church attendance
+    text: >-
+      Aside from weddings and funerals, how often do you attend religious services? Is it
+      {options}?
+    options:
+      - More than once a week
+      - Once a week
+      - Once or twice a month
+      - A few times a year
+      - Seldom
+      - Never
+  - id: economy_retro
+    label: Retrospective economy
+    text: Over the past year, has the nation's economy {options}?
+    options:
+      - Gotten much better
+      - Gotten somewhat better
+      - Stayed about the same
+      - Gotten somewhat worse
+      - Gotten much worse

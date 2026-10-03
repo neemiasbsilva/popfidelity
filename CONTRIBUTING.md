@@ -42,8 +42,10 @@ the staged files.
   the registry in `crates/popfidelity/src/registry.rs` with its references in
   `docs/references.bib`, and the parity tables in `scripts/parity.py` and
   `tests/parity/parity.R`.
-- After changing the core, run `./run.sh sync`, which copies it into
-  `r/src/rust/core` for the R package.
+- After changing the core or the toy and CES example files, run `./run.sh sync`,
+  which copies the core into `r/src/rust/core` for the R package and the example
+  files into `r/inst/extdata` and `python/popfidelity/data`, where the packages
+  find them without a clone.
 - Column names of the scored tables are frozen from 0.1.0: `d_survey`, `d_model`,
   `score_adaptability`, `binding_component`, and the pooled row `group =
   "population"`, `level = "all"`.

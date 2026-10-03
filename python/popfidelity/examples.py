@@ -1,8 +1,12 @@
 from __future__ import annotations
 
+from pathlib import Path
+
 import numpy as np
 
 from .cells import Cells
+
+DATA = Path(__file__).parent / "data"
 
 TOY_SURVEY = (0.2, 0.4, 0.6, 0.8)
 
@@ -27,6 +31,16 @@ def toy() -> dict[str, Cells]:
         "survey": _binary(TOY_SURVEY),
         **{name: _binary(shares) for name, shares in TOY_MODELS.items()},
     }
+
+
+def path(*parts: str) -> Path:
+    """Path to a bundled file of the toy or CES example, such as `path("ces", "survey_cells.csv")`;
+    `path("ces")` is the example's folder. R's `example_path()` reaches the same files.
+    """
+    found = DATA.joinpath(*parts)
+    if not found.exists():
+        raise FileNotFoundError(f"popfidelity bundles no example file {'/'.join(parts)}")
+    return found
 
 
 def synthetic(

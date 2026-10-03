@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import sys
 from collections.abc import Sequence
 from dataclasses import replace
@@ -13,7 +14,7 @@ from . import _core
 from .aggregate import record_cells, retain, survey_cells
 from .cells import Cells
 from .errors import FidelityError, SpecError
-from .examples import synthetic, toy
+from .examples import path, synthetic, toy
 from .facets import Facets, read_facets
 from .io import read_table, write_cells, write_table
 from .metrics import benchmarks, registry
@@ -250,6 +251,13 @@ def command_report(arguments: argparse.Namespace) -> int:
 
 def command_fetch_example(arguments: argparse.Namespace) -> int:
     destination: Path = arguments.dest
+    if arguments.name == "ces":
+        destination.mkdir(parents=True, exist_ok=True)
+        sources = sorted(path("ces").iterdir())
+        for source in sources:
+            shutil.copy(source, destination)
+        print(f"wrote {', '.join(source.name for source in sources)} to {destination}")
+        return 0
     examples = toy() if arguments.name == "toy" else synthetic(seed=arguments.seed)
     survey = examples.pop("survey")
     write_cells([survey], destination / "survey_cells.csv", source="survey")
@@ -330,7 +338,7 @@ def parser() -> argparse.ArgumentParser:
     reporting.set_defaults(handler=command_report)
 
     fetching = commands.add_parser("fetch-example", help="write a small example dataset")
-    fetching.add_argument("name", choices=("toy", "synthetic"))
+    fetching.add_argument("name", choices=("toy", "synthetic", "ces"))
     fetching.add_argument("--dest", type=Path, default=Path("example"))
     fetching.add_argument("--seed", type=int, default=0)
     fetching.set_defaults(handler=command_fetch_example)

@@ -1,0 +1,1537 @@
+cell_id,question,option,share,n,source
+Female|18-29|Black|College degree,ideo5,Very liberal,0.14717007101975468,126.0,survey
+Female|18-29|Black|College degree,ideo5,Liberal,0.22359004461991522,126.0,survey
+Female|18-29|Black|College degree,ideo5,Moderate,0.5413174252029174,126.0,survey
+Female|18-29|Black|College degree,ideo5,Conservative,0.08124214343377627,126.0,survey
+Female|18-29|Black|College degree,ideo5,Very conservative,0.006680315723636486,126.0,survey
+Female|18-29|Black|High school or less,ideo5,Very liberal,0.15050678293350928,240.0,survey
+Female|18-29|Black|High school or less,ideo5,Liberal,0.13468889522437774,240.0,survey
+Female|18-29|Black|High school or less,ideo5,Moderate,0.6278723796228914,240.0,survey
+Female|18-29|Black|High school or less,ideo5,Conservative,0.07245558605488885,240.0,survey
+Female|18-29|Black|High school or less,ideo5,Very conservative,0.014476356164332606,240.0,survey
+Female|18-29|Black|Some college,ideo5,Very liberal,0.10404932862517262,237.0,survey
+Female|18-29|Black|Some college,ideo5,Liberal,0.385353122745652,237.0,survey
+Female|18-29|Black|Some college,ideo5,Moderate,0.3740837690019847,237.0,survey
+Female|18-29|Black|Some college,ideo5,Conservative,0.12409396007289453,237.0,survey
+Female|18-29|Black|Some college,ideo5,Very conservative,0.01241981955429617,237.0,survey
+Female|18-29|Hispanic|College degree,ideo5,Very liberal,0.21537731524493872,158.0,survey
+Female|18-29|Hispanic|College degree,ideo5,Liberal,0.3804045226624692,158.0,survey
+Female|18-29|Hispanic|College degree,ideo5,Moderate,0.23641230841542657,158.0,survey
+Female|18-29|Hispanic|College degree,ideo5,Conservative,0.09663503413376136,158.0,survey
+Female|18-29|Hispanic|College degree,ideo5,Very conservative,0.07117081954340415,158.0,survey
+Female|18-29|Hispanic|High school or less,ideo5,Very liberal,0.10916428477104838,180.0,survey
+Female|18-29|Hispanic|High school or less,ideo5,Liberal,0.2116375921794543,180.0,survey
+Female|18-29|Hispanic|High school or less,ideo5,Moderate,0.48760937272931726,180.0,survey
+Female|18-29|Hispanic|High school or less,ideo5,Conservative,0.12011486166661396,180.0,survey
+Female|18-29|Hispanic|High school or less,ideo5,Very conservative,0.07147388865356614,180.0,survey
+Female|18-29|Hispanic|Some college,ideo5,Very liberal,0.15716864612137726,247.0,survey
+Female|18-29|Hispanic|Some college,ideo5,Liberal,0.3282023995832763,247.0,survey
+Female|18-29|Hispanic|Some college,ideo5,Moderate,0.3350127466317095,247.0,survey
+Female|18-29|Hispanic|Some college,ideo5,Conservative,0.13905031423284514,247.0,survey
+Female|18-29|Hispanic|Some college,ideo5,Very conservative,0.040565893430791776,247.0,survey
+Female|18-29|Other|College degree,ideo5,Very liberal,0.2743742222993327,229.0,survey
+Female|18-29|Other|College degree,ideo5,Liberal,0.2511599436193776,229.0,survey
+Female|18-29|Other|College degree,ideo5,Moderate,0.29576405935705674,229.0,survey
+Female|18-29|Other|College degree,ideo5,Conservative,0.08236343631459372,229.0,survey
+Female|18-29|Other|College degree,ideo5,Very conservative,0.09633833840963912,229.0,survey
+Female|18-29|Other|High school or less,ideo5,Very liberal,0.07921361325907687,159.0,survey
+Female|18-29|Other|High school or less,ideo5,Liberal,0.25111608057046786,159.0,survey
+Female|18-29|Other|High school or less,ideo5,Moderate,0.48383015242190025,159.0,survey
+Female|18-29|Other|High school or less,ideo5,Conservative,0.1560042032692265,159.0,survey
+Female|18-29|Other|High school or less,ideo5,Very conservative,0.02983595047932848,159.0,survey
+Female|18-29|Other|Some college,ideo5,Very liberal,0.1401945044223393,250.0,survey
+Female|18-29|Other|Some college,ideo5,Liberal,0.2645394999537872,250.0,survey
+Female|18-29|Other|Some college,ideo5,Moderate,0.45040548384539086,250.0,survey
+Female|18-29|Other|Some college,ideo5,Conservative,0.10542470764813627,250.0,survey
+Female|18-29|Other|Some college,ideo5,Very conservative,0.03943580413034634,250.0,survey
+Female|18-29|White|College degree,ideo5,Very liberal,0.25979291864546233,925.0,survey
+Female|18-29|White|College degree,ideo5,Liberal,0.24181396068531183,925.0,survey
+Female|18-29|White|College degree,ideo5,Moderate,0.21669211908524094,925.0,survey
+Female|18-29|White|College degree,ideo5,Conservative,0.20995854765355038,925.0,survey
+Female|18-29|White|College degree,ideo5,Very conservative,0.07174245393043444,925.0,survey
+Female|18-29|White|High school or less,ideo5,Very liberal,0.10992878246285126,710.0,survey
+Female|18-29|White|High school or less,ideo5,Liberal,0.20151012223649536,710.0,survey
+Female|18-29|White|High school or less,ideo5,Moderate,0.42630238965112355,710.0,survey
+Female|18-29|White|High school or less,ideo5,Conservative,0.15345697667996333,710.0,survey
+Female|18-29|White|High school or less,ideo5,Very conservative,0.10880172896956641,710.0,survey
+Female|18-29|White|Some college,ideo5,Very liberal,0.12810643587566065,967.0,survey
+Female|18-29|White|Some college,ideo5,Liberal,0.20667550113187344,967.0,survey
+Female|18-29|White|Some college,ideo5,Moderate,0.3567050724166402,967.0,survey
+Female|18-29|White|Some college,ideo5,Conservative,0.2231919082850597,967.0,survey
+Female|18-29|White|Some college,ideo5,Very conservative,0.0853210822907661,967.0,survey
+Female|30-44|Black|College degree,ideo5,Very liberal,0.1817224360024215,196.0,survey
+Female|30-44|Black|College degree,ideo5,Liberal,0.20710501529425648,196.0,survey
+Female|30-44|Black|College degree,ideo5,Moderate,0.4905910724569051,196.0,survey
+Female|30-44|Black|College degree,ideo5,Conservative,0.052193998863822914,196.0,survey
+Female|30-44|Black|College degree,ideo5,Very conservative,0.06838747738259415,196.0,survey
+Female|30-44|Black|High school or less,ideo5,Very liberal,0.19001213313336257,346.0,survey
+Female|30-44|Black|High school or less,ideo5,Liberal,0.1097087219248017,346.0,survey
+Female|30-44|Black|High school or less,ideo5,Moderate,0.48619809605653225,346.0,survey
+Female|30-44|Black|High school or less,ideo5,Conservative,0.10123098800166763,346.0,survey
+Female|30-44|Black|High school or less,ideo5,Very conservative,0.11285006088363585,346.0,survey
+Female|30-44|Black|Some college,ideo5,Very liberal,0.1424934063712309,262.0,survey
+Female|30-44|Black|Some college,ideo5,Liberal,0.2185414267702413,262.0,survey
+Female|30-44|Black|Some college,ideo5,Moderate,0.4111152037249183,262.0,survey
+Female|30-44|Black|Some college,ideo5,Conservative,0.169688655713024,262.0,survey
+Female|30-44|Black|Some college,ideo5,Very conservative,0.058161307420585555,262.0,survey
+Female|30-44|Hispanic|College degree,ideo5,Very liberal,0.19132345383394825,204.0,survey
+Female|30-44|Hispanic|College degree,ideo5,Liberal,0.18563058894510737,204.0,survey
+Female|30-44|Hispanic|College degree,ideo5,Moderate,0.41530029939883445,204.0,survey
+Female|30-44|Hispanic|College degree,ideo5,Conservative,0.13217294906400504,204.0,survey
+Female|30-44|Hispanic|College degree,ideo5,Very conservative,0.07557270875810476,204.0,survey
+Female|30-44|Hispanic|High school or less,ideo5,Very liberal,0.08198313757167529,247.0,survey
+Female|30-44|Hispanic|High school or less,ideo5,Liberal,0.21151373359948913,247.0,survey
+Female|30-44|Hispanic|High school or less,ideo5,Moderate,0.42658578275183584,247.0,survey
+Female|30-44|Hispanic|High school or less,ideo5,Conservative,0.14678061415217997,247.0,survey
+Female|30-44|Hispanic|High school or less,ideo5,Very conservative,0.13313673192481978,247.0,survey
+Female|30-44|Hispanic|Some college,ideo5,Very liberal,0.09508153037877172,249.0,survey
+Female|30-44|Hispanic|Some college,ideo5,Liberal,0.19272365865524027,249.0,survey
+Female|30-44|Hispanic|Some college,ideo5,Moderate,0.4412460062626938,249.0,survey
+Female|30-44|Hispanic|Some college,ideo5,Conservative,0.16329350820266147,249.0,survey
+Female|30-44|Hispanic|Some college,ideo5,Very conservative,0.10765529650063269,249.0,survey
+Female|30-44|Other|College degree,ideo5,Very liberal,0.2000653519753636,296.0,survey
+Female|30-44|Other|College degree,ideo5,Liberal,0.26801844422295285,296.0,survey
+Female|30-44|Other|College degree,ideo5,Moderate,0.4304952667353041,296.0,survey
+Female|30-44|Other|College degree,ideo5,Conservative,0.0712627676496381,296.0,survey
+Female|30-44|Other|College degree,ideo5,Very conservative,0.03015816941674134,296.0,survey
+Female|30-44|Other|High school or less,ideo5,Very liberal,0.11409957018818087,125.0,survey
+Female|30-44|Other|High school or less,ideo5,Liberal,0.09882955991912636,125.0,survey
+Female|30-44|Other|High school or less,ideo5,Moderate,0.3477592010910786,125.0,survey
+Female|30-44|Other|High school or less,ideo5,Conservative,0.177524365995637,125.0,survey
+Female|30-44|Other|High school or less,ideo5,Very conservative,0.2617873028059771,125.0,survey
+Female|30-44|Other|Some college,ideo5,Very liberal,0.10699810324816542,154.0,survey
+Female|30-44|Other|Some college,ideo5,Liberal,0.29116495351594734,154.0,survey
+Female|30-44|Other|Some college,ideo5,Moderate,0.39209599863953726,154.0,survey
+Female|30-44|Other|Some college,ideo5,Conservative,0.13298464803761606,154.0,survey
+Female|30-44|Other|Some college,ideo5,Very conservative,0.07675629655873396,154.0,survey
+Female|30-44|White|College degree,ideo5,Very liberal,0.2042790481133312,1515.0,survey
+Female|30-44|White|College degree,ideo5,Liberal,0.22696519763548806,1515.0,survey
+Female|30-44|White|College degree,ideo5,Moderate,0.2824587910175927,1515.0,survey
+Female|30-44|White|College degree,ideo5,Conservative,0.17549912339326282,1515.0,survey
+Female|30-44|White|College degree,ideo5,Very conservative,0.11079783984032515,1515.0,survey
+Female|30-44|White|High school or less,ideo5,Very liberal,0.08787298146721702,814.0,survey
+Female|30-44|White|High school or less,ideo5,Liberal,0.1333803710417924,814.0,survey
+Female|30-44|White|High school or less,ideo5,Moderate,0.41474388587254674,814.0,survey
+Female|30-44|White|High school or less,ideo5,Conservative,0.21686248857035978,814.0,survey
+Female|30-44|White|High school or less,ideo5,Very conservative,0.1471402730480841,814.0,survey
+Female|30-44|White|Some college,ideo5,Very liberal,0.15819821189219982,1013.0,survey
+Female|30-44|White|Some college,ideo5,Liberal,0.15331255518930284,1013.0,survey
+Female|30-44|White|Some college,ideo5,Moderate,0.3383553397040772,1013.0,survey
+Female|30-44|White|Some college,ideo5,Conservative,0.22838938639342554,1013.0,survey
+Female|30-44|White|Some college,ideo5,Very conservative,0.12174450682099451,1013.0,survey
+Female|45-64|Black|College degree,ideo5,Very liberal,0.150302268348164,445.0,survey
+Female|45-64|Black|College degree,ideo5,Liberal,0.29607458149265653,445.0,survey
+Female|45-64|Black|College degree,ideo5,Moderate,0.4212854911866818,445.0,survey
+Female|45-64|Black|College degree,ideo5,Conservative,0.07326408547238421,445.0,survey
+Female|45-64|Black|College degree,ideo5,Very conservative,0.0590735735001135,445.0,survey
+Female|45-64|Black|High school or less,ideo5,Very liberal,0.09291645116287096,529.0,survey
+Female|45-64|Black|High school or less,ideo5,Liberal,0.18143409333695718,529.0,survey
+Female|45-64|Black|High school or less,ideo5,Moderate,0.4946965660454703,529.0,survey
+Female|45-64|Black|High school or less,ideo5,Conservative,0.12905849268011638,529.0,survey
+Female|45-64|Black|High school or less,ideo5,Very conservative,0.10189439677458517,529.0,survey
+Female|45-64|Black|Some college,ideo5,Very liberal,0.08512515800568826,645.0,survey
+Female|45-64|Black|Some college,ideo5,Liberal,0.21414734283783332,645.0,survey
+Female|45-64|Black|Some college,ideo5,Moderate,0.5141651999427771,645.0,survey
+Female|45-64|Black|Some college,ideo5,Conservative,0.1181966528138221,645.0,survey
+Female|45-64|Black|Some college,ideo5,Very conservative,0.06836564639987928,645.0,survey
+Female|45-64|Hispanic|College degree,ideo5,Very liberal,0.09707437848562955,268.0,survey
+Female|45-64|Hispanic|College degree,ideo5,Liberal,0.24606367594651282,268.0,survey
+Female|45-64|Hispanic|College degree,ideo5,Moderate,0.3862444793341292,268.0,survey
+Female|45-64|Hispanic|College degree,ideo5,Conservative,0.16837008754406654,268.0,survey
+Female|45-64|Hispanic|College degree,ideo5,Very conservative,0.10224737868966187,268.0,survey
+Female|45-64|Hispanic|High school or less,ideo5,Very liberal,0.1308228764879591,254.0,survey
+Female|45-64|Hispanic|High school or less,ideo5,Liberal,0.19137939101958637,254.0,survey
+Female|45-64|Hispanic|High school or less,ideo5,Moderate,0.365899447462376,254.0,survey
+Female|45-64|Hispanic|High school or less,ideo5,Conservative,0.18903571538319863,254.0,survey
+Female|45-64|Hispanic|High school or less,ideo5,Very conservative,0.12286256964687982,254.0,survey
+Female|45-64|Hispanic|Some college,ideo5,Very liberal,0.08447344773738939,380.0,survey
+Female|45-64|Hispanic|Some college,ideo5,Liberal,0.14711073770553593,380.0,survey
+Female|45-64|Hispanic|Some college,ideo5,Moderate,0.47611980234052637,380.0,survey
+Female|45-64|Hispanic|Some college,ideo5,Conservative,0.1330041188537956,380.0,survey
+Female|45-64|Hispanic|Some college,ideo5,Very conservative,0.15929189336275265,380.0,survey
+Female|45-64|Other|College degree,ideo5,Very liberal,0.11031789089300235,402.0,survey
+Female|45-64|Other|College degree,ideo5,Liberal,0.2517926835375829,402.0,survey
+Female|45-64|Other|College degree,ideo5,Moderate,0.41236143961180627,402.0,survey
+Female|45-64|Other|College degree,ideo5,Conservative,0.14986715651643898,402.0,survey
+Female|45-64|Other|College degree,ideo5,Very conservative,0.07566082944116953,402.0,survey
+Female|45-64|Other|High school or less,ideo5,Very liberal,0.04685894130033867,153.0,survey
+Female|45-64|Other|High school or less,ideo5,Liberal,0.18460446335239736,153.0,survey
+Female|45-64|Other|High school or less,ideo5,Moderate,0.3415465706514181,153.0,survey
+Female|45-64|Other|High school or less,ideo5,Conservative,0.3275238205039822,153.0,survey
+Female|45-64|Other|High school or less,ideo5,Very conservative,0.0994662041918637,153.0,survey
+Female|45-64|Other|Some college,ideo5,Very liberal,0.06260473423824361,359.0,survey
+Female|45-64|Other|Some college,ideo5,Liberal,0.1702822503327228,359.0,survey
+Female|45-64|Other|Some college,ideo5,Moderate,0.425523241863875,359.0,survey
+Female|45-64|Other|Some college,ideo5,Conservative,0.23508658559891954,359.0,survey
+Female|45-64|Other|Some college,ideo5,Very conservative,0.10650318796623914,359.0,survey
+Female|45-64|White|College degree,ideo5,Very liberal,0.10615452492319571,2099.0,survey
+Female|45-64|White|College degree,ideo5,Liberal,0.15065057748963964,2099.0,survey
+Female|45-64|White|College degree,ideo5,Moderate,0.27925985053879504,2099.0,survey
+Female|45-64|White|College degree,ideo5,Conservative,0.2917829908331543,2099.0,survey
+Female|45-64|White|College degree,ideo5,Very conservative,0.17215205621521543,2099.0,survey
+Female|45-64|White|High school or less,ideo5,Very liberal,0.04696291758866098,2536.0,survey
+Female|45-64|White|High school or less,ideo5,Liberal,0.08766506938457132,2536.0,survey
+Female|45-64|White|High school or less,ideo5,Moderate,0.4105346139003972,2536.0,survey
+Female|45-64|White|High school or less,ideo5,Conservative,0.2588314886021698,2536.0,survey
+Female|45-64|White|High school or less,ideo5,Very conservative,0.19600591052420074,2536.0,survey
+Female|45-64|White|Some college,ideo5,Very liberal,0.09345697048856626,2540.0,survey
+Female|45-64|White|Some college,ideo5,Liberal,0.1439881343196303,2540.0,survey
+Female|45-64|White|Some college,ideo5,Moderate,0.3323129496257679,2540.0,survey
+Female|45-64|White|Some college,ideo5,Conservative,0.2738553106491258,2540.0,survey
+Female|45-64|White|Some college,ideo5,Very conservative,0.15638663491690963,2540.0,survey
+Female|65+|Black|College degree,ideo5,Very liberal,0.11845625180488924,421.0,survey
+Female|65+|Black|College degree,ideo5,Liberal,0.29125393555720547,421.0,survey
+Female|65+|Black|College degree,ideo5,Moderate,0.48286972567821385,421.0,survey
+Female|65+|Black|College degree,ideo5,Conservative,0.09035498825485198,421.0,survey
+Female|65+|Black|College degree,ideo5,Very conservative,0.017065098704839434,421.0,survey
+Female|65+|Black|High school or less,ideo5,Very liberal,0.08756876843224509,260.0,survey
+Female|65+|Black|High school or less,ideo5,Liberal,0.2773293486894398,260.0,survey
+Female|65+|Black|High school or less,ideo5,Moderate,0.37599929267347737,260.0,survey
+Female|65+|Black|High school or less,ideo5,Conservative,0.223011148801941,260.0,survey
+Female|65+|Black|High school or less,ideo5,Very conservative,0.03609144140289677,260.0,survey
+Female|65+|Black|Some college,ideo5,Very liberal,0.08828413302997826,500.0,survey
+Female|65+|Black|Some college,ideo5,Liberal,0.27712933637243053,500.0,survey
+Female|65+|Black|Some college,ideo5,Moderate,0.4916182784217973,500.0,survey
+Female|65+|Black|Some college,ideo5,Conservative,0.10991560154671119,500.0,survey
+Female|65+|Black|Some college,ideo5,Very conservative,0.03305265062908274,500.0,survey
+Female|65+|Hispanic|College degree,ideo5,Very liberal,0.12456423783224888,126.0,survey
+Female|65+|Hispanic|College degree,ideo5,Liberal,0.2530194872908089,126.0,survey
+Female|65+|Hispanic|College degree,ideo5,Moderate,0.3914112062724874,126.0,survey
+Female|65+|Hispanic|College degree,ideo5,Conservative,0.1920199217417771,126.0,survey
+Female|65+|Hispanic|College degree,ideo5,Very conservative,0.038985146862677726,126.0,survey
+Female|65+|Hispanic|High school or less,ideo5,Very liberal,0.04478572133537279,95.0,survey
+Female|65+|Hispanic|High school or less,ideo5,Liberal,0.18394284260688806,95.0,survey
+Female|65+|Hispanic|High school or less,ideo5,Moderate,0.4246534708407223,95.0,survey
+Female|65+|Hispanic|High school or less,ideo5,Conservative,0.16603372282556333,95.0,survey
+Female|65+|Hispanic|High school or less,ideo5,Very conservative,0.18058424239145354,95.0,survey
+Female|65+|Hispanic|Some college,ideo5,Very liberal,0.034158158270591356,183.0,survey
+Female|65+|Hispanic|Some college,ideo5,Liberal,0.2127027373544635,183.0,survey
+Female|65+|Hispanic|Some college,ideo5,Moderate,0.362745370084871,183.0,survey
+Female|65+|Hispanic|Some college,ideo5,Conservative,0.2921691391504173,183.0,survey
+Female|65+|Hispanic|Some college,ideo5,Very conservative,0.09822459513965676,183.0,survey
+Female|65+|Other|College degree,ideo5,Very liberal,0.10704252430813212,204.0,survey
+Female|65+|Other|College degree,ideo5,Liberal,0.2338382699582288,204.0,survey
+Female|65+|Other|College degree,ideo5,Moderate,0.3855253097067116,204.0,survey
+Female|65+|Other|College degree,ideo5,Conservative,0.16592998018228197,204.0,survey
+Female|65+|Other|College degree,ideo5,Very conservative,0.10766391584464552,204.0,survey
+Female|65+|Other|High school or less,ideo5,Very liberal,0.09122608919975696,72.0,survey
+Female|65+|Other|High school or less,ideo5,Liberal,0.21322249280445935,72.0,survey
+Female|65+|Other|High school or less,ideo5,Moderate,0.2531012037377854,72.0,survey
+Female|65+|Other|High school or less,ideo5,Conservative,0.3268724522999175,72.0,survey
+Female|65+|Other|High school or less,ideo5,Very conservative,0.11557776195808091,72.0,survey
+Female|65+|Other|Some college,ideo5,Very liberal,0.059189798000337336,225.0,survey
+Female|65+|Other|Some college,ideo5,Liberal,0.15872322190459418,225.0,survey
+Female|65+|Other|Some college,ideo5,Moderate,0.4126739441471049,225.0,survey
+Female|65+|Other|Some college,ideo5,Conservative,0.20722160349260574,225.0,survey
+Female|65+|Other|Some college,ideo5,Very conservative,0.16219143245535786,225.0,survey
+Female|65+|White|College degree,ideo5,Very liberal,0.12134957232705225,1781.0,survey
+Female|65+|White|College degree,ideo5,Liberal,0.24682471744308726,1781.0,survey
+Female|65+|White|College degree,ideo5,Moderate,0.2702552557315169,1781.0,survey
+Female|65+|White|College degree,ideo5,Conservative,0.22536939321566202,1781.0,survey
+Female|65+|White|College degree,ideo5,Very conservative,0.1362010612826816,1781.0,survey
+Female|65+|White|High school or less,ideo5,Very liberal,0.04077111671290292,2726.0,survey
+Female|65+|White|High school or less,ideo5,Liberal,0.11112514310420109,2726.0,survey
+Female|65+|White|High school or less,ideo5,Moderate,0.34004183907780827,2726.0,survey
+Female|65+|White|High school or less,ideo5,Conservative,0.30431699596446965,2726.0,survey
+Female|65+|White|High school or less,ideo5,Very conservative,0.20374490514061802,2726.0,survey
+Female|65+|White|Some college,ideo5,Very liberal,0.08100451475220279,2373.0,survey
+Female|65+|White|Some college,ideo5,Liberal,0.15978044885003792,2373.0,survey
+Female|65+|White|Some college,ideo5,Moderate,0.2942701132685378,2373.0,survey
+Female|65+|White|Some college,ideo5,Conservative,0.2594287780712011,2373.0,survey
+Female|65+|White|Some college,ideo5,Very conservative,0.20551614505802035,2373.0,survey
+Male|18-29|Black|College degree,ideo5,Very liberal,0.09797438405013863,91.0,survey
+Male|18-29|Black|College degree,ideo5,Liberal,0.19399579096213637,91.0,survey
+Male|18-29|Black|College degree,ideo5,Moderate,0.518221574125306,91.0,survey
+Male|18-29|Black|College degree,ideo5,Conservative,0.13182432862507576,91.0,survey
+Male|18-29|Black|College degree,ideo5,Very conservative,0.05798392223734318,91.0,survey
+Male|18-29|Black|High school or less,ideo5,Very liberal,0.16671258236881153,193.0,survey
+Male|18-29|Black|High school or less,ideo5,Liberal,0.10540937817735234,193.0,survey
+Male|18-29|Black|High school or less,ideo5,Moderate,0.41983784103786675,193.0,survey
+Male|18-29|Black|High school or less,ideo5,Conservative,0.15242285151785048,193.0,survey
+Male|18-29|Black|High school or less,ideo5,Very conservative,0.15561734689811896,193.0,survey
+Male|18-29|Black|Some college,ideo5,Very liberal,0.21323946834982394,130.0,survey
+Male|18-29|Black|Some college,ideo5,Liberal,0.26329713997406473,130.0,survey
+Male|18-29|Black|Some college,ideo5,Moderate,0.3973322566923473,130.0,survey
+Male|18-29|Black|Some college,ideo5,Conservative,0.12194738446004881,130.0,survey
+Male|18-29|Black|Some college,ideo5,Very conservative,0.004183750523715331,130.0,survey
+Male|18-29|Hispanic|College degree,ideo5,Very liberal,0.13952294142600305,104.0,survey
+Male|18-29|Hispanic|College degree,ideo5,Liberal,0.2178631727291095,104.0,survey
+Male|18-29|Hispanic|College degree,ideo5,Moderate,0.2240482325903486,104.0,survey
+Male|18-29|Hispanic|College degree,ideo5,Conservative,0.25571816036627093,104.0,survey
+Male|18-29|Hispanic|College degree,ideo5,Very conservative,0.1628474928882679,104.0,survey
+Male|18-29|Hispanic|High school or less,ideo5,Very liberal,0.0339086257700839,150.0,survey
+Male|18-29|Hispanic|High school or less,ideo5,Liberal,0.09239641344046019,150.0,survey
+Male|18-29|Hispanic|High school or less,ideo5,Moderate,0.542729979653476,150.0,survey
+Male|18-29|Hispanic|High school or less,ideo5,Conservative,0.28334844051119445,150.0,survey
+Male|18-29|Hispanic|High school or less,ideo5,Very conservative,0.047616540624785486,150.0,survey
+Male|18-29|Hispanic|Some college,ideo5,Very liberal,0.1540075863631275,145.0,survey
+Male|18-29|Hispanic|Some college,ideo5,Liberal,0.2635068705967242,145.0,survey
+Male|18-29|Hispanic|Some college,ideo5,Moderate,0.399261851800762,145.0,survey
+Male|18-29|Hispanic|Some college,ideo5,Conservative,0.08525904948657932,145.0,survey
+Male|18-29|Hispanic|Some college,ideo5,Very conservative,0.09796464175280704,145.0,survey
+Male|18-29|Other|College degree,ideo5,Very liberal,0.249623152494523,233.0,survey
+Male|18-29|Other|College degree,ideo5,Liberal,0.22498459854843827,233.0,survey
+Male|18-29|Other|College degree,ideo5,Moderate,0.38253849568749704,233.0,survey
+Male|18-29|Other|College degree,ideo5,Conservative,0.09871742057040485,233.0,survey
+Male|18-29|Other|College degree,ideo5,Very conservative,0.04413633269913687,233.0,survey
+Male|18-29|Other|High school or less,ideo5,Very liberal,0.11085733160244148,118.0,survey
+Male|18-29|Other|High school or less,ideo5,Liberal,0.11559004868455824,118.0,survey
+Male|18-29|Other|High school or less,ideo5,Moderate,0.5537167955571992,118.0,survey
+Male|18-29|Other|High school or less,ideo5,Conservative,0.11289446429350346,118.0,survey
+Male|18-29|Other|High school or less,ideo5,Very conservative,0.10694135986229761,118.0,survey
+Male|18-29|Other|Some college,ideo5,Very liberal,0.07015997044825979,198.0,survey
+Male|18-29|Other|Some college,ideo5,Liberal,0.3074403783091933,198.0,survey
+Male|18-29|Other|Some college,ideo5,Moderate,0.40042745448672984,198.0,survey
+Male|18-29|Other|Some college,ideo5,Conservative,0.20593954030986314,198.0,survey
+Male|18-29|Other|Some college,ideo5,Very conservative,0.01603265644595399,198.0,survey
+Male|18-29|White|College degree,ideo5,Very liberal,0.23867211527882923,740.0,survey
+Male|18-29|White|College degree,ideo5,Liberal,0.21977394441378872,740.0,survey
+Male|18-29|White|College degree,ideo5,Moderate,0.2669880842052469,740.0,survey
+Male|18-29|White|College degree,ideo5,Conservative,0.18059176128284282,740.0,survey
+Male|18-29|White|College degree,ideo5,Very conservative,0.09397409481929238,740.0,survey
+Male|18-29|White|High school or less,ideo5,Very liberal,0.1326486343397621,501.0,survey
+Male|18-29|White|High school or less,ideo5,Liberal,0.13504691607750785,501.0,survey
+Male|18-29|White|High school or less,ideo5,Moderate,0.40576939945958945,501.0,survey
+Male|18-29|White|High school or less,ideo5,Conservative,0.20473461983958363,501.0,survey
+Male|18-29|White|High school or less,ideo5,Very conservative,0.12180043028355715,501.0,survey
+Male|18-29|White|Some college,ideo5,Very liberal,0.2109681288436297,625.0,survey
+Male|18-29|White|Some college,ideo5,Liberal,0.16160101682890668,625.0,survey
+Male|18-29|White|Some college,ideo5,Moderate,0.3374806125951982,625.0,survey
+Male|18-29|White|Some college,ideo5,Conservative,0.23670141540283415,625.0,survey
+Male|18-29|White|Some college,ideo5,Very conservative,0.05324882632943138,625.0,survey
+Male|30-44|Black|College degree,ideo5,Very liberal,0.11444881229041813,142.0,survey
+Male|30-44|Black|College degree,ideo5,Liberal,0.1530275910052337,142.0,survey
+Male|30-44|Black|College degree,ideo5,Moderate,0.5284904347051874,142.0,survey
+Male|30-44|Black|College degree,ideo5,Conservative,0.17969139245397264,142.0,survey
+Male|30-44|Black|College degree,ideo5,Very conservative,0.024341769545188203,142.0,survey
+Male|30-44|Black|High school or less,ideo5,Very liberal,0.10028056200742311,305.0,survey
+Male|30-44|Black|High school or less,ideo5,Liberal,0.12763106964110205,305.0,survey
+Male|30-44|Black|High school or less,ideo5,Moderate,0.626561457738012,305.0,survey
+Male|30-44|Black|High school or less,ideo5,Conservative,0.10959547063172691,305.0,survey
+Male|30-44|Black|High school or less,ideo5,Very conservative,0.035931439981735924,305.0,survey
+Male|30-44|Black|Some college,ideo5,Very liberal,0.14366112667621764,203.0,survey
+Male|30-44|Black|Some college,ideo5,Liberal,0.1659668934910776,203.0,survey
+Male|30-44|Black|Some college,ideo5,Moderate,0.5097654705553568,203.0,survey
+Male|30-44|Black|Some college,ideo5,Conservative,0.09791876974515194,203.0,survey
+Male|30-44|Black|Some college,ideo5,Very conservative,0.08268773953219595,203.0,survey
+Male|30-44|Hispanic|College degree,ideo5,Very liberal,0.17262264175721362,214.0,survey
+Male|30-44|Hispanic|College degree,ideo5,Liberal,0.1670534259410642,214.0,survey
+Male|30-44|Hispanic|College degree,ideo5,Moderate,0.35556978870221206,214.0,survey
+Male|30-44|Hispanic|College degree,ideo5,Conservative,0.1721062900719544,214.0,survey
+Male|30-44|Hispanic|College degree,ideo5,Very conservative,0.13264785352755562,214.0,survey
+Male|30-44|Hispanic|High school or less,ideo5,Very liberal,0.057561773945214535,168.0,survey
+Male|30-44|Hispanic|High school or less,ideo5,Liberal,0.21307099280868552,168.0,survey
+Male|30-44|Hispanic|High school or less,ideo5,Moderate,0.4432088250879442,168.0,survey
+Male|30-44|Hispanic|High school or less,ideo5,Conservative,0.17216499921127254,168.0,survey
+Male|30-44|Hispanic|High school or less,ideo5,Very conservative,0.11399340894688315,168.0,survey
+Male|30-44|Hispanic|Some college,ideo5,Very liberal,0.10868095344395975,177.0,survey
+Male|30-44|Hispanic|Some college,ideo5,Liberal,0.28439911867001344,177.0,survey
+Male|30-44|Hispanic|Some college,ideo5,Moderate,0.37353040385446895,177.0,survey
+Male|30-44|Hispanic|Some college,ideo5,Conservative,0.14415395182209964,177.0,survey
+Male|30-44|Hispanic|Some college,ideo5,Very conservative,0.08923557220945824,177.0,survey
+Male|30-44|Other|College degree,ideo5,Very liberal,0.17987775595564,249.0,survey
+Male|30-44|Other|College degree,ideo5,Liberal,0.22028995419942174,249.0,survey
+Male|30-44|Other|College degree,ideo5,Moderate,0.3940360782433042,249.0,survey
+Male|30-44|Other|College degree,ideo5,Conservative,0.1488084489815653,249.0,survey
+Male|30-44|Other|College degree,ideo5,Very conservative,0.05698776262006875,249.0,survey
+Male|30-44|Other|High school or less,ideo5,Very liberal,0.05039699210515303,109.0,survey
+Male|30-44|Other|High school or less,ideo5,Liberal,0.18547968901146297,109.0,survey
+Male|30-44|Other|High school or less,ideo5,Moderate,0.4156077467990631,109.0,survey
+Male|30-44|Other|High school or less,ideo5,Conservative,0.30659442647296714,109.0,survey
+Male|30-44|Other|High school or less,ideo5,Very conservative,0.04192114561135371,109.0,survey
+Male|30-44|Other|Some college,ideo5,Very liberal,0.058823072262540695,128.0,survey
+Male|30-44|Other|Some college,ideo5,Liberal,0.15124755501850598,128.0,survey
+Male|30-44|Other|Some college,ideo5,Moderate,0.5837546359376278,128.0,survey
+Male|30-44|Other|Some college,ideo5,Conservative,0.11453663995048484,128.0,survey
+Male|30-44|Other|Some college,ideo5,Very conservative,0.09163809683084077,128.0,survey
+Male|30-44|White|College degree,ideo5,Very liberal,0.19715019910897397,1765.0,survey
+Male|30-44|White|College degree,ideo5,Liberal,0.2327302500061377,1765.0,survey
+Male|30-44|White|College degree,ideo5,Moderate,0.33351787006950956,1765.0,survey
+Male|30-44|White|College degree,ideo5,Conservative,0.13332843620821608,1765.0,survey
+Male|30-44|White|College degree,ideo5,Very conservative,0.10327324460716271,1765.0,survey
+Male|30-44|White|High school or less,ideo5,Very liberal,0.1330868364349921,580.0,survey
+Male|30-44|White|High school or less,ideo5,Liberal,0.15196023020348473,580.0,survey
+Male|30-44|White|High school or less,ideo5,Moderate,0.37842945829655683,580.0,survey
+Male|30-44|White|High school or less,ideo5,Conservative,0.17288491580533044,580.0,survey
+Male|30-44|White|High school or less,ideo5,Very conservative,0.16363855925963602,580.0,survey
+Male|30-44|White|Some college,ideo5,Very liberal,0.1441466673460146,757.0,survey
+Male|30-44|White|Some college,ideo5,Liberal,0.1757196343750749,757.0,survey
+Male|30-44|White|Some college,ideo5,Moderate,0.3319807615818767,757.0,survey
+Male|30-44|White|Some college,ideo5,Conservative,0.22487921184856552,757.0,survey
+Male|30-44|White|Some college,ideo5,Very conservative,0.12327372484846823,757.0,survey
+Male|45-64|Black|College degree,ideo5,Very liberal,0.11288658514017093,251.0,survey
+Male|45-64|Black|College degree,ideo5,Liberal,0.2161992312085573,251.0,survey
+Male|45-64|Black|College degree,ideo5,Moderate,0.4489333985649445,251.0,survey
+Male|45-64|Black|College degree,ideo5,Conservative,0.18396590804902582,251.0,survey
+Male|45-64|Black|College degree,ideo5,Very conservative,0.03801487703730148,251.0,survey
+Male|45-64|Black|High school or less,ideo5,Very liberal,0.0922206546752001,354.0,survey
+Male|45-64|Black|High school or less,ideo5,Liberal,0.19221789890313515,354.0,survey
+Male|45-64|Black|High school or less,ideo5,Moderate,0.5240798300181488,354.0,survey
+Male|45-64|Black|High school or less,ideo5,Conservative,0.14216896282492203,354.0,survey
+Male|45-64|Black|High school or less,ideo5,Very conservative,0.049312653578593935,354.0,survey
+Male|45-64|Black|Some college,ideo5,Very liberal,0.14624985197291177,393.0,survey
+Male|45-64|Black|Some college,ideo5,Liberal,0.24744326749726567,393.0,survey
+Male|45-64|Black|Some college,ideo5,Moderate,0.4206738972016685,393.0,survey
+Male|45-64|Black|Some college,ideo5,Conservative,0.13195823232487736,393.0,survey
+Male|45-64|Black|Some college,ideo5,Very conservative,0.053674751003276816,393.0,survey
+Male|45-64|Hispanic|College degree,ideo5,Very liberal,0.1053328902155693,280.0,survey
+Male|45-64|Hispanic|College degree,ideo5,Liberal,0.16397851231166377,280.0,survey
+Male|45-64|Hispanic|College degree,ideo5,Moderate,0.4076143729848191,280.0,survey
+Male|45-64|Hispanic|College degree,ideo5,Conservative,0.2090359559709102,280.0,survey
+Male|45-64|Hispanic|College degree,ideo5,Very conservative,0.1140382685170376,280.0,survey
+Male|45-64|Hispanic|High school or less,ideo5,Very liberal,0.04891220833535355,164.0,survey
+Male|45-64|Hispanic|High school or less,ideo5,Liberal,0.09292889040896507,164.0,survey
+Male|45-64|Hispanic|High school or less,ideo5,Moderate,0.5335124975008325,164.0,survey
+Male|45-64|Hispanic|High school or less,ideo5,Conservative,0.2841817516370263,164.0,survey
+Male|45-64|Hispanic|High school or less,ideo5,Very conservative,0.04046465211782254,164.0,survey
+Male|45-64|Hispanic|Some college,ideo5,Very liberal,0.09824151761788555,275.0,survey
+Male|45-64|Hispanic|Some college,ideo5,Liberal,0.1854475435604092,275.0,survey
+Male|45-64|Hispanic|Some college,ideo5,Moderate,0.35686911289911194,275.0,survey
+Male|45-64|Hispanic|Some college,ideo5,Conservative,0.29391485273766904,275.0,survey
+Male|45-64|Hispanic|Some college,ideo5,Very conservative,0.0655269731849243,275.0,survey
+Male|45-64|Other|College degree,ideo5,Very liberal,0.05485049297491785,464.0,survey
+Male|45-64|Other|College degree,ideo5,Liberal,0.128909129026129,464.0,survey
+Male|45-64|Other|College degree,ideo5,Moderate,0.4967803312899762,464.0,survey
+Male|45-64|Other|College degree,ideo5,Conservative,0.23941833431348278,464.0,survey
+Male|45-64|Other|College degree,ideo5,Very conservative,0.08004171239549426,464.0,survey
+Male|45-64|Other|High school or less,ideo5,Very liberal,0.05160011225897509,122.0,survey
+Male|45-64|Other|High school or less,ideo5,Liberal,0.0603683326446978,122.0,survey
+Male|45-64|Other|High school or less,ideo5,Moderate,0.4200045918591251,122.0,survey
+Male|45-64|Other|High school or less,ideo5,Conservative,0.3197212204922949,122.0,survey
+Male|45-64|Other|High school or less,ideo5,Very conservative,0.1483057427449071,122.0,survey
+Male|45-64|Other|Some college,ideo5,Very liberal,0.10585923618788931,243.0,survey
+Male|45-64|Other|Some college,ideo5,Liberal,0.11148232689266471,243.0,survey
+Male|45-64|Other|Some college,ideo5,Moderate,0.3807748299255033,243.0,survey
+Male|45-64|Other|Some college,ideo5,Conservative,0.3159362167304713,243.0,survey
+Male|45-64|Other|Some college,ideo5,Very conservative,0.08594739026347145,243.0,survey
+Male|45-64|White|College degree,ideo5,Very liberal,0.1084741920785509,3637.0,survey
+Male|45-64|White|College degree,ideo5,Liberal,0.1536843417094709,3637.0,survey
+Male|45-64|White|College degree,ideo5,Moderate,0.3373893182082002,3637.0,survey
+Male|45-64|White|College degree,ideo5,Conservative,0.25064237202278944,3637.0,survey
+Male|45-64|White|College degree,ideo5,Very conservative,0.14980977598098857,3637.0,survey
+Male|45-64|White|High school or less,ideo5,Very liberal,0.032956623743897066,1579.0,survey
+Male|45-64|White|High school or less,ideo5,Liberal,0.11681561192486835,1579.0,survey
+Male|45-64|White|High school or less,ideo5,Moderate,0.34529841694159386,1579.0,survey
+Male|45-64|White|High school or less,ideo5,Conservative,0.2732738831046869,1579.0,survey
+Male|45-64|White|High school or less,ideo5,Very conservative,0.2316554642849539,1579.0,survey
+Male|45-64|White|Some college,ideo5,Very liberal,0.07299623370876038,2672.0,survey
+Male|45-64|White|Some college,ideo5,Liberal,0.11257144098052696,2672.0,survey
+Male|45-64|White|Some college,ideo5,Moderate,0.32284891167891905,2672.0,survey
+Male|45-64|White|Some college,ideo5,Conservative,0.300257339363232,2672.0,survey
+Male|45-64|White|Some college,ideo5,Very conservative,0.19132607426856155,2672.0,survey
+Male|65+|Black|College degree,ideo5,Very liberal,0.11698355578580293,226.0,survey
+Male|65+|Black|College degree,ideo5,Liberal,0.2590914422941863,226.0,survey
+Male|65+|Black|College degree,ideo5,Moderate,0.5155536208702052,226.0,survey
+Male|65+|Black|College degree,ideo5,Conservative,0.07916213465331796,226.0,survey
+Male|65+|Black|College degree,ideo5,Very conservative,0.029209246396487722,226.0,survey
+Male|65+|Black|High school or less,ideo5,Very liberal,0.2576670919860198,125.0,survey
+Male|65+|Black|High school or less,ideo5,Liberal,0.1684263229786428,125.0,survey
+Male|65+|Black|High school or less,ideo5,Moderate,0.41428359315708646,125.0,survey
+Male|65+|Black|High school or less,ideo5,Conservative,0.07776677399798937,125.0,survey
+Male|65+|Black|High school or less,ideo5,Very conservative,0.08185621788026168,125.0,survey
+Male|65+|Black|Some college,ideo5,Very liberal,0.08272072897672386,280.0,survey
+Male|65+|Black|Some college,ideo5,Liberal,0.34597048524057267,280.0,survey
+Male|65+|Black|Some college,ideo5,Moderate,0.41973311309482936,280.0,survey
+Male|65+|Black|Some college,ideo5,Conservative,0.10203956458151042,280.0,survey
+Male|65+|Black|Some college,ideo5,Very conservative,0.04953610810636376,280.0,survey
+Male|65+|Hispanic|College degree,ideo5,Very liberal,0.056403437984199285,154.0,survey
+Male|65+|Hispanic|College degree,ideo5,Liberal,0.12248028828787459,154.0,survey
+Male|65+|Hispanic|College degree,ideo5,Moderate,0.5355320167792171,154.0,survey
+Male|65+|Hispanic|College degree,ideo5,Conservative,0.17991366212189533,154.0,survey
+Male|65+|Hispanic|College degree,ideo5,Very conservative,0.10567059482681367,154.0,survey
+Male|65+|Hispanic|High school or less,ideo5,Very liberal,0.027563406653272803,55.0,survey
+Male|65+|Hispanic|High school or less,ideo5,Liberal,0.2923749441321699,55.0,survey
+Male|65+|Hispanic|High school or less,ideo5,Moderate,0.474926725548194,55.0,survey
+Male|65+|Hispanic|High school or less,ideo5,Conservative,0.16416300215038676,55.0,survey
+Male|65+|Hispanic|High school or less,ideo5,Very conservative,0.04097192151597652,55.0,survey
+Male|65+|Hispanic|Some college,ideo5,Very liberal,0.07581414449311263,127.0,survey
+Male|65+|Hispanic|Some college,ideo5,Liberal,0.14806784940386558,127.0,survey
+Male|65+|Hispanic|Some college,ideo5,Moderate,0.30852201485723396,127.0,survey
+Male|65+|Hispanic|Some college,ideo5,Conservative,0.39918353651266625,127.0,survey
+Male|65+|Hispanic|Some college,ideo5,Very conservative,0.06841245473312159,127.0,survey
+Male|65+|Other|College degree,ideo5,Very liberal,0.06493214686144402,337.0,survey
+Male|65+|Other|College degree,ideo5,Liberal,0.19039171032982255,337.0,survey
+Male|65+|Other|College degree,ideo5,Moderate,0.32232693506126714,337.0,survey
+Male|65+|Other|College degree,ideo5,Conservative,0.3168901551558363,337.0,survey
+Male|65+|Other|College degree,ideo5,Very conservative,0.10545905259162994,337.0,survey
+Male|65+|Other|High school or less,ideo5,Very liberal,0.017230977333956628,75.0,survey
+Male|65+|Other|High school or less,ideo5,Liberal,0.12214839433742264,75.0,survey
+Male|65+|Other|High school or less,ideo5,Moderate,0.43599576285865077,75.0,survey
+Male|65+|Other|High school or less,ideo5,Conservative,0.2162711544095245,75.0,survey
+Male|65+|Other|High school or less,ideo5,Very conservative,0.20835371106044534,75.0,survey
+Male|65+|Other|Some college,ideo5,Very liberal,0.039926550720395755,209.0,survey
+Male|65+|Other|Some college,ideo5,Liberal,0.06900226549165422,209.0,survey
+Male|65+|Other|Some college,ideo5,Moderate,0.37622084392178723,209.0,survey
+Male|65+|Other|Some college,ideo5,Conservative,0.2015665254174949,209.0,survey
+Male|65+|Other|Some college,ideo5,Very conservative,0.3132838144486677,209.0,survey
+Male|65+|White|College degree,ideo5,Very liberal,0.08482933447550321,2389.0,survey
+Male|65+|White|College degree,ideo5,Liberal,0.17305054413140286,2389.0,survey
+Male|65+|White|College degree,ideo5,Moderate,0.2802032656394588,2389.0,survey
+Male|65+|White|College degree,ideo5,Conservative,0.27620218991418344,2389.0,survey
+Male|65+|White|College degree,ideo5,Very conservative,0.18571466583945173,2389.0,survey
+Male|65+|White|High school or less,ideo5,Very liberal,0.03642858898551271,1801.0,survey
+Male|65+|White|High school or less,ideo5,Liberal,0.10154214043156932,1801.0,survey
+Male|65+|White|High school or less,ideo5,Moderate,0.2715089140063434,1801.0,survey
+Male|65+|White|High school or less,ideo5,Conservative,0.34290872608422496,1801.0,survey
+Male|65+|White|High school or less,ideo5,Very conservative,0.24761163049234958,1801.0,survey
+Male|65+|White|Some college,ideo5,Very liberal,0.05721665092256207,2212.0,survey
+Male|65+|White|Some college,ideo5,Liberal,0.11087841435191763,2212.0,survey
+Male|65+|White|Some college,ideo5,Moderate,0.2338895752945461,2212.0,survey
+Male|65+|White|Some college,ideo5,Conservative,0.3621337741617171,2212.0,survey
+Male|65+|White|Some college,ideo5,Very conservative,0.23588158526925718,2212.0,survey
+Female|18-29|Black|College degree,relig_church,More than once a week,0.17830950034328566,133.0,survey
+Female|18-29|Black|College degree,relig_church,Once a week,0.15352551742830867,133.0,survey
+Female|18-29|Black|College degree,relig_church,Once or twice a month,0.1590957531429497,133.0,survey
+Female|18-29|Black|College degree,relig_church,A few times a year,0.1619437914934138,133.0,survey
+Female|18-29|Black|College degree,relig_church,Seldom,0.18244603072760715,133.0,survey
+Female|18-29|Black|College degree,relig_church,Never,0.16467940686443494,133.0,survey
+Female|18-29|Black|High school or less,relig_church,More than once a week,0.09138271229597057,291.0,survey
+Female|18-29|Black|High school or less,relig_church,Once a week,0.1842130299619547,291.0,survey
+Female|18-29|Black|High school or less,relig_church,Once or twice a month,0.05736223323307241,291.0,survey
+Female|18-29|Black|High school or less,relig_church,A few times a year,0.113119486775026,291.0,survey
+Female|18-29|Black|High school or less,relig_church,Seldom,0.1499457335073167,291.0,survey
+Female|18-29|Black|High school or less,relig_church,Never,0.40397680422665955,291.0,survey
+Female|18-29|Black|Some college,relig_church,More than once a week,0.08025947269717569,267.0,survey
+Female|18-29|Black|Some college,relig_church,Once a week,0.1529328757596,267.0,survey
+Female|18-29|Black|Some college,relig_church,Once or twice a month,0.10622967220782727,267.0,survey
+Female|18-29|Black|Some college,relig_church,A few times a year,0.22310842958939717,267.0,survey
+Female|18-29|Black|Some college,relig_church,Seldom,0.23200356620190843,267.0,survey
+Female|18-29|Black|Some college,relig_church,Never,0.2054659835440914,267.0,survey
+Female|18-29|Hispanic|College degree,relig_church,More than once a week,0.03807597475846639,167.0,survey
+Female|18-29|Hispanic|College degree,relig_church,Once a week,0.08045228185162384,167.0,survey
+Female|18-29|Hispanic|College degree,relig_church,Once or twice a month,0.07244121873341564,167.0,survey
+Female|18-29|Hispanic|College degree,relig_church,A few times a year,0.29524308036038105,167.0,survey
+Female|18-29|Hispanic|College degree,relig_church,Seldom,0.2028138701208442,167.0,survey
+Female|18-29|Hispanic|College degree,relig_church,Never,0.31097357417526894,167.0,survey
+Female|18-29|Hispanic|High school or less,relig_church,More than once a week,0.14449932350505584,220.0,survey
+Female|18-29|Hispanic|High school or less,relig_church,Once a week,0.1097380732206656,220.0,survey
+Female|18-29|Hispanic|High school or less,relig_church,Once or twice a month,0.06004393809524253,220.0,survey
+Female|18-29|Hispanic|High school or less,relig_church,A few times a year,0.21841585162461605,220.0,survey
+Female|18-29|Hispanic|High school or less,relig_church,Seldom,0.14779077953434802,220.0,survey
+Female|18-29|Hispanic|High school or less,relig_church,Never,0.319512034020072,220.0,survey
+Female|18-29|Hispanic|Some college,relig_church,More than once a week,0.09470725306385207,281.0,survey
+Female|18-29|Hispanic|Some college,relig_church,Once a week,0.13229080566090917,281.0,survey
+Female|18-29|Hispanic|Some college,relig_church,Once or twice a month,0.05485558157278965,281.0,survey
+Female|18-29|Hispanic|Some college,relig_church,A few times a year,0.2414171304150728,281.0,survey
+Female|18-29|Hispanic|Some college,relig_church,Seldom,0.16868881021967377,281.0,survey
+Female|18-29|Hispanic|Some college,relig_church,Never,0.30804041906770263,281.0,survey
+Female|18-29|Other|College degree,relig_church,More than once a week,0.08912380728057019,245.0,survey
+Female|18-29|Other|College degree,relig_church,Once a week,0.1997318946989216,245.0,survey
+Female|18-29|Other|College degree,relig_church,Once or twice a month,0.09861561937341375,245.0,survey
+Female|18-29|Other|College degree,relig_church,A few times a year,0.13551178550402768,245.0,survey
+Female|18-29|Other|College degree,relig_church,Seldom,0.2108664205879082,245.0,survey
+Female|18-29|Other|College degree,relig_church,Never,0.2661504725551586,245.0,survey
+Female|18-29|Other|High school or less,relig_church,More than once a week,0.14806282284446967,198.0,survey
+Female|18-29|Other|High school or less,relig_church,Once a week,0.1542961927684307,198.0,survey
+Female|18-29|Other|High school or less,relig_church,Once or twice a month,0.12023265792770882,198.0,survey
+Female|18-29|Other|High school or less,relig_church,A few times a year,0.15984186367636818,198.0,survey
+Female|18-29|Other|High school or less,relig_church,Seldom,0.07691993812578607,198.0,survey
+Female|18-29|Other|High school or less,relig_church,Never,0.34064652465723655,198.0,survey
+Female|18-29|Other|Some college,relig_church,More than once a week,0.11240688778948953,277.0,survey
+Female|18-29|Other|Some college,relig_church,Once a week,0.18261444204700142,277.0,survey
+Female|18-29|Other|Some college,relig_church,Once or twice a month,0.10389188287998731,277.0,survey
+Female|18-29|Other|Some college,relig_church,A few times a year,0.11975822455712343,277.0,survey
+Female|18-29|Other|Some college,relig_church,Seldom,0.19921478453265462,277.0,survey
+Female|18-29|Other|Some college,relig_church,Never,0.28211377819374367,277.0,survey
+Female|18-29|White|College degree,relig_church,More than once a week,0.06614899066349898,949.0,survey
+Female|18-29|White|College degree,relig_church,Once a week,0.15730323863500173,949.0,survey
+Female|18-29|White|College degree,relig_church,Once or twice a month,0.06934201942914711,949.0,survey
+Female|18-29|White|College degree,relig_church,A few times a year,0.12797788167821406,949.0,survey
+Female|18-29|White|College degree,relig_church,Seldom,0.19215356263566583,949.0,survey
+Female|18-29|White|College degree,relig_church,Never,0.38707430695847234,949.0,survey
+Female|18-29|White|High school or less,relig_church,More than once a week,0.06130576978228954,852.0,survey
+Female|18-29|White|High school or less,relig_church,Once a week,0.14440693219059803,852.0,survey
+Female|18-29|White|High school or less,relig_church,Once or twice a month,0.06277212948122894,852.0,survey
+Female|18-29|White|High school or less,relig_church,A few times a year,0.12497932058195689,852.0,survey
+Female|18-29|White|High school or less,relig_church,Seldom,0.18486517098426636,852.0,survey
+Female|18-29|White|High school or less,relig_church,Never,0.42167067697966026,852.0,survey
+Female|18-29|White|Some college,relig_church,More than once a week,0.07736329846049088,1036.0,survey
+Female|18-29|White|Some college,relig_church,Once a week,0.1730577208687659,1036.0,survey
+Female|18-29|White|Some college,relig_church,Once or twice a month,0.08374014791527297,1036.0,survey
+Female|18-29|White|Some college,relig_church,A few times a year,0.1320176787957666,1036.0,survey
+Female|18-29|White|Some college,relig_church,Seldom,0.1574709722997515,1036.0,survey
+Female|18-29|White|Some college,relig_church,Never,0.3763501816599521,1036.0,survey
+Female|30-44|Black|College degree,relig_church,More than once a week,0.07918524632969486,209.0,survey
+Female|30-44|Black|College degree,relig_church,Once a week,0.3205317323476795,209.0,survey
+Female|30-44|Black|College degree,relig_church,Once or twice a month,0.10493552357569676,209.0,survey
+Female|30-44|Black|College degree,relig_church,A few times a year,0.19097218584641681,209.0,survey
+Female|30-44|Black|College degree,relig_church,Seldom,0.15079623046105817,209.0,survey
+Female|30-44|Black|College degree,relig_church,Never,0.15357908143945384,209.0,survey
+Female|30-44|Black|High school or less,relig_church,More than once a week,0.08728359293254487,400.0,survey
+Female|30-44|Black|High school or less,relig_church,Once a week,0.19487968071066872,400.0,survey
+Female|30-44|Black|High school or less,relig_church,Once or twice a month,0.0547357934894122,400.0,survey
+Female|30-44|Black|High school or less,relig_church,A few times a year,0.15197090549545492,400.0,survey
+Female|30-44|Black|High school or less,relig_church,Seldom,0.1787610699803457,400.0,survey
+Female|30-44|Black|High school or less,relig_church,Never,0.3323689573915736,400.0,survey
+Female|30-44|Black|Some college,relig_church,More than once a week,0.0585570782673907,306.0,survey
+Female|30-44|Black|Some college,relig_church,Once a week,0.12881742317887643,306.0,survey
+Female|30-44|Black|Some college,relig_church,Once or twice a month,0.07614144077010256,306.0,survey
+Female|30-44|Black|Some college,relig_church,A few times a year,0.18834470532928554,306.0,survey
+Female|30-44|Black|Some college,relig_church,Seldom,0.28175645788659737,306.0,survey
+Female|30-44|Black|Some college,relig_church,Never,0.2663828945677475,306.0,survey
+Female|30-44|Hispanic|College degree,relig_church,More than once a week,0.009308728063341097,209.0,survey
+Female|30-44|Hispanic|College degree,relig_church,Once a week,0.22325316764812653,209.0,survey
+Female|30-44|Hispanic|College degree,relig_church,Once or twice a month,0.07753518652777237,209.0,survey
+Female|30-44|Hispanic|College degree,relig_church,A few times a year,0.20236664085389566,209.0,survey
+Female|30-44|Hispanic|College degree,relig_church,Seldom,0.14047589828242257,209.0,survey
+Female|30-44|Hispanic|College degree,relig_church,Never,0.34706037862444167,209.0,survey
+Female|30-44|Hispanic|High school or less,relig_church,More than once a week,0.13412755525012124,311.0,survey
+Female|30-44|Hispanic|High school or less,relig_church,Once a week,0.07691708167885333,311.0,survey
+Female|30-44|Hispanic|High school or less,relig_church,Once or twice a month,0.11876325910625679,311.0,survey
+Female|30-44|Hispanic|High school or less,relig_church,A few times a year,0.19409373902081506,311.0,survey
+Female|30-44|Hispanic|High school or less,relig_church,Seldom,0.1579336076564189,311.0,survey
+Female|30-44|Hispanic|High school or less,relig_church,Never,0.31816475728753457,311.0,survey
+Female|30-44|Hispanic|Some college,relig_church,More than once a week,0.1373757867518624,271.0,survey
+Female|30-44|Hispanic|Some college,relig_church,Once a week,0.12911680306434295,271.0,survey
+Female|30-44|Hispanic|Some college,relig_church,Once or twice a month,0.05963762531490964,271.0,survey
+Female|30-44|Hispanic|Some college,relig_church,A few times a year,0.19094292392426296,271.0,survey
+Female|30-44|Hispanic|Some college,relig_church,Seldom,0.1912672519408239,271.0,survey
+Female|30-44|Hispanic|Some college,relig_church,Never,0.29165960900379817,271.0,survey
+Female|30-44|Other|College degree,relig_church,More than once a week,0.04326665668714953,310.0,survey
+Female|30-44|Other|College degree,relig_church,Once a week,0.20740472012413522,310.0,survey
+Female|30-44|Other|College degree,relig_church,Once or twice a month,0.07150703173261129,310.0,survey
+Female|30-44|Other|College degree,relig_church,A few times a year,0.12662696518519223,310.0,survey
+Female|30-44|Other|College degree,relig_church,Seldom,0.21407719214095666,310.0,survey
+Female|30-44|Other|College degree,relig_church,Never,0.3371174341299551,310.0,survey
+Female|30-44|Other|High school or less,relig_church,More than once a week,0.15885065313251875,176.0,survey
+Female|30-44|Other|High school or less,relig_church,Once a week,0.17936637796656535,176.0,survey
+Female|30-44|Other|High school or less,relig_church,Once or twice a month,0.056977603840150645,176.0,survey
+Female|30-44|Other|High school or less,relig_church,A few times a year,0.1027574873398661,176.0,survey
+Female|30-44|Other|High school or less,relig_church,Seldom,0.13060566479860256,176.0,survey
+Female|30-44|Other|High school or less,relig_church,Never,0.3714422129222966,176.0,survey
+Female|30-44|Other|Some college,relig_church,More than once a week,0.032202905167631905,177.0,survey
+Female|30-44|Other|Some college,relig_church,Once a week,0.13443631231540806,177.0,survey
+Female|30-44|Other|Some college,relig_church,Once or twice a month,0.024639851098690806,177.0,survey
+Female|30-44|Other|Some college,relig_church,A few times a year,0.07984035508515427,177.0,survey
+Female|30-44|Other|Some college,relig_church,Seldom,0.2631665089744289,177.0,survey
+Female|30-44|Other|Some college,relig_church,Never,0.465714067358686,177.0,survey
+Female|30-44|White|College degree,relig_church,More than once a week,0.06257612345344492,1545.0,survey
+Female|30-44|White|College degree,relig_church,Once a week,0.19417041377983535,1545.0,survey
+Female|30-44|White|College degree,relig_church,Once or twice a month,0.08119812290912333,1545.0,survey
+Female|30-44|White|College degree,relig_church,A few times a year,0.12020748919826002,1545.0,survey
+Female|30-44|White|College degree,relig_church,Seldom,0.17340662392322442,1545.0,survey
+Female|30-44|White|College degree,relig_church,Never,0.3684412267361119,1545.0,survey
+Female|30-44|White|High school or less,relig_church,More than once a week,0.0480687342024937,1003.0,survey
+Female|30-44|White|High school or less,relig_church,Once a week,0.1313138735758221,1003.0,survey
+Female|30-44|White|High school or less,relig_church,Once or twice a month,0.04432897697396529,1003.0,survey
+Female|30-44|White|High school or less,relig_church,A few times a year,0.12407659797714833,1003.0,survey
+Female|30-44|White|High school or less,relig_church,Seldom,0.21008605821177126,1003.0,survey
+Female|30-44|White|High school or less,relig_church,Never,0.44212575905879925,1003.0,survey
+Female|30-44|White|Some college,relig_church,More than once a week,0.05494951427059754,1106.0,survey
+Female|30-44|White|Some college,relig_church,Once a week,0.13255415536531517,1106.0,survey
+Female|30-44|White|Some college,relig_church,Once or twice a month,0.06896608478919301,1106.0,survey
+Female|30-44|White|Some college,relig_church,A few times a year,0.1332388283937103,1106.0,survey
+Female|30-44|White|Some college,relig_church,Seldom,0.22414162949962307,1106.0,survey
+Female|30-44|White|Some college,relig_church,Never,0.3861497876815609,1106.0,survey
+Female|45-64|Black|College degree,relig_church,More than once a week,0.14477503964500277,471.0,survey
+Female|45-64|Black|College degree,relig_church,Once a week,0.2532339323121024,471.0,survey
+Female|45-64|Black|College degree,relig_church,Once or twice a month,0.07834828705295191,471.0,survey
+Female|45-64|Black|College degree,relig_church,A few times a year,0.1364284982028822,471.0,survey
+Female|45-64|Black|College degree,relig_church,Seldom,0.23461902292425182,471.0,survey
+Female|45-64|Black|College degree,relig_church,Never,0.15259521986280897,471.0,survey
+Female|45-64|Black|High school or less,relig_church,More than once a week,0.1490566951974094,599.0,survey
+Female|45-64|Black|High school or less,relig_church,Once a week,0.21248939477806966,599.0,survey
+Female|45-64|Black|High school or less,relig_church,Once or twice a month,0.10547502675567219,599.0,survey
+Female|45-64|Black|High school or less,relig_church,A few times a year,0.1441423927790134,599.0,survey
+Female|45-64|Black|High school or less,relig_church,Seldom,0.221113979063976,599.0,survey
+Female|45-64|Black|High school or less,relig_church,Never,0.1677225114258593,599.0,survey
+Female|45-64|Black|Some college,relig_church,More than once a week,0.14428247718734444,709.0,survey
+Female|45-64|Black|Some college,relig_church,Once a week,0.21876903337273426,709.0,survey
+Female|45-64|Black|Some college,relig_church,Once or twice a month,0.0860501790553029,709.0,survey
+Female|45-64|Black|Some college,relig_church,A few times a year,0.1424218424030244,709.0,survey
+Female|45-64|Black|Some college,relig_church,Seldom,0.24391524667444578,709.0,survey
+Female|45-64|Black|Some college,relig_church,Never,0.16456122130714815,709.0,survey
+Female|45-64|Hispanic|College degree,relig_church,More than once a week,0.05926699768014818,278.0,survey
+Female|45-64|Hispanic|College degree,relig_church,Once a week,0.20064510649234868,278.0,survey
+Female|45-64|Hispanic|College degree,relig_church,Once or twice a month,0.08686987733357981,278.0,survey
+Female|45-64|Hispanic|College degree,relig_church,A few times a year,0.155655714959337,278.0,survey
+Female|45-64|Hispanic|College degree,relig_church,Seldom,0.2914136708158181,278.0,survey
+Female|45-64|Hispanic|College degree,relig_church,Never,0.20614863271876824,278.0,survey
+Female|45-64|Hispanic|High school or less,relig_church,More than once a week,0.1061711466223151,301.0,survey
+Female|45-64|Hispanic|High school or less,relig_church,Once a week,0.1332956883827656,301.0,survey
+Female|45-64|Hispanic|High school or less,relig_church,Once or twice a month,0.08141058913862616,301.0,survey
+Female|45-64|Hispanic|High school or less,relig_church,A few times a year,0.1817381742118046,301.0,survey
+Female|45-64|Hispanic|High school or less,relig_church,Seldom,0.19339461513556397,301.0,survey
+Female|45-64|Hispanic|High school or less,relig_church,Never,0.3039897865089246,301.0,survey
+Female|45-64|Hispanic|Some college,relig_church,More than once a week,0.07435114806204524,403.0,survey
+Female|45-64|Hispanic|Some college,relig_church,Once a week,0.1450704402201513,403.0,survey
+Female|45-64|Hispanic|Some college,relig_church,Once or twice a month,0.09848606445234982,403.0,survey
+Female|45-64|Hispanic|Some college,relig_church,A few times a year,0.18722376789986253,403.0,survey
+Female|45-64|Hispanic|Some college,relig_church,Seldom,0.24024281932722133,403.0,survey
+Female|45-64|Hispanic|Some college,relig_church,Never,0.25462576003836973,403.0,survey
+Female|45-64|Other|College degree,relig_church,More than once a week,0.05824925471248162,406.0,survey
+Female|45-64|Other|College degree,relig_church,Once a week,0.15648832916867628,406.0,survey
+Female|45-64|Other|College degree,relig_church,Once or twice a month,0.060036206841013635,406.0,survey
+Female|45-64|Other|College degree,relig_church,A few times a year,0.16974734087504198,406.0,survey
+Female|45-64|Other|College degree,relig_church,Seldom,0.2594838224393991,406.0,survey
+Female|45-64|Other|College degree,relig_church,Never,0.2959950459633875,406.0,survey
+Female|45-64|Other|High school or less,relig_church,More than once a week,0.05669096482329442,179.0,survey
+Female|45-64|Other|High school or less,relig_church,Once a week,0.07894904647857491,179.0,survey
+Female|45-64|Other|High school or less,relig_church,Once or twice a month,0.02109063469318542,179.0,survey
+Female|45-64|Other|High school or less,relig_church,A few times a year,0.18849287182949281,179.0,survey
+Female|45-64|Other|High school or less,relig_church,Seldom,0.29786532659214393,179.0,survey
+Female|45-64|Other|High school or less,relig_church,Never,0.35691115558330855,179.0,survey
+Female|45-64|Other|Some college,relig_church,More than once a week,0.11008883087807102,377.0,survey
+Female|45-64|Other|Some college,relig_church,Once a week,0.07578426050106411,377.0,survey
+Female|45-64|Other|Some college,relig_church,Once or twice a month,0.049975138051080316,377.0,survey
+Female|45-64|Other|Some college,relig_church,A few times a year,0.19591158281601267,377.0,survey
+Female|45-64|Other|Some college,relig_church,Seldom,0.2417585800737154,377.0,survey
+Female|45-64|Other|Some college,relig_church,Never,0.32648160768005646,377.0,survey
+Female|45-64|White|College degree,relig_church,More than once a week,0.0779189261243532,2121.0,survey
+Female|45-64|White|College degree,relig_church,Once a week,0.2222921499323502,2121.0,survey
+Female|45-64|White|College degree,relig_church,Once or twice a month,0.07883797489857725,2121.0,survey
+Female|45-64|White|College degree,relig_church,A few times a year,0.15559505271678034,2121.0,survey
+Female|45-64|White|College degree,relig_church,Seldom,0.1973539220624155,2121.0,survey
+Female|45-64|White|College degree,relig_church,Never,0.2680019742655235,2121.0,survey
+Female|45-64|White|High school or less,relig_church,More than once a week,0.05221591102516777,2797.0,survey
+Female|45-64|White|High school or less,relig_church,Once a week,0.12289646679874737,2797.0,survey
+Female|45-64|White|High school or less,relig_church,Once or twice a month,0.056706381938281904,2797.0,survey
+Female|45-64|White|High school or less,relig_church,A few times a year,0.1315461550497872,2797.0,survey
+Female|45-64|White|High school or less,relig_church,Seldom,0.2618496089796502,2797.0,survey
+Female|45-64|White|High school or less,relig_church,Never,0.37478547620836555,2797.0,survey
+Female|45-64|White|Some college,relig_church,More than once a week,0.06051223406934637,2638.0,survey
+Female|45-64|White|Some college,relig_church,Once a week,0.15017728162495522,2638.0,survey
+Female|45-64|White|Some college,relig_church,Once or twice a month,0.05298250063200912,2638.0,survey
+Female|45-64|White|Some college,relig_church,A few times a year,0.1358443327588077,2638.0,survey
+Female|45-64|White|Some college,relig_church,Seldom,0.24375329540933807,2638.0,survey
+Female|45-64|White|Some college,relig_church,Never,0.3567303555055435,2638.0,survey
+Female|65+|Black|College degree,relig_church,More than once a week,0.19347434628808713,434.0,survey
+Female|65+|Black|College degree,relig_church,Once a week,0.29006721050531004,434.0,survey
+Female|65+|Black|College degree,relig_church,Once or twice a month,0.0710091330480193,434.0,survey
+Female|65+|Black|College degree,relig_church,A few times a year,0.11966813854239741,434.0,survey
+Female|65+|Black|College degree,relig_church,Seldom,0.1743875739410607,434.0,survey
+Female|65+|Black|College degree,relig_church,Never,0.15139359767512545,434.0,survey
+Female|65+|Black|High school or less,relig_church,More than once a week,0.1843114156112316,279.0,survey
+Female|65+|Black|High school or less,relig_church,Once a week,0.3096193972596066,279.0,survey
+Female|65+|Black|High school or less,relig_church,Once or twice a month,0.08803338154373151,279.0,survey
+Female|65+|Black|High school or less,relig_church,A few times a year,0.06465924244941412,279.0,survey
+Female|65+|Black|High school or less,relig_church,Seldom,0.17778802606724506,279.0,survey
+Female|65+|Black|High school or less,relig_church,Never,0.17558853706877112,279.0,survey
+Female|65+|Black|Some college,relig_church,More than once a week,0.15806852307871047,524.0,survey
+Female|65+|Black|Some college,relig_church,Once a week,0.26755567691033577,524.0,survey
+Female|65+|Black|Some college,relig_church,Once or twice a month,0.07815039452324743,524.0,survey
+Female|65+|Black|Some college,relig_church,A few times a year,0.15798947156810675,524.0,survey
+Female|65+|Black|Some college,relig_church,Seldom,0.22221244299244736,524.0,survey
+Female|65+|Black|Some college,relig_church,Never,0.11602349092715215,524.0,survey
+Female|65+|Hispanic|College degree,relig_church,More than once a week,0.1244627295194959,126.0,survey
+Female|65+|Hispanic|College degree,relig_church,Once a week,0.16354739250127834,126.0,survey
+Female|65+|Hispanic|College degree,relig_church,Once or twice a month,0.07381146254060601,126.0,survey
+Female|65+|Hispanic|College degree,relig_church,A few times a year,0.18597620026440023,126.0,survey
+Female|65+|Hispanic|College degree,relig_church,Seldom,0.20030002172997433,126.0,survey
+Female|65+|Hispanic|College degree,relig_church,Never,0.2519021934442452,126.0,survey
+Female|65+|Hispanic|High school or less,relig_church,More than once a week,0.14558894364072705,100.0,survey
+Female|65+|Hispanic|High school or less,relig_church,Once a week,0.23193018027019494,100.0,survey
+Female|65+|Hispanic|High school or less,relig_church,Once or twice a month,0.080745170693341,100.0,survey
+Female|65+|Hispanic|High school or less,relig_church,A few times a year,0.1576324583516821,100.0,survey
+Female|65+|Hispanic|High school or less,relig_church,Seldom,0.25878578277366077,100.0,survey
+Female|65+|Hispanic|High school or less,relig_church,Never,0.1253174642703942,100.0,survey
+Female|65+|Hispanic|Some college,relig_church,More than once a week,0.11474612596878118,187.0,survey
+Female|65+|Hispanic|Some college,relig_church,Once a week,0.19398984368320304,187.0,survey
+Female|65+|Hispanic|Some college,relig_church,Once or twice a month,0.049009675036957114,187.0,survey
+Female|65+|Hispanic|Some college,relig_church,A few times a year,0.3273440976307241,187.0,survey
+Female|65+|Hispanic|Some college,relig_church,Seldom,0.13189487203060823,187.0,survey
+Female|65+|Hispanic|Some college,relig_church,Never,0.18301538564972636,187.0,survey
+Female|65+|Other|College degree,relig_church,More than once a week,0.05816456390003342,207.0,survey
+Female|65+|Other|College degree,relig_church,Once a week,0.19131501675775087,207.0,survey
+Female|65+|Other|College degree,relig_church,Once or twice a month,0.06530578927138433,207.0,survey
+Female|65+|Other|College degree,relig_church,A few times a year,0.09133111132599601,207.0,survey
+Female|65+|Other|College degree,relig_church,Seldom,0.30780143940201093,207.0,survey
+Female|65+|Other|College degree,relig_church,Never,0.2860820793428244,207.0,survey
+Female|65+|Other|High school or less,relig_church,More than once a week,0.05931997685535795,75.0,survey
+Female|65+|Other|High school or less,relig_church,Once a week,0.1304144408366331,75.0,survey
+Female|65+|Other|High school or less,relig_church,Once or twice a month,0.011637863588919835,75.0,survey
+Female|65+|Other|High school or less,relig_church,A few times a year,0.040139221372425385,75.0,survey
+Female|65+|Other|High school or less,relig_church,Seldom,0.3057597175366157,75.0,survey
+Female|65+|Other|High school or less,relig_church,Never,0.4527287798100481,75.0,survey
+Female|65+|Other|Some college,relig_church,More than once a week,0.06745818012242673,233.0,survey
+Female|65+|Other|Some college,relig_church,Once a week,0.17302235267194077,233.0,survey
+Female|65+|Other|Some college,relig_church,Once or twice a month,0.036631574614275256,233.0,survey
+Female|65+|Other|Some college,relig_church,A few times a year,0.0903327355558412,233.0,survey
+Female|65+|Other|Some college,relig_church,Seldom,0.392486169094966,233.0,survey
+Female|65+|Other|Some college,relig_church,Never,0.2400689879405501,233.0,survey
+Female|65+|White|College degree,relig_church,More than once a week,0.07233085313781885,1777.0,survey
+Female|65+|White|College degree,relig_church,Once a week,0.23292365820816435,1777.0,survey
+Female|65+|White|College degree,relig_church,Once or twice a month,0.07295438784391042,1777.0,survey
+Female|65+|White|College degree,relig_church,A few times a year,0.11056940477500975,1777.0,survey
+Female|65+|White|College degree,relig_church,Seldom,0.21830686718776926,1777.0,survey
+Female|65+|White|College degree,relig_church,Never,0.2929148288473274,1777.0,survey
+Female|65+|White|High school or less,relig_church,More than once a week,0.0707864154295795,2812.0,survey
+Female|65+|White|High school or less,relig_church,Once a week,0.20530854464088205,2812.0,survey
+Female|65+|White|High school or less,relig_church,Once or twice a month,0.03732782177349745,2812.0,survey
+Female|65+|White|High school or less,relig_church,A few times a year,0.10059957073655498,2812.0,survey
+Female|65+|White|High school or less,relig_church,Seldom,0.23687577912211497,2812.0,survey
+Female|65+|White|High school or less,relig_church,Never,0.34910186829737117,2812.0,survey
+Female|65+|White|Some college,relig_church,More than once a week,0.08932775566525465,2386.0,survey
+Female|65+|White|Some college,relig_church,Once a week,0.21107327134285783,2386.0,survey
+Female|65+|White|Some college,relig_church,Once or twice a month,0.0530461011355325,2386.0,survey
+Female|65+|White|Some college,relig_church,A few times a year,0.11086306256423244,2386.0,survey
+Female|65+|White|Some college,relig_church,Seldom,0.2493214089454166,2386.0,survey
+Female|65+|White|Some college,relig_church,Never,0.2863684003467059,2386.0,survey
+Male|18-29|Black|College degree,relig_church,More than once a week,0.2035197872798056,95.0,survey
+Male|18-29|Black|College degree,relig_church,Once a week,0.4351930771745098,95.0,survey
+Male|18-29|Black|College degree,relig_church,Once or twice a month,0.057157091451748,95.0,survey
+Male|18-29|Black|College degree,relig_church,A few times a year,0.05735770029111306,95.0,survey
+Male|18-29|Black|College degree,relig_church,Seldom,0.12629631720363405,95.0,survey
+Male|18-29|Black|College degree,relig_church,Never,0.1204760265991895,95.0,survey
+Male|18-29|Black|High school or less,relig_church,More than once a week,0.1235596992179799,232.0,survey
+Male|18-29|Black|High school or less,relig_church,Once a week,0.1694895056734668,232.0,survey
+Male|18-29|Black|High school or less,relig_church,Once or twice a month,0.1417654162295308,232.0,survey
+Male|18-29|Black|High school or less,relig_church,A few times a year,0.13457327492523352,232.0,survey
+Male|18-29|Black|High school or less,relig_church,Seldom,0.07583479642556756,232.0,survey
+Male|18-29|Black|High school or less,relig_church,Never,0.35477730752822156,232.0,survey
+Male|18-29|Black|Some college,relig_church,More than once a week,0.11608746823133453,135.0,survey
+Male|18-29|Black|Some college,relig_church,Once a week,0.21068093705692234,135.0,survey
+Male|18-29|Black|Some college,relig_church,Once or twice a month,0.12092610341551263,135.0,survey
+Male|18-29|Black|Some college,relig_church,A few times a year,0.1762879325869802,135.0,survey
+Male|18-29|Black|Some college,relig_church,Seldom,0.07764498512192332,135.0,survey
+Male|18-29|Black|Some college,relig_church,Never,0.298372573587327,135.0,survey
+Male|18-29|Hispanic|College degree,relig_church,More than once a week,0.15825191607173425,106.0,survey
+Male|18-29|Hispanic|College degree,relig_church,Once a week,0.2729399809028608,106.0,survey
+Male|18-29|Hispanic|College degree,relig_church,Once or twice a month,0.05408780918821856,106.0,survey
+Male|18-29|Hispanic|College degree,relig_church,A few times a year,0.12389103731725562,106.0,survey
+Male|18-29|Hispanic|College degree,relig_church,Seldom,0.15736273182848942,106.0,survey
+Male|18-29|Hispanic|College degree,relig_church,Never,0.23346652469144138,106.0,survey
+Male|18-29|Hispanic|High school or less,relig_church,More than once a week,0.10198765552656519,183.0,survey
+Male|18-29|Hispanic|High school or less,relig_church,Once a week,0.11039907638438051,183.0,survey
+Male|18-29|Hispanic|High school or less,relig_church,Once or twice a month,0.07203811616725483,183.0,survey
+Male|18-29|Hispanic|High school or less,relig_church,A few times a year,0.15373094428735817,183.0,survey
+Male|18-29|Hispanic|High school or less,relig_church,Seldom,0.12374632485044201,183.0,survey
+Male|18-29|Hispanic|High school or less,relig_church,Never,0.43809788278399925,183.0,survey
+Male|18-29|Hispanic|Some college,relig_church,More than once a week,0.02697486650382044,156.0,survey
+Male|18-29|Hispanic|Some college,relig_church,Once a week,0.20683249571671233,156.0,survey
+Male|18-29|Hispanic|Some college,relig_church,Once or twice a month,0.07908572171120389,156.0,survey
+Male|18-29|Hispanic|Some college,relig_church,A few times a year,0.2580608038136345,156.0,survey
+Male|18-29|Hispanic|Some college,relig_church,Seldom,0.28008242312731224,156.0,survey
+Male|18-29|Hispanic|Some college,relig_church,Never,0.14896368912731667,156.0,survey
+Male|18-29|Other|College degree,relig_church,More than once a week,0.05963324645908327,243.0,survey
+Male|18-29|Other|College degree,relig_church,Once a week,0.1675394886810196,243.0,survey
+Male|18-29|Other|College degree,relig_church,Once or twice a month,0.0960964239297825,243.0,survey
+Male|18-29|Other|College degree,relig_church,A few times a year,0.1163792266667115,243.0,survey
+Male|18-29|Other|College degree,relig_church,Seldom,0.22274594408042409,243.0,survey
+Male|18-29|Other|College degree,relig_church,Never,0.3376056701829791,243.0,survey
+Male|18-29|Other|High school or less,relig_church,More than once a week,0.053845419376630725,137.0,survey
+Male|18-29|Other|High school or less,relig_church,Once a week,0.20570626058665623,137.0,survey
+Male|18-29|Other|High school or less,relig_church,Once or twice a month,0.03962787807942654,137.0,survey
+Male|18-29|Other|High school or less,relig_church,A few times a year,0.11626293244733177,137.0,survey
+Male|18-29|Other|High school or less,relig_church,Seldom,0.14305213683698062,137.0,survey
+Male|18-29|Other|High school or less,relig_church,Never,0.4415053726729742,137.0,survey
+Male|18-29|Other|Some college,relig_church,More than once a week,0.15275564847820447,206.0,survey
+Male|18-29|Other|Some college,relig_church,Once a week,0.16272867202542854,206.0,survey
+Male|18-29|Other|Some college,relig_church,Once or twice a month,0.12432972126699844,206.0,survey
+Male|18-29|Other|Some college,relig_church,A few times a year,0.149003168633804,206.0,survey
+Male|18-29|Other|Some college,relig_church,Seldom,0.15174821956721143,206.0,survey
+Male|18-29|Other|Some college,relig_church,Never,0.25943457002835324,206.0,survey
+Male|18-29|White|College degree,relig_church,More than once a week,0.07093105231028046,758.0,survey
+Male|18-29|White|College degree,relig_church,Once a week,0.17277711718834887,758.0,survey
+Male|18-29|White|College degree,relig_church,Once or twice a month,0.08779334776930985,758.0,survey
+Male|18-29|White|College degree,relig_church,A few times a year,0.1429893370246447,758.0,survey
+Male|18-29|White|College degree,relig_church,Seldom,0.18775157583189922,758.0,survey
+Male|18-29|White|College degree,relig_church,Never,0.3377575698755169,758.0,survey
+Male|18-29|White|High school or less,relig_church,More than once a week,0.0730853449022654,557.0,survey
+Male|18-29|White|High school or less,relig_church,Once a week,0.09064577903594574,557.0,survey
+Male|18-29|White|High school or less,relig_church,Once or twice a month,0.06865473459127701,557.0,survey
+Male|18-29|White|High school or less,relig_church,A few times a year,0.13450724476915502,557.0,survey
+Male|18-29|White|High school or less,relig_church,Seldom,0.12552494787443838,557.0,survey
+Male|18-29|White|High school or less,relig_church,Never,0.5075819488269185,557.0,survey
+Male|18-29|White|Some college,relig_church,More than once a week,0.05949173274928196,643.0,survey
+Male|18-29|White|Some college,relig_church,Once a week,0.1852034785101887,643.0,survey
+Male|18-29|White|Some college,relig_church,Once or twice a month,0.08157436043661849,643.0,survey
+Male|18-29|White|Some college,relig_church,A few times a year,0.1396424311780743,643.0,survey
+Male|18-29|White|Some college,relig_church,Seldom,0.19580906782459193,643.0,survey
+Male|18-29|White|Some college,relig_church,Never,0.3382789293012446,643.0,survey
+Male|30-44|Black|College degree,relig_church,More than once a week,0.05738453817547347,144.0,survey
+Male|30-44|Black|College degree,relig_church,Once a week,0.27676383381269276,144.0,survey
+Male|30-44|Black|College degree,relig_church,Once or twice a month,0.11804327734957394,144.0,survey
+Male|30-44|Black|College degree,relig_church,A few times a year,0.0840410308618093,144.0,survey
+Male|30-44|Black|College degree,relig_church,Seldom,0.22170084152015182,144.0,survey
+Male|30-44|Black|College degree,relig_church,Never,0.24206647828029876,144.0,survey
+Male|30-44|Black|High school or less,relig_church,More than once a week,0.049397565145130586,331.0,survey
+Male|30-44|Black|High school or less,relig_church,Once a week,0.12977804283814443,331.0,survey
+Male|30-44|Black|High school or less,relig_church,Once or twice a month,0.06007603366568017,331.0,survey
+Male|30-44|Black|High school or less,relig_church,A few times a year,0.1173073328970094,331.0,survey
+Male|30-44|Black|High school or less,relig_church,Seldom,0.30820349305962524,331.0,survey
+Male|30-44|Black|High school or less,relig_church,Never,0.3352375323944102,331.0,survey
+Male|30-44|Black|Some college,relig_church,More than once a week,0.09189735577387527,212.0,survey
+Male|30-44|Black|Some college,relig_church,Once a week,0.16037921167998156,212.0,survey
+Male|30-44|Black|Some college,relig_church,Once or twice a month,0.07489938702698731,212.0,survey
+Male|30-44|Black|Some college,relig_church,A few times a year,0.16247439485480097,212.0,survey
+Male|30-44|Black|Some college,relig_church,Seldom,0.3021525232133175,212.0,survey
+Male|30-44|Black|Some college,relig_church,Never,0.2081971274510373,212.0,survey
+Male|30-44|Hispanic|College degree,relig_church,More than once a week,0.06485642164857407,216.0,survey
+Male|30-44|Hispanic|College degree,relig_church,Once a week,0.23072402072501885,216.0,survey
+Male|30-44|Hispanic|College degree,relig_church,Once or twice a month,0.08550666611813705,216.0,survey
+Male|30-44|Hispanic|College degree,relig_church,A few times a year,0.1464705921867858,216.0,survey
+Male|30-44|Hispanic|College degree,relig_church,Seldom,0.17498055752210465,216.0,survey
+Male|30-44|Hispanic|College degree,relig_church,Never,0.29746174179937956,216.0,survey
+Male|30-44|Hispanic|High school or less,relig_church,More than once a week,0.0850714379875921,188.0,survey
+Male|30-44|Hispanic|High school or less,relig_church,Once a week,0.13774536991074504,188.0,survey
+Male|30-44|Hispanic|High school or less,relig_church,Once or twice a month,0.11825375718134555,188.0,survey
+Male|30-44|Hispanic|High school or less,relig_church,A few times a year,0.1939151039582495,188.0,survey
+Male|30-44|Hispanic|High school or less,relig_church,Seldom,0.19667005090714337,188.0,survey
+Male|30-44|Hispanic|High school or less,relig_church,Never,0.26834428005492444,188.0,survey
+Male|30-44|Hispanic|Some college,relig_church,More than once a week,0.047684524493564334,178.0,survey
+Male|30-44|Hispanic|Some college,relig_church,Once a week,0.13936178370177954,178.0,survey
+Male|30-44|Hispanic|Some college,relig_church,Once or twice a month,0.06677540644449623,178.0,survey
+Male|30-44|Hispanic|Some college,relig_church,A few times a year,0.20006647656185766,178.0,survey
+Male|30-44|Hispanic|Some college,relig_church,Seldom,0.11606858704486195,178.0,survey
+Male|30-44|Hispanic|Some college,relig_church,Never,0.43004322175344023,178.0,survey
+Male|30-44|Other|College degree,relig_church,More than once a week,0.07908366542646857,254.0,survey
+Male|30-44|Other|College degree,relig_church,Once a week,0.14847828189888057,254.0,survey
+Male|30-44|Other|College degree,relig_church,Once or twice a month,0.07945864071983609,254.0,survey
+Male|30-44|Other|College degree,relig_church,A few times a year,0.14838937532487698,254.0,survey
+Male|30-44|Other|College degree,relig_church,Seldom,0.20505350468391392,254.0,survey
+Male|30-44|Other|College degree,relig_church,Never,0.33953653194602385,254.0,survey
+Male|30-44|Other|High school or less,relig_church,More than once a week,0.026839202682206235,131.0,survey
+Male|30-44|Other|High school or less,relig_church,Once a week,0.0812122579438801,131.0,survey
+Male|30-44|Other|High school or less,relig_church,Once or twice a month,0.031867284676924505,131.0,survey
+Male|30-44|Other|High school or less,relig_church,A few times a year,0.12563733773557403,131.0,survey
+Male|30-44|Other|High school or less,relig_church,Seldom,0.2397307642907323,131.0,survey
+Male|30-44|Other|High school or less,relig_church,Never,0.4947131526706827,131.0,survey
+Male|30-44|Other|Some college,relig_church,More than once a week,5.784181390446832e-05,136.0,survey
+Male|30-44|Other|Some college,relig_church,Once a week,0.13103164408227563,136.0,survey
+Male|30-44|Other|Some college,relig_church,Once or twice a month,0.10344314311910531,136.0,survey
+Male|30-44|Other|Some college,relig_church,A few times a year,0.10431024696453528,136.0,survey
+Male|30-44|Other|Some college,relig_church,Seldom,0.27907491963436404,136.0,survey
+Male|30-44|Other|Some college,relig_church,Never,0.3820822043858153,136.0,survey
+Male|30-44|White|College degree,relig_church,More than once a week,0.05858927932972607,1782.0,survey
+Male|30-44|White|College degree,relig_church,Once a week,0.18216963553797336,1782.0,survey
+Male|30-44|White|College degree,relig_church,Once or twice a month,0.08291636635874018,1782.0,survey
+Male|30-44|White|College degree,relig_church,A few times a year,0.11148372949792287,1782.0,survey
+Male|30-44|White|College degree,relig_church,Seldom,0.16440423130452556,1782.0,survey
+Male|30-44|White|College degree,relig_church,Never,0.40043675797111195,1782.0,survey
+Male|30-44|White|High school or less,relig_church,More than once a week,0.058931619759551974,637.0,survey
+Male|30-44|White|High school or less,relig_church,Once a week,0.09686383872252613,637.0,survey
+Male|30-44|White|High school or less,relig_church,Once or twice a month,0.05936492746905622,637.0,survey
+Male|30-44|White|High school or less,relig_church,A few times a year,0.12077407412703586,637.0,survey
+Male|30-44|White|High school or less,relig_church,Seldom,0.18707733179639863,637.0,survey
+Male|30-44|White|High school or less,relig_church,Never,0.47698820812543125,637.0,survey
+Male|30-44|White|Some college,relig_church,More than once a week,0.052887662606444306,781.0,survey
+Male|30-44|White|Some college,relig_church,Once a week,0.11053427900583251,781.0,survey
+Male|30-44|White|Some college,relig_church,Once or twice a month,0.05944962150339517,781.0,survey
+Male|30-44|White|Some college,relig_church,A few times a year,0.15889143874111958,781.0,survey
+Male|30-44|White|Some college,relig_church,Seldom,0.18938075671787485,781.0,survey
+Male|30-44|White|Some college,relig_church,Never,0.4288562414253336,781.0,survey
+Male|45-64|Black|College degree,relig_church,More than once a week,0.1097096542405973,251.0,survey
+Male|45-64|Black|College degree,relig_church,Once a week,0.2071954775903657,251.0,survey
+Male|45-64|Black|College degree,relig_church,Once or twice a month,0.061176314240656934,251.0,survey
+Male|45-64|Black|College degree,relig_church,A few times a year,0.09517206658731019,251.0,survey
+Male|45-64|Black|College degree,relig_church,Seldom,0.1762706754199429,251.0,survey
+Male|45-64|Black|College degree,relig_church,Never,0.35047581192112703,251.0,survey
+Male|45-64|Black|High school or less,relig_church,More than once a week,0.055235616585578025,368.0,survey
+Male|45-64|Black|High school or less,relig_church,Once a week,0.1461344495748314,368.0,survey
+Male|45-64|Black|High school or less,relig_church,Once or twice a month,0.0350000274777394,368.0,survey
+Male|45-64|Black|High school or less,relig_church,A few times a year,0.19500200638995624,368.0,survey
+Male|45-64|Black|High school or less,relig_church,Seldom,0.27355945394527265,368.0,survey
+Male|45-64|Black|High school or less,relig_church,Never,0.29506844602662236,368.0,survey
+Male|45-64|Black|Some college,relig_church,More than once a week,0.07665590493850404,417.0,survey
+Male|45-64|Black|Some college,relig_church,Once a week,0.1885440191872478,417.0,survey
+Male|45-64|Black|Some college,relig_church,Once or twice a month,0.07785494714201785,417.0,survey
+Male|45-64|Black|Some college,relig_church,A few times a year,0.14601468259170244,417.0,survey
+Male|45-64|Black|Some college,relig_church,Seldom,0.29789664696839857,417.0,survey
+Male|45-64|Black|Some college,relig_church,Never,0.21303379917212922,417.0,survey
+Male|45-64|Hispanic|College degree,relig_church,More than once a week,0.05209354859769035,278.0,survey
+Male|45-64|Hispanic|College degree,relig_church,Once a week,0.23061803348498403,278.0,survey
+Male|45-64|Hispanic|College degree,relig_church,Once or twice a month,0.04356897779120038,278.0,survey
+Male|45-64|Hispanic|College degree,relig_church,A few times a year,0.13911247056910284,278.0,survey
+Male|45-64|Hispanic|College degree,relig_church,Seldom,0.18014113232828022,278.0,survey
+Male|45-64|Hispanic|College degree,relig_church,Never,0.3544658372287421,278.0,survey
+Male|45-64|Hispanic|High school or less,relig_church,More than once a week,0.05157774427946293,174.0,survey
+Male|45-64|Hispanic|High school or less,relig_church,Once a week,0.13073482849248816,174.0,survey
+Male|45-64|Hispanic|High school or less,relig_church,Once or twice a month,0.09002860075439803,174.0,survey
+Male|45-64|Hispanic|High school or less,relig_church,A few times a year,0.15690989391606508,174.0,survey
+Male|45-64|Hispanic|High school or less,relig_church,Seldom,0.2208915593773134,174.0,survey
+Male|45-64|Hispanic|High school or less,relig_church,Never,0.3498573731802724,174.0,survey
+Male|45-64|Hispanic|Some college,relig_church,More than once a week,0.06602351364908259,282.0,survey
+Male|45-64|Hispanic|Some college,relig_church,Once a week,0.15944462268841894,282.0,survey
+Male|45-64|Hispanic|Some college,relig_church,Once or twice a month,0.13584919657088473,282.0,survey
+Male|45-64|Hispanic|Some college,relig_church,A few times a year,0.11866639191400352,282.0,survey
+Male|45-64|Hispanic|Some college,relig_church,Seldom,0.195102107656037,282.0,survey
+Male|45-64|Hispanic|Some college,relig_church,Never,0.32491416752157315,282.0,survey
+Male|45-64|Other|College degree,relig_church,More than once a week,0.05288304367266221,471.0,survey
+Male|45-64|Other|College degree,relig_church,Once a week,0.19200694740908092,471.0,survey
+Male|45-64|Other|College degree,relig_church,Once or twice a month,0.0425229058020479,471.0,survey
+Male|45-64|Other|College degree,relig_church,A few times a year,0.18111770055265064,471.0,survey
+Male|45-64|Other|College degree,relig_church,Seldom,0.1843954444444216,471.0,survey
+Male|45-64|Other|College degree,relig_church,Never,0.34707395811913666,471.0,survey
+Male|45-64|Other|High school or less,relig_church,More than once a week,0.17146063890035007,132.0,survey
+Male|45-64|Other|High school or less,relig_church,Once a week,0.05426008772356702,132.0,survey
+Male|45-64|Other|High school or less,relig_church,Once or twice a month,0.109034382514894,132.0,survey
+Male|45-64|Other|High school or less,relig_church,A few times a year,0.13780557056095497,132.0,survey
+Male|45-64|Other|High school or less,relig_church,Seldom,0.16342551422064105,132.0,survey
+Male|45-64|Other|High school or less,relig_church,Never,0.3640138060795929,132.0,survey
+Male|45-64|Other|Some college,relig_church,More than once a week,0.04197093272220307,250.0,survey
+Male|45-64|Other|Some college,relig_church,Once a week,0.11656716070978207,250.0,survey
+Male|45-64|Other|Some college,relig_church,Once or twice a month,0.05503307050947602,250.0,survey
+Male|45-64|Other|Some college,relig_church,A few times a year,0.15707531305958083,250.0,survey
+Male|45-64|Other|Some college,relig_church,Seldom,0.298294075512234,250.0,survey
+Male|45-64|Other|Some college,relig_church,Never,0.331059447486724,250.0,survey
+Male|45-64|White|College degree,relig_church,More than once a week,0.07334618615659493,3644.0,survey
+Male|45-64|White|College degree,relig_church,Once a week,0.1762549715172709,3644.0,survey
+Male|45-64|White|College degree,relig_church,Once or twice a month,0.08982264481474193,3644.0,survey
+Male|45-64|White|College degree,relig_church,A few times a year,0.1302610537984048,3644.0,survey
+Male|45-64|White|College degree,relig_church,Seldom,0.20552502349605808,3644.0,survey
+Male|45-64|White|College degree,relig_church,Never,0.3247901202169293,3644.0,survey
+Male|45-64|White|High school or less,relig_church,More than once a week,0.0567764711308006,1653.0,survey
+Male|45-64|White|High school or less,relig_church,Once a week,0.12810547810609196,1653.0,survey
+Male|45-64|White|High school or less,relig_church,Once or twice a month,0.04217920358066746,1653.0,survey
+Male|45-64|White|High school or less,relig_church,A few times a year,0.09831179800052527,1653.0,survey
+Male|45-64|White|High school or less,relig_church,Seldom,0.2628117211822931,1653.0,survey
+Male|45-64|White|High school or less,relig_church,Never,0.41181532799962156,1653.0,survey
+Male|45-64|White|Some college,relig_church,More than once a week,0.07308336757350439,2697.0,survey
+Male|45-64|White|Some college,relig_church,Once a week,0.14351864185194313,2697.0,survey
+Male|45-64|White|Some college,relig_church,Once or twice a month,0.05766750609993216,2697.0,survey
+Male|45-64|White|Some college,relig_church,A few times a year,0.11226494254316478,2697.0,survey
+Male|45-64|White|Some college,relig_church,Seldom,0.240511980762117,2697.0,survey
+Male|45-64|White|Some college,relig_church,Never,0.3729535611693385,2697.0,survey
+Male|65+|Black|College degree,relig_church,More than once a week,0.150878789752706,232.0,survey
+Male|65+|Black|College degree,relig_church,Once a week,0.20198137824358928,232.0,survey
+Male|65+|Black|College degree,relig_church,Once or twice a month,0.03711363165796463,232.0,survey
+Male|65+|Black|College degree,relig_church,A few times a year,0.19732130750929916,232.0,survey
+Male|65+|Black|College degree,relig_church,Seldom,0.1742728284736028,232.0,survey
+Male|65+|Black|College degree,relig_church,Never,0.23843206436283815,232.0,survey
+Male|65+|Black|High school or less,relig_church,More than once a week,0.20233822610682362,128.0,survey
+Male|65+|Black|High school or less,relig_church,Once a week,0.2537124273045321,128.0,survey
+Male|65+|Black|High school or less,relig_church,Once or twice a month,0.07643092869495656,128.0,survey
+Male|65+|Black|High school or less,relig_church,A few times a year,0.048503005551265896,128.0,survey
+Male|65+|Black|High school or less,relig_church,Seldom,0.23225035478058137,128.0,survey
+Male|65+|Black|High school or less,relig_church,Never,0.18676505756184061,128.0,survey
+Male|65+|Black|Some college,relig_church,More than once a week,0.13513481662831864,288.0,survey
+Male|65+|Black|Some college,relig_church,Once a week,0.19638468963500863,288.0,survey
+Male|65+|Black|Some college,relig_church,Once or twice a month,0.058430377681710846,288.0,survey
+Male|65+|Black|Some college,relig_church,A few times a year,0.13361957130531127,288.0,survey
+Male|65+|Black|Some college,relig_church,Seldom,0.23295464534739707,288.0,survey
+Male|65+|Black|Some college,relig_church,Never,0.2434758994022536,288.0,survey
+Male|65+|Hispanic|College degree,relig_church,More than once a week,0.06042120823412479,153.0,survey
+Male|65+|Hispanic|College degree,relig_church,Once a week,0.25909079910224636,153.0,survey
+Male|65+|Hispanic|College degree,relig_church,Once or twice a month,0.04734358033217236,153.0,survey
+Male|65+|Hispanic|College degree,relig_church,A few times a year,0.17585409920496373,153.0,survey
+Male|65+|Hispanic|College degree,relig_church,Seldom,0.20899197574821465,153.0,survey
+Male|65+|Hispanic|College degree,relig_church,Never,0.2482983373782781,153.0,survey
+Male|65+|Hispanic|High school or less,relig_church,More than once a week,0.13033873661187703,59.0,survey
+Male|65+|Hispanic|High school or less,relig_church,Once a week,0.2940177989603956,59.0,survey
+Male|65+|Hispanic|High school or less,relig_church,Once or twice a month,0.03258437134397672,59.0,survey
+Male|65+|Hispanic|High school or less,relig_church,A few times a year,0.08374044910509229,59.0,survey
+Male|65+|Hispanic|High school or less,relig_church,Seldom,0.08704486130052622,59.0,survey
+Male|65+|Hispanic|High school or less,relig_church,Never,0.37227378267813216,59.0,survey
+Male|65+|Hispanic|Some college,relig_church,More than once a week,0.03376571427231886,127.0,survey
+Male|65+|Hispanic|Some college,relig_church,Once a week,0.16038983651041608,127.0,survey
+Male|65+|Hispanic|Some college,relig_church,Once or twice a month,0.05346164170261055,127.0,survey
+Male|65+|Hispanic|Some college,relig_church,A few times a year,0.17687962543761385,127.0,survey
+Male|65+|Hispanic|Some college,relig_church,Seldom,0.2822037765305618,127.0,survey
+Male|65+|Hispanic|Some college,relig_church,Never,0.29329940554647893,127.0,survey
+Male|65+|Other|College degree,relig_church,More than once a week,0.09503716077896272,338.0,survey
+Male|65+|Other|College degree,relig_church,Once a week,0.24793357043421937,338.0,survey
+Male|65+|Other|College degree,relig_church,Once or twice a month,0.051372233317279234,338.0,survey
+Male|65+|Other|College degree,relig_church,A few times a year,0.12616051966460276,338.0,survey
+Male|65+|Other|College degree,relig_church,Seldom,0.1865645505658526,338.0,survey
+Male|65+|Other|College degree,relig_church,Never,0.2929319652390832,338.0,survey
+Male|65+|Other|High school or less,relig_church,More than once a week,0.07490220541224739,79.0,survey
+Male|65+|Other|High school or less,relig_church,Once a week,0.10549432839252071,79.0,survey
+Male|65+|Other|High school or less,relig_church,Once or twice a month,0.02095722489809957,79.0,survey
+Male|65+|Other|High school or less,relig_church,A few times a year,0.11317838083967921,79.0,survey
+Male|65+|Other|High school or less,relig_church,Seldom,0.35184910476893605,79.0,survey
+Male|65+|Other|High school or less,relig_church,Never,0.3336187556885172,79.0,survey
+Male|65+|Other|Some college,relig_church,More than once a week,0.1109073967606266,214.0,survey
+Male|65+|Other|Some college,relig_church,Once a week,0.19455438514436837,214.0,survey
+Male|65+|Other|Some college,relig_church,Once or twice a month,0.023731241633671477,214.0,survey
+Male|65+|Other|Some college,relig_church,A few times a year,0.12386536840205617,214.0,survey
+Male|65+|Other|Some college,relig_church,Seldom,0.2753687386323145,214.0,survey
+Male|65+|Other|Some college,relig_church,Never,0.271572869426963,214.0,survey
+Male|65+|White|College degree,relig_church,More than once a week,0.0954469195760503,2386.0,survey
+Male|65+|White|College degree,relig_church,Once a week,0.2214575678934363,2386.0,survey
+Male|65+|White|College degree,relig_church,Once or twice a month,0.057813590789035654,2386.0,survey
+Male|65+|White|College degree,relig_church,A few times a year,0.1280881996908937,2386.0,survey
+Male|65+|White|College degree,relig_church,Seldom,0.20524092418536427,2386.0,survey
+Male|65+|White|College degree,relig_church,Never,0.2919527978652198,2386.0,survey
+Male|65+|White|High school or less,relig_church,More than once a week,0.08695987447090124,1831.0,survey
+Male|65+|White|High school or less,relig_church,Once a week,0.1723348544549312,1831.0,survey
+Male|65+|White|High school or less,relig_church,Once or twice a month,0.04570723861875751,1831.0,survey
+Male|65+|White|High school or less,relig_church,A few times a year,0.09570362053093354,1831.0,survey
+Male|65+|White|High school or less,relig_church,Seldom,0.2378564342481593,1831.0,survey
+Male|65+|White|High school or less,relig_church,Never,0.36143797767631725,1831.0,survey
+Male|65+|White|Some college,relig_church,More than once a week,0.08650424683877889,2212.0,survey
+Male|65+|White|Some college,relig_church,Once a week,0.19298299355566734,2212.0,survey
+Male|65+|White|Some college,relig_church,Once or twice a month,0.05626235744263741,2212.0,survey
+Male|65+|White|Some college,relig_church,A few times a year,0.10875964794140316,2212.0,survey
+Male|65+|White|Some college,relig_church,Seldom,0.23394381838177455,2212.0,survey
+Male|65+|White|Some college,relig_church,Never,0.3215469358397386,2212.0,survey
+Female|18-29|Black|College degree,economy_retro,Gotten much better,0.005080879185561779,131.0,survey
+Female|18-29|Black|College degree,economy_retro,Gotten somewhat better,0.06684876489771194,131.0,survey
+Female|18-29|Black|College degree,economy_retro,Stayed about the same,0.24666471155997474,131.0,survey
+Female|18-29|Black|College degree,economy_retro,Gotten somewhat worse,0.33598112434547645,131.0,survey
+Female|18-29|Black|College degree,economy_retro,Gotten much worse,0.3454245200112751,131.0,survey
+Female|18-29|Black|High school or less,economy_retro,Gotten much better,0.06414946369460042,288.0,survey
+Female|18-29|Black|High school or less,economy_retro,Gotten somewhat better,0.038365791877204306,288.0,survey
+Female|18-29|Black|High school or less,economy_retro,Stayed about the same,0.21673794701213045,288.0,survey
+Female|18-29|Black|High school or less,economy_retro,Gotten somewhat worse,0.22904170507700947,288.0,survey
+Female|18-29|Black|High school or less,economy_retro,Gotten much worse,0.4517050923390554,288.0,survey
+Female|18-29|Black|Some college,economy_retro,Gotten much better,0.030771540652556658,259.0,survey
+Female|18-29|Black|Some college,economy_retro,Gotten somewhat better,0.04825733231772472,259.0,survey
+Female|18-29|Black|Some college,economy_retro,Stayed about the same,0.18348120432007556,259.0,survey
+Female|18-29|Black|Some college,economy_retro,Gotten somewhat worse,0.3021275539208426,259.0,survey
+Female|18-29|Black|Some college,economy_retro,Gotten much worse,0.43536236878880036,259.0,survey
+Female|18-29|Hispanic|College degree,economy_retro,Gotten much better,0.03842637626025484,163.0,survey
+Female|18-29|Hispanic|College degree,economy_retro,Gotten somewhat better,0.07699925559363285,163.0,survey
+Female|18-29|Hispanic|College degree,economy_retro,Stayed about the same,0.22595273255887166,163.0,survey
+Female|18-29|Hispanic|College degree,economy_retro,Gotten somewhat worse,0.3908604383167788,163.0,survey
+Female|18-29|Hispanic|College degree,economy_retro,Gotten much worse,0.2677611972704618,163.0,survey
+Female|18-29|Hispanic|High school or less,economy_retro,Gotten much better,0.01362632871983797,223.0,survey
+Female|18-29|Hispanic|High school or less,economy_retro,Gotten somewhat better,0.09052192044693635,223.0,survey
+Female|18-29|Hispanic|High school or less,economy_retro,Stayed about the same,0.117557305028399,223.0,survey
+Female|18-29|Hispanic|High school or less,economy_retro,Gotten somewhat worse,0.3913192923028935,223.0,survey
+Female|18-29|Hispanic|High school or less,economy_retro,Gotten much worse,0.38697515350193323,223.0,survey
+Female|18-29|Hispanic|Some college,economy_retro,Gotten much better,0.006344805079269032,276.0,survey
+Female|18-29|Hispanic|Some college,economy_retro,Gotten somewhat better,0.03361750294437732,276.0,survey
+Female|18-29|Hispanic|Some college,economy_retro,Stayed about the same,0.12892771234937941,276.0,survey
+Female|18-29|Hispanic|Some college,economy_retro,Gotten somewhat worse,0.43431622010725573,276.0,survey
+Female|18-29|Hispanic|Some college,economy_retro,Gotten much worse,0.3967937595197184,276.0,survey
+Female|18-29|Other|College degree,economy_retro,Gotten much better,0.02284520965173507,229.0,survey
+Female|18-29|Other|College degree,economy_retro,Gotten somewhat better,0.1116647812047839,229.0,survey
+Female|18-29|Other|College degree,economy_retro,Stayed about the same,0.22939477020694768,229.0,survey
+Female|18-29|Other|College degree,economy_retro,Gotten somewhat worse,0.2932870950468944,229.0,survey
+Female|18-29|Other|College degree,economy_retro,Gotten much worse,0.342808143889639,229.0,survey
+Female|18-29|Other|High school or less,economy_retro,Gotten much better,0.022722855951328755,185.0,survey
+Female|18-29|Other|High school or less,economy_retro,Gotten somewhat better,0.04827574280204937,185.0,survey
+Female|18-29|Other|High school or less,economy_retro,Stayed about the same,0.1042302124194523,185.0,survey
+Female|18-29|Other|High school or less,economy_retro,Gotten somewhat worse,0.37619876248586326,185.0,survey
+Female|18-29|Other|High school or less,economy_retro,Gotten much worse,0.44857242634130634,185.0,survey
+Female|18-29|Other|Some college,economy_retro,Gotten much better,0.044786827844660294,264.0,survey
+Female|18-29|Other|Some college,economy_retro,Gotten somewhat better,0.08369732808872965,264.0,survey
+Female|18-29|Other|Some college,economy_retro,Stayed about the same,0.19801647752483117,264.0,survey
+Female|18-29|Other|Some college,economy_retro,Gotten somewhat worse,0.4370017024412945,264.0,survey
+Female|18-29|Other|Some college,economy_retro,Gotten much worse,0.2364976641004844,264.0,survey
+Female|18-29|White|College degree,economy_retro,Gotten much better,0.016977643833845,909.0,survey
+Female|18-29|White|College degree,economy_retro,Gotten somewhat better,0.19002195348909579,909.0,survey
+Female|18-29|White|College degree,economy_retro,Stayed about the same,0.19495490920855776,909.0,survey
+Female|18-29|White|College degree,economy_retro,Gotten somewhat worse,0.35382227936935845,909.0,survey
+Female|18-29|White|College degree,economy_retro,Gotten much worse,0.24422321409914302,909.0,survey
+Female|18-29|White|High school or less,economy_retro,Gotten much better,0.010798522569001583,846.0,survey
+Female|18-29|White|High school or less,economy_retro,Gotten somewhat better,0.024199022265754547,846.0,survey
+Female|18-29|White|High school or less,economy_retro,Stayed about the same,0.16456179920856798,846.0,survey
+Female|18-29|White|High school or less,economy_retro,Gotten somewhat worse,0.26658838263665585,846.0,survey
+Female|18-29|White|High school or less,economy_retro,Gotten much worse,0.5338522733200199,846.0,survey
+Female|18-29|White|Some college,economy_retro,Gotten much better,0.01594701902566296,977.0,survey
+Female|18-29|White|Some college,economy_retro,Gotten somewhat better,0.10767974385970988,977.0,survey
+Female|18-29|White|Some college,economy_retro,Stayed about the same,0.14267522670055585,977.0,survey
+Female|18-29|White|Some college,economy_retro,Gotten somewhat worse,0.33876754927841735,977.0,survey
+Female|18-29|White|Some college,economy_retro,Gotten much worse,0.394930461135654,977.0,survey
+Female|30-44|Black|College degree,economy_retro,Gotten much better,0.08154915718746218,196.0,survey
+Female|30-44|Black|College degree,economy_retro,Gotten somewhat better,0.14214796465720272,196.0,survey
+Female|30-44|Black|College degree,economy_retro,Stayed about the same,0.21654610238396388,196.0,survey
+Female|30-44|Black|College degree,economy_retro,Gotten somewhat worse,0.27809091524510354,196.0,survey
+Female|30-44|Black|College degree,economy_retro,Gotten much worse,0.2816658605262678,196.0,survey
+Female|30-44|Black|High school or less,economy_retro,Gotten much better,0.07154065350831361,390.0,survey
+Female|30-44|Black|High school or less,economy_retro,Gotten somewhat better,0.14167324129259393,390.0,survey
+Female|30-44|Black|High school or less,economy_retro,Stayed about the same,0.13245772357584074,390.0,survey
+Female|30-44|Black|High school or less,economy_retro,Gotten somewhat worse,0.3160224184225723,390.0,survey
+Female|30-44|Black|High school or less,economy_retro,Gotten much worse,0.33830596320067935,390.0,survey
+Female|30-44|Black|Some college,economy_retro,Gotten much better,0.03471117358903513,298.0,survey
+Female|30-44|Black|Some college,economy_retro,Gotten somewhat better,0.13912552565513736,298.0,survey
+Female|30-44|Black|Some college,economy_retro,Stayed about the same,0.19717980244221486,298.0,survey
+Female|30-44|Black|Some college,economy_retro,Gotten somewhat worse,0.3005951222710568,298.0,survey
+Female|30-44|Black|Some college,economy_retro,Gotten much worse,0.32838837604255583,298.0,survey
+Female|30-44|Hispanic|College degree,economy_retro,Gotten much better,0.02836568031154406,206.0,survey
+Female|30-44|Hispanic|College degree,economy_retro,Gotten somewhat better,0.19395003765846347,206.0,survey
+Female|30-44|Hispanic|College degree,economy_retro,Stayed about the same,0.21213990604946545,206.0,survey
+Female|30-44|Hispanic|College degree,economy_retro,Gotten somewhat worse,0.26089689717476916,206.0,survey
+Female|30-44|Hispanic|College degree,economy_retro,Gotten much worse,0.30464747880575793,206.0,survey
+Female|30-44|Hispanic|High school or less,economy_retro,Gotten much better,0.02401404909600595,321.0,survey
+Female|30-44|Hispanic|High school or less,economy_retro,Gotten somewhat better,0.047527194595046084,321.0,survey
+Female|30-44|Hispanic|High school or less,economy_retro,Stayed about the same,0.15473821910080068,321.0,survey
+Female|30-44|Hispanic|High school or less,economy_retro,Gotten somewhat worse,0.3751790087030052,321.0,survey
+Female|30-44|Hispanic|High school or less,economy_retro,Gotten much worse,0.39854152850514213,321.0,survey
+Female|30-44|Hispanic|Some college,economy_retro,Gotten much better,0.01764418846345105,268.0,survey
+Female|30-44|Hispanic|Some college,economy_retro,Gotten somewhat better,0.019286112022138566,268.0,survey
+Female|30-44|Hispanic|Some college,economy_retro,Stayed about the same,0.10459365251737869,268.0,survey
+Female|30-44|Hispanic|Some college,economy_retro,Gotten somewhat worse,0.4151752171933765,268.0,survey
+Female|30-44|Hispanic|Some college,economy_retro,Gotten much worse,0.44330082980365515,268.0,survey
+Female|30-44|Other|College degree,economy_retro,Gotten much better,0.06301209904095174,293.0,survey
+Female|30-44|Other|College degree,economy_retro,Gotten somewhat better,0.2976351890434771,293.0,survey
+Female|30-44|Other|College degree,economy_retro,Stayed about the same,0.24828297996048956,293.0,survey
+Female|30-44|Other|College degree,economy_retro,Gotten somewhat worse,0.2783431437481944,293.0,survey
+Female|30-44|Other|College degree,economy_retro,Gotten much worse,0.11272658820688722,293.0,survey
+Female|30-44|Other|High school or less,economy_retro,Gotten much better,0.02286856367923396,170.0,survey
+Female|30-44|Other|High school or less,economy_retro,Gotten somewhat better,0.05241173196613479,170.0,survey
+Female|30-44|Other|High school or less,economy_retro,Stayed about the same,0.058334444533797325,170.0,survey
+Female|30-44|Other|High school or less,economy_retro,Gotten somewhat worse,0.2670548173324254,170.0,survey
+Female|30-44|Other|High school or less,economy_retro,Gotten much worse,0.5993304424884085,170.0,survey
+Female|30-44|Other|Some college,economy_retro,Gotten much better,0.04546466385201298,169.0,survey
+Female|30-44|Other|Some college,economy_retro,Gotten somewhat better,0.09277705804546951,169.0,survey
+Female|30-44|Other|Some college,economy_retro,Stayed about the same,0.10941423595562502,169.0,survey
+Female|30-44|Other|Some college,economy_retro,Gotten somewhat worse,0.2786058398455996,169.0,survey
+Female|30-44|Other|Some college,economy_retro,Gotten much worse,0.4737382023012929,169.0,survey
+Female|30-44|White|College degree,economy_retro,Gotten much better,0.05004330684876317,1497.0,survey
+Female|30-44|White|College degree,economy_retro,Gotten somewhat better,0.23828251111839294,1497.0,survey
+Female|30-44|White|College degree,economy_retro,Stayed about the same,0.22468439864658427,1497.0,survey
+Female|30-44|White|College degree,economy_retro,Gotten somewhat worse,0.23929093635496787,1497.0,survey
+Female|30-44|White|College degree,economy_retro,Gotten much worse,0.24769884703129183,1497.0,survey
+Female|30-44|White|High school or less,economy_retro,Gotten much better,0.034667404821930876,987.0,survey
+Female|30-44|White|High school or less,economy_retro,Gotten somewhat better,0.05894086785784928,987.0,survey
+Female|30-44|White|High school or less,economy_retro,Stayed about the same,0.16339560947461645,987.0,survey
+Female|30-44|White|High school or less,economy_retro,Gotten somewhat worse,0.22780724180219414,987.0,survey
+Female|30-44|White|High school or less,economy_retro,Gotten much worse,0.5151888760434092,987.0,survey
+Female|30-44|White|Some college,economy_retro,Gotten much better,0.022703013256693678,1078.0,survey
+Female|30-44|White|Some college,economy_retro,Gotten somewhat better,0.13065835085478822,1078.0,survey
+Female|30-44|White|Some college,economy_retro,Stayed about the same,0.15833079661884286,1078.0,survey
+Female|30-44|White|Some college,economy_retro,Gotten somewhat worse,0.23289730231813702,1078.0,survey
+Female|30-44|White|Some college,economy_retro,Gotten much worse,0.45541053695153816,1078.0,survey
+Female|45-64|Black|College degree,economy_retro,Gotten much better,0.13121424465448198,461.0,survey
+Female|45-64|Black|College degree,economy_retro,Gotten somewhat better,0.3041282698989988,461.0,survey
+Female|45-64|Black|College degree,economy_retro,Stayed about the same,0.2071944469232408,461.0,survey
+Female|45-64|Black|College degree,economy_retro,Gotten somewhat worse,0.23040168513703976,461.0,survey
+Female|45-64|Black|College degree,economy_retro,Gotten much worse,0.12706135338623864,461.0,survey
+Female|45-64|Black|High school or less,economy_retro,Gotten much better,0.05946804744005701,578.0,survey
+Female|45-64|Black|High school or less,economy_retro,Gotten somewhat better,0.11834298603952277,578.0,survey
+Female|45-64|Black|High school or less,economy_retro,Stayed about the same,0.16318702026016288,578.0,survey
+Female|45-64|Black|High school or less,economy_retro,Gotten somewhat worse,0.3579296131183212,578.0,survey
+Female|45-64|Black|High school or less,economy_retro,Gotten much worse,0.301072333141936,578.0,survey
+Female|45-64|Black|Some college,economy_retro,Gotten much better,0.055097453649534577,697.0,survey
+Female|45-64|Black|Some college,economy_retro,Gotten somewhat better,0.22556206914449475,697.0,survey
+Female|45-64|Black|Some college,economy_retro,Stayed about the same,0.3051328590304025,697.0,survey
+Female|45-64|Black|Some college,economy_retro,Gotten somewhat worse,0.21428977271882807,697.0,survey
+Female|45-64|Black|Some college,economy_retro,Gotten much worse,0.1999178454567402,697.0,survey
+Female|45-64|Hispanic|College degree,economy_retro,Gotten much better,0.12489059033563345,277.0,survey
+Female|45-64|Hispanic|College degree,economy_retro,Gotten somewhat better,0.19445770038831464,277.0,survey
+Female|45-64|Hispanic|College degree,economy_retro,Stayed about the same,0.1543679408901519,277.0,survey
+Female|45-64|Hispanic|College degree,economy_retro,Gotten somewhat worse,0.21858678830324577,277.0,survey
+Female|45-64|Hispanic|College degree,economy_retro,Gotten much worse,0.3076969800826542,277.0,survey
+Female|45-64|Hispanic|High school or less,economy_retro,Gotten much better,0.05920544807920704,298.0,survey
+Female|45-64|Hispanic|High school or less,economy_retro,Gotten somewhat better,0.11197829000423472,298.0,survey
+Female|45-64|Hispanic|High school or less,economy_retro,Stayed about the same,0.13883676163399672,298.0,survey
+Female|45-64|Hispanic|High school or less,economy_retro,Gotten somewhat worse,0.29194278430730874,298.0,survey
+Female|45-64|Hispanic|High school or less,economy_retro,Gotten much worse,0.39803671597525275,298.0,survey
+Female|45-64|Hispanic|Some college,economy_retro,Gotten much better,0.061322851600280566,398.0,survey
+Female|45-64|Hispanic|Some college,economy_retro,Gotten somewhat better,0.14660475096032724,398.0,survey
+Female|45-64|Hispanic|Some college,economy_retro,Stayed about the same,0.15699285673754412,398.0,survey
+Female|45-64|Hispanic|Some college,economy_retro,Gotten somewhat worse,0.2954416254379184,398.0,survey
+Female|45-64|Hispanic|Some college,economy_retro,Gotten much worse,0.3396379152639296,398.0,survey
+Female|45-64|Other|College degree,economy_retro,Gotten much better,0.0686686488799252,399.0,survey
+Female|45-64|Other|College degree,economy_retro,Gotten somewhat better,0.29216852801517507,399.0,survey
+Female|45-64|Other|College degree,economy_retro,Stayed about the same,0.17178261223356242,399.0,survey
+Female|45-64|Other|College degree,economy_retro,Gotten somewhat worse,0.20813194045160727,399.0,survey
+Female|45-64|Other|College degree,economy_retro,Gotten much worse,0.25924827041973003,399.0,survey
+Female|45-64|Other|High school or less,economy_retro,Gotten much better,0.03591733352612285,179.0,survey
+Female|45-64|Other|High school or less,economy_retro,Gotten somewhat better,0.053603461183189635,179.0,survey
+Female|45-64|Other|High school or less,economy_retro,Stayed about the same,0.18523237732078932,179.0,survey
+Female|45-64|Other|High school or less,economy_retro,Gotten somewhat worse,0.27142376025992204,179.0,survey
+Female|45-64|Other|High school or less,economy_retro,Gotten much worse,0.4538230677099762,179.0,survey
+Female|45-64|Other|Some college,economy_retro,Gotten much better,0.0705753137527585,379.0,survey
+Female|45-64|Other|Some college,economy_retro,Gotten somewhat better,0.19350197432140454,379.0,survey
+Female|45-64|Other|Some college,economy_retro,Stayed about the same,0.13528779227557064,379.0,survey
+Female|45-64|Other|Some college,economy_retro,Gotten somewhat worse,0.2278582160203422,379.0,survey
+Female|45-64|Other|Some college,economy_retro,Gotten much worse,0.3727767036299242,379.0,survey
+Female|45-64|White|College degree,economy_retro,Gotten much better,0.0916370013938654,2104.0,survey
+Female|45-64|White|College degree,economy_retro,Gotten somewhat better,0.1772880806245932,2104.0,survey
+Female|45-64|White|College degree,economy_retro,Stayed about the same,0.10457540803951072,2104.0,survey
+Female|45-64|White|College degree,economy_retro,Gotten somewhat worse,0.19340205153519274,2104.0,survey
+Female|45-64|White|College degree,economy_retro,Gotten much worse,0.433097458406838,2104.0,survey
+Female|45-64|White|High school or less,economy_retro,Gotten much better,0.0433658700756194,2760.0,survey
+Female|45-64|White|High school or less,economy_retro,Gotten somewhat better,0.0698956849064809,2760.0,survey
+Female|45-64|White|High school or less,economy_retro,Stayed about the same,0.13316339825352216,2760.0,survey
+Female|45-64|White|High school or less,economy_retro,Gotten somewhat worse,0.24379137075859103,2760.0,survey
+Female|45-64|White|High school or less,economy_retro,Gotten much worse,0.5097836760057866,2760.0,survey
+Female|45-64|White|Some college,economy_retro,Gotten much better,0.06053845152929774,2636.0,survey
+Female|45-64|White|Some college,economy_retro,Gotten somewhat better,0.13874784966376447,2636.0,survey
+Female|45-64|White|Some college,economy_retro,Stayed about the same,0.11106240672560339,2636.0,survey
+Female|45-64|White|Some college,economy_retro,Gotten somewhat worse,0.1989960790347448,2636.0,survey
+Female|45-64|White|Some college,economy_retro,Gotten much worse,0.49065521304658954,2636.0,survey
+Female|65+|Black|College degree,economy_retro,Gotten much better,0.1434513950553551,431.0,survey
+Female|65+|Black|College degree,economy_retro,Gotten somewhat better,0.3715665628881608,431.0,survey
+Female|65+|Black|College degree,economy_retro,Stayed about the same,0.23974311698038178,431.0,survey
+Female|65+|Black|College degree,economy_retro,Gotten somewhat worse,0.1755621855390432,431.0,survey
+Female|65+|Black|College degree,economy_retro,Gotten much worse,0.06967673953705902,431.0,survey
+Female|65+|Black|High school or less,economy_retro,Gotten much better,0.09174931978435161,273.0,survey
+Female|65+|Black|High school or less,economy_retro,Gotten somewhat better,0.17803553154329343,273.0,survey
+Female|65+|Black|High school or less,economy_retro,Stayed about the same,0.2051125345160507,273.0,survey
+Female|65+|Black|High school or less,economy_retro,Gotten somewhat worse,0.33042274071033256,273.0,survey
+Female|65+|Black|High school or less,economy_retro,Gotten much worse,0.19467987344597165,273.0,survey
+Female|65+|Black|Some college,economy_retro,Gotten much better,0.15809585944262855,521.0,survey
+Female|65+|Black|Some college,economy_retro,Gotten somewhat better,0.33713062966034407,521.0,survey
+Female|65+|Black|Some college,economy_retro,Stayed about the same,0.18651924894315233,521.0,survey
+Female|65+|Black|Some college,economy_retro,Gotten somewhat worse,0.20738196768775405,521.0,survey
+Female|65+|Black|Some college,economy_retro,Gotten much worse,0.11087229426612102,521.0,survey
+Female|65+|Hispanic|College degree,economy_retro,Gotten much better,0.18369418462844134,127.0,survey
+Female|65+|Hispanic|College degree,economy_retro,Gotten somewhat better,0.3462507345187764,127.0,survey
+Female|65+|Hispanic|College degree,economy_retro,Stayed about the same,0.1435288209996823,127.0,survey
+Female|65+|Hispanic|College degree,economy_retro,Gotten somewhat worse,0.16169612116139379,127.0,survey
+Female|65+|Hispanic|College degree,economy_retro,Gotten much worse,0.16483013869170618,127.0,survey
+Female|65+|Hispanic|High school or less,economy_retro,Gotten much better,0.08970913486929168,101.0,survey
+Female|65+|Hispanic|High school or less,economy_retro,Gotten somewhat better,0.16766338848392423,101.0,survey
+Female|65+|Hispanic|High school or less,economy_retro,Stayed about the same,0.13046371343599356,101.0,survey
+Female|65+|Hispanic|High school or less,economy_retro,Gotten somewhat worse,0.239115001034586,101.0,survey
+Female|65+|Hispanic|High school or less,economy_retro,Gotten much worse,0.37304876217620453,101.0,survey
+Female|65+|Hispanic|Some college,economy_retro,Gotten much better,0.04245037688095223,186.0,survey
+Female|65+|Hispanic|Some college,economy_retro,Gotten somewhat better,0.20765740619169823,186.0,survey
+Female|65+|Hispanic|Some college,economy_retro,Stayed about the same,0.15199769644001537,186.0,survey
+Female|65+|Hispanic|Some college,economy_retro,Gotten somewhat worse,0.25037090550314484,186.0,survey
+Female|65+|Hispanic|Some college,economy_retro,Gotten much worse,0.34752361498418927,186.0,survey
+Female|65+|Other|College degree,economy_retro,Gotten much better,0.1408019082059319,205.0,survey
+Female|65+|Other|College degree,economy_retro,Gotten somewhat better,0.2823506622997977,205.0,survey
+Female|65+|Other|College degree,economy_retro,Stayed about the same,0.12301047183970938,205.0,survey
+Female|65+|Other|College degree,economy_retro,Gotten somewhat worse,0.20299831577505612,205.0,survey
+Female|65+|Other|College degree,economy_retro,Gotten much worse,0.25083864187950494,205.0,survey
+Female|65+|Other|High school or less,economy_retro,Gotten much better,0.000892417104987867,73.0,survey
+Female|65+|Other|High school or less,economy_retro,Gotten somewhat better,0.06561526996145278,73.0,survey
+Female|65+|Other|High school or less,economy_retro,Stayed about the same,0.2292026424187305,73.0,survey
+Female|65+|Other|High school or less,economy_retro,Gotten somewhat worse,0.22479774891922794,73.0,survey
+Female|65+|Other|High school or less,economy_retro,Gotten much worse,0.47949192159560095,73.0,survey
+Female|65+|Other|Some college,economy_retro,Gotten much better,0.07218756558950498,232.0,survey
+Female|65+|Other|Some college,economy_retro,Gotten somewhat better,0.175277078650803,232.0,survey
+Female|65+|Other|Some college,economy_retro,Stayed about the same,0.13744868568960975,232.0,survey
+Female|65+|Other|Some college,economy_retro,Gotten somewhat worse,0.16675570956532354,232.0,survey
+Female|65+|Other|Some college,economy_retro,Gotten much worse,0.44833096050475874,232.0,survey
+Female|65+|White|College degree,economy_retro,Gotten much better,0.1895304976600353,1774.0,survey
+Female|65+|White|College degree,economy_retro,Gotten somewhat better,0.2758011633154811,1774.0,survey
+Female|65+|White|College degree,economy_retro,Stayed about the same,0.0930010048729115,1774.0,survey
+Female|65+|White|College degree,economy_retro,Gotten somewhat worse,0.17201202296382445,1774.0,survey
+Female|65+|White|College degree,economy_retro,Gotten much worse,0.26965531118774766,1774.0,survey
+Female|65+|White|High school or less,economy_retro,Gotten much better,0.057696855062974235,2842.0,survey
+Female|65+|White|High school or less,economy_retro,Gotten somewhat better,0.12737442382391992,2842.0,survey
+Female|65+|White|High school or less,economy_retro,Stayed about the same,0.09260053918961608,2842.0,survey
+Female|65+|White|High school or less,economy_retro,Gotten somewhat worse,0.2341018812067843,2842.0,survey
+Female|65+|White|High school or less,economy_retro,Gotten much worse,0.4882263007167054,2842.0,survey
+Female|65+|White|Some college,economy_retro,Gotten much better,0.10754470783395965,2382.0,survey
+Female|65+|White|Some college,economy_retro,Gotten somewhat better,0.19253795771045482,2382.0,survey
+Female|65+|White|Some college,economy_retro,Stayed about the same,0.09786809794905392,2382.0,survey
+Female|65+|White|Some college,economy_retro,Gotten somewhat worse,0.19679855660172377,2382.0,survey
+Female|65+|White|Some college,economy_retro,Gotten much worse,0.40525067990480784,2382.0,survey
+Male|18-29|Black|College degree,economy_retro,Gotten much better,0.07830077438853986,94.0,survey
+Male|18-29|Black|College degree,economy_retro,Gotten somewhat better,0.31608086150586057,94.0,survey
+Male|18-29|Black|College degree,economy_retro,Stayed about the same,0.23467178382110204,94.0,survey
+Male|18-29|Black|College degree,economy_retro,Gotten somewhat worse,0.18071914931219787,94.0,survey
+Male|18-29|Black|College degree,economy_retro,Gotten much worse,0.19022743097229974,94.0,survey
+Male|18-29|Black|High school or less,economy_retro,Gotten much better,0.04178502436631938,233.0,survey
+Male|18-29|Black|High school or less,economy_retro,Gotten somewhat better,0.13862316561748136,233.0,survey
+Male|18-29|Black|High school or less,economy_retro,Stayed about the same,0.18384354852162813,233.0,survey
+Male|18-29|Black|High school or less,economy_retro,Gotten somewhat worse,0.20070124178258764,233.0,survey
+Male|18-29|Black|High school or less,economy_retro,Gotten much worse,0.4350470197119835,233.0,survey
+Male|18-29|Black|Some college,economy_retro,Gotten much better,0.06965695524788762,134.0,survey
+Male|18-29|Black|Some college,economy_retro,Gotten somewhat better,0.26168499368044107,134.0,survey
+Male|18-29|Black|Some college,economy_retro,Stayed about the same,0.16073940167825557,134.0,survey
+Male|18-29|Black|Some college,economy_retro,Gotten somewhat worse,0.25159523694659663,134.0,survey
+Male|18-29|Black|Some college,economy_retro,Gotten much worse,0.256323412446819,134.0,survey
+Male|18-29|Hispanic|College degree,economy_retro,Gotten much better,0.13021993265249937,103.0,survey
+Male|18-29|Hispanic|College degree,economy_retro,Gotten somewhat better,0.158644459144603,103.0,survey
+Male|18-29|Hispanic|College degree,economy_retro,Stayed about the same,0.2173287750912093,103.0,survey
+Male|18-29|Hispanic|College degree,economy_retro,Gotten somewhat worse,0.11096077473468068,103.0,survey
+Male|18-29|Hispanic|College degree,economy_retro,Gotten much worse,0.3828460583770077,103.0,survey
+Male|18-29|Hispanic|High school or less,economy_retro,Gotten much better,0.014162090168070181,179.0,survey
+Male|18-29|Hispanic|High school or less,economy_retro,Gotten somewhat better,0.10293598885306236,179.0,survey
+Male|18-29|Hispanic|High school or less,economy_retro,Stayed about the same,0.20533344058607028,179.0,survey
+Male|18-29|Hispanic|High school or less,economy_retro,Gotten somewhat worse,0.3979345189108231,179.0,survey
+Male|18-29|Hispanic|High school or less,economy_retro,Gotten much worse,0.27963396148197406,179.0,survey
+Male|18-29|Hispanic|Some college,economy_retro,Gotten much better,0.04411061469345915,156.0,survey
+Male|18-29|Hispanic|Some college,economy_retro,Gotten somewhat better,0.23931116820467024,156.0,survey
+Male|18-29|Hispanic|Some college,economy_retro,Stayed about the same,0.2983855386633072,156.0,survey
+Male|18-29|Hispanic|Some college,economy_retro,Gotten somewhat worse,0.27081500996247837,156.0,survey
+Male|18-29|Hispanic|Some college,economy_retro,Gotten much worse,0.14737766847608513,156.0,survey
+Male|18-29|Other|College degree,economy_retro,Gotten much better,0.04313271187756423,237.0,survey
+Male|18-29|Other|College degree,economy_retro,Gotten somewhat better,0.3215590014217479,237.0,survey
+Male|18-29|Other|College degree,economy_retro,Stayed about the same,0.26747771086636996,237.0,survey
+Male|18-29|Other|College degree,economy_retro,Gotten somewhat worse,0.23952869232455323,237.0,survey
+Male|18-29|Other|College degree,economy_retro,Gotten much worse,0.12830188350976465,237.0,survey
+Male|18-29|Other|High school or less,economy_retro,Gotten much better,0.05153810895789945,129.0,survey
+Male|18-29|Other|High school or less,economy_retro,Gotten somewhat better,0.17817670133363908,129.0,survey
+Male|18-29|Other|High school or less,economy_retro,Stayed about the same,0.11695142472252312,129.0,survey
+Male|18-29|Other|High school or less,economy_retro,Gotten somewhat worse,0.30553204956761215,129.0,survey
+Male|18-29|Other|High school or less,economy_retro,Gotten much worse,0.3478017154183261,129.0,survey
+Male|18-29|Other|Some college,economy_retro,Gotten much better,0.0482351004079515,198.0,survey
+Male|18-29|Other|Some college,economy_retro,Gotten somewhat better,0.16547008041451836,198.0,survey
+Male|18-29|Other|Some college,economy_retro,Stayed about the same,0.3348456583185467,198.0,survey
+Male|18-29|Other|Some college,economy_retro,Gotten somewhat worse,0.3013923169145654,198.0,survey
+Male|18-29|Other|Some college,economy_retro,Gotten much worse,0.1500568439444181,198.0,survey
+Male|18-29|White|College degree,economy_retro,Gotten much better,0.11211538192444424,747.0,survey
+Male|18-29|White|College degree,economy_retro,Gotten somewhat better,0.29836864148417414,747.0,survey
+Male|18-29|White|College degree,economy_retro,Stayed about the same,0.27698334032254074,747.0,survey
+Male|18-29|White|College degree,economy_retro,Gotten somewhat worse,0.18202872134332626,747.0,survey
+Male|18-29|White|College degree,economy_retro,Gotten much worse,0.13050391492551466,747.0,survey
+Male|18-29|White|High school or less,economy_retro,Gotten much better,0.024817515810258862,545.0,survey
+Male|18-29|White|High school or less,economy_retro,Gotten somewhat better,0.11689117670943976,545.0,survey
+Male|18-29|White|High school or less,economy_retro,Stayed about the same,0.17567422493235388,545.0,survey
+Male|18-29|White|High school or less,economy_retro,Gotten somewhat worse,0.24139297087966752,545.0,survey
+Male|18-29|White|High school or less,economy_retro,Gotten much worse,0.4412241116682799,545.0,survey
+Male|18-29|White|Some college,economy_retro,Gotten much better,0.04372989644598001,628.0,survey
+Male|18-29|White|Some college,economy_retro,Gotten somewhat better,0.23182406157734234,628.0,survey
+Male|18-29|White|Some college,economy_retro,Stayed about the same,0.22617737376635896,628.0,survey
+Male|18-29|White|Some college,economy_retro,Gotten somewhat worse,0.24745714873749028,628.0,survey
+Male|18-29|White|Some college,economy_retro,Gotten much worse,0.25081151947282837,628.0,survey
+Male|30-44|Black|College degree,economy_retro,Gotten much better,0.057294117195274545,139.0,survey
+Male|30-44|Black|College degree,economy_retro,Gotten somewhat better,0.3591292775628035,139.0,survey
+Male|30-44|Black|College degree,economy_retro,Stayed about the same,0.2080961056789161,139.0,survey
+Male|30-44|Black|College degree,economy_retro,Gotten somewhat worse,0.1810413432282468,139.0,survey
+Male|30-44|Black|College degree,economy_retro,Gotten much worse,0.194439156334759,139.0,survey
+Male|30-44|Black|High school or less,economy_retro,Gotten much better,0.08910519246681245,329.0,survey
+Male|30-44|Black|High school or less,economy_retro,Gotten somewhat better,0.10641370867380567,329.0,survey
+Male|30-44|Black|High school or less,economy_retro,Stayed about the same,0.27736370239564423,329.0,survey
+Male|30-44|Black|High school or less,economy_retro,Gotten somewhat worse,0.30803686611623277,329.0,survey
+Male|30-44|Black|High school or less,economy_retro,Gotten much worse,0.21908053034750483,329.0,survey
+Male|30-44|Black|Some college,economy_retro,Gotten much better,0.11039294999362104,208.0,survey
+Male|30-44|Black|Some college,economy_retro,Gotten somewhat better,0.1378040554561384,208.0,survey
+Male|30-44|Black|Some college,economy_retro,Stayed about the same,0.1885885155740405,208.0,survey
+Male|30-44|Black|Some college,economy_retro,Gotten somewhat worse,0.27278146678167214,208.0,survey
+Male|30-44|Black|Some college,economy_retro,Gotten much worse,0.290433012194528,208.0,survey
+Male|30-44|Hispanic|College degree,economy_retro,Gotten much better,0.0809409083246877,210.0,survey
+Male|30-44|Hispanic|College degree,economy_retro,Gotten somewhat better,0.33026124039880295,210.0,survey
+Male|30-44|Hispanic|College degree,economy_retro,Stayed about the same,0.17473495562912944,210.0,survey
+Male|30-44|Hispanic|College degree,economy_retro,Gotten somewhat worse,0.2164056694571371,210.0,survey
+Male|30-44|Hispanic|College degree,economy_retro,Gotten much worse,0.19765722619024267,210.0,survey
+Male|30-44|Hispanic|High school or less,economy_retro,Gotten much better,0.04526127266459556,192.0,survey
+Male|30-44|Hispanic|High school or less,economy_retro,Gotten somewhat better,0.12231762489180849,192.0,survey
+Male|30-44|Hispanic|High school or less,economy_retro,Stayed about the same,0.22838307235545038,192.0,survey
+Male|30-44|Hispanic|High school or less,economy_retro,Gotten somewhat worse,0.1996592796808241,192.0,survey
+Male|30-44|Hispanic|High school or less,economy_retro,Gotten much worse,0.4043787504073214,192.0,survey
+Male|30-44|Hispanic|Some college,economy_retro,Gotten much better,0.07062835124511753,180.0,survey
+Male|30-44|Hispanic|Some college,economy_retro,Gotten somewhat better,0.26470494665031546,180.0,survey
+Male|30-44|Hispanic|Some college,economy_retro,Stayed about the same,0.16204584548620177,180.0,survey
+Male|30-44|Hispanic|Some college,economy_retro,Gotten somewhat worse,0.17653988295086814,180.0,survey
+Male|30-44|Hispanic|Some college,economy_retro,Gotten much worse,0.326080973667497,180.0,survey
+Male|30-44|Other|College degree,economy_retro,Gotten much better,0.0837657205285948,256.0,survey
+Male|30-44|Other|College degree,economy_retro,Gotten somewhat better,0.2391598636961053,256.0,survey
+Male|30-44|Other|College degree,economy_retro,Stayed about the same,0.15116833562452106,256.0,survey
+Male|30-44|Other|College degree,economy_retro,Gotten somewhat worse,0.24276023919967435,256.0,survey
+Male|30-44|Other|College degree,economy_retro,Gotten much worse,0.2831458409511044,256.0,survey
+Male|30-44|Other|High school or less,economy_retro,Gotten much better,0.034808466149324174,130.0,survey
+Male|30-44|Other|High school or less,economy_retro,Gotten somewhat better,0.10588864950126889,130.0,survey
+Male|30-44|Other|High school or less,economy_retro,Stayed about the same,0.23077475559491095,130.0,survey
+Male|30-44|Other|High school or less,economy_retro,Gotten somewhat worse,0.3963429697379669,130.0,survey
+Male|30-44|Other|High school or less,economy_retro,Gotten much worse,0.23218515901652903,130.0,survey
+Male|30-44|Other|Some college,economy_retro,Gotten much better,0.08725360252251156,128.0,survey
+Male|30-44|Other|Some college,economy_retro,Gotten somewhat better,0.26156701322367226,128.0,survey
+Male|30-44|Other|Some college,economy_retro,Stayed about the same,0.11764603245823553,128.0,survey
+Male|30-44|Other|Some college,economy_retro,Gotten somewhat worse,0.14054968461986597,128.0,survey
+Male|30-44|Other|Some college,economy_retro,Gotten much worse,0.3929836671757146,128.0,survey
+Male|30-44|White|College degree,economy_retro,Gotten much better,0.12752793073030563,1776.0,survey
+Male|30-44|White|College degree,economy_retro,Gotten somewhat better,0.3370531993098486,1776.0,survey
+Male|30-44|White|College degree,economy_retro,Stayed about the same,0.18944205388659727,1776.0,survey
+Male|30-44|White|College degree,economy_retro,Gotten somewhat worse,0.17749310660919446,1776.0,survey
+Male|30-44|White|College degree,economy_retro,Gotten much worse,0.168483709464054,1776.0,survey
+Male|30-44|White|High school or less,economy_retro,Gotten much better,0.06488948697265,628.0,survey
+Male|30-44|White|High school or less,economy_retro,Gotten somewhat better,0.1084767061452879,628.0,survey
+Male|30-44|White|High school or less,economy_retro,Stayed about the same,0.22821525608152513,628.0,survey
+Male|30-44|White|High school or less,economy_retro,Gotten somewhat worse,0.23922911447693745,628.0,survey
+Male|30-44|White|High school or less,economy_retro,Gotten much worse,0.3591894363235995,628.0,survey
+Male|30-44|White|Some college,economy_retro,Gotten much better,0.06496866900369871,766.0,survey
+Male|30-44|White|Some college,economy_retro,Gotten somewhat better,0.2102867003050788,766.0,survey
+Male|30-44|White|Some college,economy_retro,Stayed about the same,0.18984470224024144,766.0,survey
+Male|30-44|White|Some college,economy_retro,Gotten somewhat worse,0.19190588022480273,766.0,survey
+Male|30-44|White|Some college,economy_retro,Gotten much worse,0.34299404822617824,766.0,survey
+Male|45-64|Black|College degree,economy_retro,Gotten much better,0.14075079075337985,250.0,survey
+Male|45-64|Black|College degree,economy_retro,Gotten somewhat better,0.40444067327098465,250.0,survey
+Male|45-64|Black|College degree,economy_retro,Stayed about the same,0.24552200583386322,250.0,survey
+Male|45-64|Black|College degree,economy_retro,Gotten somewhat worse,0.07867914817261575,250.0,survey
+Male|45-64|Black|College degree,economy_retro,Gotten much worse,0.13060738196915653,250.0,survey
+Male|45-64|Black|High school or less,economy_retro,Gotten much better,0.11243559147679748,368.0,survey
+Male|45-64|Black|High school or less,economy_retro,Gotten somewhat better,0.25099281928379497,368.0,survey
+Male|45-64|Black|High school or less,economy_retro,Stayed about the same,0.1907574868326468,368.0,survey
+Male|45-64|Black|High school or less,economy_retro,Gotten somewhat worse,0.35602972328136406,368.0,survey
+Male|45-64|Black|High school or less,economy_retro,Gotten much worse,0.08978437912539675,368.0,survey
+Male|45-64|Black|Some college,economy_retro,Gotten much better,0.10034572885266452,411.0,survey
+Male|45-64|Black|Some college,economy_retro,Gotten somewhat better,0.30956162095803835,411.0,survey
+Male|45-64|Black|Some college,economy_retro,Stayed about the same,0.18615391418459906,411.0,survey
+Male|45-64|Black|Some college,economy_retro,Gotten somewhat worse,0.18529205500579274,411.0,survey
+Male|45-64|Black|Some college,economy_retro,Gotten much worse,0.21864668099890525,411.0,survey
+Male|45-64|Hispanic|College degree,economy_retro,Gotten much better,0.19151557855616763,281.0,survey
+Male|45-64|Hispanic|College degree,economy_retro,Gotten somewhat better,0.2206680316995715,281.0,survey
+Male|45-64|Hispanic|College degree,economy_retro,Stayed about the same,0.14008025404619687,281.0,survey
+Male|45-64|Hispanic|College degree,economy_retro,Gotten somewhat worse,0.13523977892928704,281.0,survey
+Male|45-64|Hispanic|College degree,economy_retro,Gotten much worse,0.312496356768777,281.0,survey
+Male|45-64|Hispanic|High school or less,economy_retro,Gotten much better,0.11556508928079785,175.0,survey
+Male|45-64|Hispanic|High school or less,economy_retro,Gotten somewhat better,0.13344624819009218,175.0,survey
+Male|45-64|Hispanic|High school or less,economy_retro,Stayed about the same,0.1089588384211819,175.0,survey
+Male|45-64|Hispanic|High school or less,economy_retro,Gotten somewhat worse,0.29598450823497663,175.0,survey
+Male|45-64|Hispanic|High school or less,economy_retro,Gotten much worse,0.3460453158729514,175.0,survey
+Male|45-64|Hispanic|Some college,economy_retro,Gotten much better,0.11117743579609919,281.0,survey
+Male|45-64|Hispanic|Some college,economy_retro,Gotten somewhat better,0.21825110491987038,281.0,survey
+Male|45-64|Hispanic|Some college,economy_retro,Stayed about the same,0.21078067429151998,281.0,survey
+Male|45-64|Hispanic|Some college,economy_retro,Gotten somewhat worse,0.21652358553775247,281.0,survey
+Male|45-64|Hispanic|Some college,economy_retro,Gotten much worse,0.24326719945475794,281.0,survey
+Male|45-64|Other|College degree,economy_retro,Gotten much better,0.10188222497987942,471.0,survey
+Male|45-64|Other|College degree,economy_retro,Gotten somewhat better,0.26183052960318914,471.0,survey
+Male|45-64|Other|College degree,economy_retro,Stayed about the same,0.17388957699287264,471.0,survey
+Male|45-64|Other|College degree,economy_retro,Gotten somewhat worse,0.1987968447595272,471.0,survey
+Male|45-64|Other|College degree,economy_retro,Gotten much worse,0.2636008236645316,471.0,survey
+Male|45-64|Other|High school or less,economy_retro,Gotten much better,0.010977705227058166,134.0,survey
+Male|45-64|Other|High school or less,economy_retro,Gotten somewhat better,0.21165154121451496,134.0,survey
+Male|45-64|Other|High school or less,economy_retro,Stayed about the same,0.18887728740825863,134.0,survey
+Male|45-64|Other|High school or less,economy_retro,Gotten somewhat worse,0.10085589140179912,134.0,survey
+Male|45-64|Other|High school or less,economy_retro,Gotten much worse,0.48763757474836905,134.0,survey
+Male|45-64|Other|Some college,economy_retro,Gotten much better,0.08323767404994956,249.0,survey
+Male|45-64|Other|Some college,economy_retro,Gotten somewhat better,0.12068018341460234,249.0,survey
+Male|45-64|Other|Some college,economy_retro,Stayed about the same,0.18748252614305952,249.0,survey
+Male|45-64|Other|Some college,economy_retro,Gotten somewhat worse,0.17743271168327235,249.0,survey
+Male|45-64|Other|Some college,economy_retro,Gotten much worse,0.4311669047091162,249.0,survey
+Male|45-64|White|College degree,economy_retro,Gotten much better,0.12812130216691098,3648.0,survey
+Male|45-64|White|College degree,economy_retro,Gotten somewhat better,0.25749555436996435,3648.0,survey
+Male|45-64|White|College degree,economy_retro,Stayed about the same,0.142041246013197,3648.0,survey
+Male|45-64|White|College degree,economy_retro,Gotten somewhat worse,0.2026644881947645,3648.0,survey
+Male|45-64|White|College degree,economy_retro,Gotten much worse,0.26967740925516326,3648.0,survey
+Male|45-64|White|High school or less,economy_retro,Gotten much better,0.04172334624719225,1657.0,survey
+Male|45-64|White|High school or less,economy_retro,Gotten somewhat better,0.1214362463809768,1657.0,survey
+Male|45-64|White|High school or less,economy_retro,Stayed about the same,0.1423636265317908,1657.0,survey
+Male|45-64|White|High school or less,economy_retro,Gotten somewhat worse,0.22588678055968495,1657.0,survey
+Male|45-64|White|High school or less,economy_retro,Gotten much worse,0.4685900002803551,1657.0,survey
+Male|45-64|White|Some college,economy_retro,Gotten much better,0.07780098875673624,2703.0,survey
+Male|45-64|White|Some college,economy_retro,Gotten somewhat better,0.17699524985899973,2703.0,survey
+Male|45-64|White|Some college,economy_retro,Stayed about the same,0.1135787121022363,2703.0,survey
+Male|45-64|White|Some college,economy_retro,Gotten somewhat worse,0.20987658752665642,2703.0,survey
+Male|45-64|White|Some college,economy_retro,Gotten much worse,0.4217484617553713,2703.0,survey
+Male|65+|Black|College degree,economy_retro,Gotten much better,0.21712626425270595,232.0,survey
+Male|65+|Black|College degree,economy_retro,Gotten somewhat better,0.5067379269488108,232.0,survey
+Male|65+|Black|College degree,economy_retro,Stayed about the same,0.13637679956003718,232.0,survey
+Male|65+|Black|College degree,economy_retro,Gotten somewhat worse,0.10264842340342739,232.0,survey
+Male|65+|Black|College degree,economy_retro,Gotten much worse,0.037110585835018695,232.0,survey
+Male|65+|Black|High school or less,economy_retro,Gotten much better,0.20890323643961067,128.0,survey
+Male|65+|Black|High school or less,economy_retro,Gotten somewhat better,0.2935700451947733,128.0,survey
+Male|65+|Black|High school or less,economy_retro,Stayed about the same,0.2109298044913298,128.0,survey
+Male|65+|Black|High school or less,economy_retro,Gotten somewhat worse,0.20285449268455802,128.0,survey
+Male|65+|Black|High school or less,economy_retro,Gotten much worse,0.08374242118972822,128.0,survey
+Male|65+|Black|Some college,economy_retro,Gotten much better,0.16534904736068556,283.0,survey
+Male|65+|Black|Some college,economy_retro,Gotten somewhat better,0.4281668401555698,283.0,survey
+Male|65+|Black|Some college,economy_retro,Stayed about the same,0.20174512033315495,283.0,survey
+Male|65+|Black|Some college,economy_retro,Gotten somewhat worse,0.12708204945935306,283.0,survey
+Male|65+|Black|Some college,economy_retro,Gotten much worse,0.07765694269123675,283.0,survey
+Male|65+|Hispanic|College degree,economy_retro,Gotten much better,0.12536371922637432,153.0,survey
+Male|65+|Hispanic|College degree,economy_retro,Gotten somewhat better,0.22958145850990233,153.0,survey
+Male|65+|Hispanic|College degree,economy_retro,Stayed about the same,0.1681520355783902,153.0,survey
+Male|65+|Hispanic|College degree,economy_retro,Gotten somewhat worse,0.23424376280834489,153.0,survey
+Male|65+|Hispanic|College degree,economy_retro,Gotten much worse,0.24265902387698823,153.0,survey
+Male|65+|Hispanic|High school or less,economy_retro,Gotten much better,0.1121883130871785,59.0,survey
+Male|65+|Hispanic|High school or less,economy_retro,Gotten somewhat better,0.2867093114014659,59.0,survey
+Male|65+|Hispanic|High school or less,economy_retro,Stayed about the same,0.1360918668300155,59.0,survey
+Male|65+|Hispanic|High school or less,economy_retro,Gotten somewhat worse,0.3264838811193221,59.0,survey
+Male|65+|Hispanic|High school or less,economy_retro,Gotten much worse,0.13852662756201806,59.0,survey
+Male|65+|Hispanic|Some college,economy_retro,Gotten much better,0.12596226753107445,127.0,survey
+Male|65+|Hispanic|Some college,economy_retro,Gotten somewhat better,0.27017402817586594,127.0,survey
+Male|65+|Hispanic|Some college,economy_retro,Stayed about the same,0.10892416877105175,127.0,survey
+Male|65+|Hispanic|Some college,economy_retro,Gotten somewhat worse,0.1278409352437705,127.0,survey
+Male|65+|Hispanic|Some college,economy_retro,Gotten much worse,0.3670986002782373,127.0,survey
+Male|65+|Other|College degree,economy_retro,Gotten much better,0.1483496894604969,336.0,survey
+Male|65+|Other|College degree,economy_retro,Gotten somewhat better,0.2529549947356175,336.0,survey
+Male|65+|Other|College degree,economy_retro,Stayed about the same,0.12171482758239771,336.0,survey
+Male|65+|Other|College degree,economy_retro,Gotten somewhat worse,0.2187053668009826,336.0,survey
+Male|65+|Other|College degree,economy_retro,Gotten much worse,0.25827512142050524,336.0,survey
+Male|65+|Other|High school or less,economy_retro,Gotten much better,0.04513232722821618,77.0,survey
+Male|65+|Other|High school or less,economy_retro,Gotten somewhat better,0.12470024840765204,77.0,survey
+Male|65+|Other|High school or less,economy_retro,Stayed about the same,0.22266079593067822,77.0,survey
+Male|65+|Other|High school or less,economy_retro,Gotten somewhat worse,0.2636367033602978,77.0,survey
+Male|65+|Other|High school or less,economy_retro,Gotten much worse,0.34386992507315567,77.0,survey
+Male|65+|Other|Some college,economy_retro,Gotten much better,0.057119127748631135,215.0,survey
+Male|65+|Other|Some college,economy_retro,Gotten somewhat better,0.18618393461014213,215.0,survey
+Male|65+|Other|Some college,economy_retro,Stayed about the same,0.13085302576992835,215.0,survey
+Male|65+|Other|Some college,economy_retro,Gotten somewhat worse,0.14991422759890452,215.0,survey
+Male|65+|Other|Some college,economy_retro,Gotten much worse,0.4759296842723939,215.0,survey
+Male|65+|White|College degree,economy_retro,Gotten much better,0.1768344871542042,2384.0,survey
+Male|65+|White|College degree,economy_retro,Gotten somewhat better,0.24246879214961078,2384.0,survey
+Male|65+|White|College degree,economy_retro,Stayed about the same,0.10632233650781073,2384.0,survey
+Male|65+|White|College degree,economy_retro,Gotten somewhat worse,0.19473634673178744,2384.0,survey
+Male|65+|White|College degree,economy_retro,Gotten much worse,0.2796380374565869,2384.0,survey
+Male|65+|White|High school or less,economy_retro,Gotten much better,0.07730584431037078,1830.0,survey
+Male|65+|White|High school or less,economy_retro,Gotten somewhat better,0.12816361664001016,1830.0,survey
+Male|65+|White|High school or less,economy_retro,Stayed about the same,0.10898645784350441,1830.0,survey
+Male|65+|White|High school or less,economy_retro,Gotten somewhat worse,0.2632399211626093,1830.0,survey
+Male|65+|White|High school or less,economy_retro,Gotten much worse,0.42230416004350535,1830.0,survey
+Male|65+|White|Some college,economy_retro,Gotten much better,0.09495380483401807,2216.0,survey
+Male|65+|White|Some college,economy_retro,Gotten somewhat better,0.17403643802825025,2216.0,survey
+Male|65+|White|Some college,economy_retro,Stayed about the same,0.1006791811932469,2216.0,survey
+Male|65+|White|Some college,economy_retro,Gotten somewhat worse,0.23451074950642475,2216.0,survey
+Male|65+|White|Some college,economy_retro,Gotten much worse,0.3958198264380601,2216.0,survey

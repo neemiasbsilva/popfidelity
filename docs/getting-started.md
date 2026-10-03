@@ -61,11 +61,20 @@ long table with `pf.Cells.from_long`, read a whole file with
 `popfidelity.io.read_cells`, or aggregate respondents with
 `popfidelity.aggregate.survey_cells`.
 
-Subgroups come from facets, the demographic families each cell belongs to:
+Subgroups come from facets, the demographic families each cell belongs to. The
+package ships the CES example: 96 cells of the Cooperative Election Study 2024,
+labelled by gender, age, race and education, the answers of a small local model,
+and the questions and facets that describe them. `examples.path` finds its files:
 
 ```python
-spec = pf.read_facets("examples/ces/facets.yaml")
-facets = spec.from_labels(survey.labels)
+from popfidelity import examples
+from popfidelity.io import read_cells
+
+ces = examples.path("ces")
+questions = pf.read_questions(ces / "questions.yaml")
+survey = read_cells(ces / "survey_cells.csv", questions)["ideo5"]
+model = read_cells(ces / "model_cells.csv", questions, mode="ntp")["ideo5"]
+facets = pf.read_facets(ces / "facets.yaml").from_labels(survey.labels)
 groups = pf.score_groups(survey, model, facets)
 ```
 
@@ -80,6 +89,9 @@ toy <- example_toy()
 pfs_score(toy$survey, toy$M2, pfs_variant("tied", round_pairs = 10, based_on = "default"))
 ```
 
+`example_path("ces", "survey_cells.csv")` finds the same CES files as `examples.path`
+in Python.
+
 The R functions mirror the Python ones with a family prefix: `pfs_`, `metric_`,
 `align_`, `dispersion_`, `structure_`, `baseline_`, `uncertainty_` and
 `reliability_`. Both packages call the same Rust code, and the parity check compares
@@ -87,15 +99,31 @@ their tables at 1e-12.
 
 ## Score from the command line
 
+`fetch-example ces` writes the bundled CES files to a folder:
+
 ```bash
+popfidelity fetch-example ces --dest ces
 popfidelity score \
-    --survey examples/ces/data/survey_cells.csv \
-    --model examples/ces/results/ollama-qwen3-vl-2b/model_cells.csv \
-    --questions examples/ces/questions.yaml \
-    --facets examples/ces/facets.yaml \
+    --survey ces/survey_cells.csv \
+    --model ces/model_cells.csv \
+    --questions ces/questions.yaml \
+    --facets ces/facets.yaml \
     --min-valid 20 --out scores
 popfidelity report --groups scores/groups.csv --out scores/report.md
 ```
 
 `score` writes `groups.csv`, `cells.csv` and `overall.csv`, plus `paired.csv` with
 `--base-source` and `bootstrap.csv` with `--bootstrap`.
+
+## Run the examples
+
+The packages ship only the toy and CES files above. The [examples](examples.md),
+with their fetch scripts, elicitation configurations and scored tables, live in the
+repository, so they run from a clone:
+
+```bash
+git clone https://github.com/neemiasbsilva/popfidelity
+cd popfidelity
+```
+
+Each example's README gives its commands, run from the root of the clone.

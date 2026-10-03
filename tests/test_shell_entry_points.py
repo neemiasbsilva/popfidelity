@@ -51,7 +51,7 @@ def test_the_version_bump_rejects_malformed_versions(repo_root: Path) -> None:
     assert "expected a version" in result.stderr
 
 
-def test_the_r_package_copies_match_their_sources(repo_root: Path) -> None:
+def test_the_bundled_copies_match_their_sources(repo_root: Path) -> None:
     result = subprocess.run(
         [str(repo_root / "scripts" / "r_sync.sh"), "--check"],
         capture_output=True,

@@ -1,0 +1,12 @@
+schema_version: 1
+families:
+  - name: gender
+    levels: [Female, Male]
+  - name: age
+    levels: [18-29, 30-44, 45-64, 65+]
+  - name: race
+    levels: [White, Black, Hispanic, Other]
+  - name: education
+    levels: [High school or less, Some college, College degree]
+labels:
+  pattern: "^(?P<gender>[^|]+)\\|(?P<age>[^|]+)\\|(?P<race>[^|]+)\\|(?P<education>[^|]+)$"

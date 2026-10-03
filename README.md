@@ -6,7 +6,7 @@
 ![uv](https://img.shields.io/badge/uv-locked-DE5FE9?logo=uv&logoColor=white)
 ![Ruff](https://img.shields.io/badge/Ruff-passing-D7FF64?logo=ruff&logoColor=black)
 ![mypy](https://img.shields.io/badge/mypy-strict-2A6DB2)
-![tests](https://img.shields.io/badge/tests-165-4c1)
+![tests](https://img.shields.io/badge/tests-171-4c1)
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.36253-B31B1B)](https://arxiv.org/abs/2609.36253)
 
@@ -75,18 +75,18 @@ Python:
 
 ```python
 import popfidelity as pf
-from popfidelity.examples import toy
+from popfidelity import examples
 from popfidelity.io import read_cells
 
-cells = toy()
+cells = examples.toy()
 scores = pf.score(cells["survey"], cells["M2"], pf.Variant(round_pairs=10))
 print(scores["pfs"], scores["binding_component"])
 
-questions = pf.read_questions("examples/ces/questions.yaml")
-survey = read_cells("examples/ces/data/survey_cells.csv", questions)["ideo5"]
-results = "examples/ces/results/ollama-qwen3-vl-2b/model_cells.csv"
-model = read_cells(results, questions, mode="ntp")["ideo5"]
-facets = pf.read_facets("examples/ces/facets.yaml").from_labels(survey.labels)
+ces = examples.path("ces")
+questions = pf.read_questions(ces / "questions.yaml")
+survey = read_cells(ces / "survey_cells.csv", questions)["ideo5"]
+model = read_cells(ces / "model_cells.csv", questions, mode="ntp")["ideo5"]
+facets = pf.read_facets(ces / "facets.yaml").from_labels(survey.labels)
 groups = pf.score_groups(survey, model, facets)
 ```
 
@@ -97,22 +97,24 @@ library(popfidelity)
 toy <- example_toy()
 pfs_score(toy$survey, toy$M2)$pfs
 
-questions <- read_questions("examples/ces/questions.yaml")
-survey <- read_cells("examples/ces/data/survey_cells.csv", questions)$ideo5
-results <- "examples/ces/results/ollama-qwen3-vl-2b/model_cells.csv"
-model <- read_cells(results, questions, mode = "ntp")$ideo5
-groups <- pfs_score_groups(survey, model, read_facets("examples/ces/facets.yaml"))
+questions <- read_questions(example_path("ces", "questions.yaml"))
+survey <- read_cells(example_path("ces", "survey_cells.csv"), questions)$ideo5
+model <- read_cells(example_path("ces", "model_cells.csv"), questions, mode = "ntp")$ideo5
+groups <- pfs_score_groups(survey, model, read_facets(example_path("ces", "facets.yaml")))
 ```
 
 Command line:
 
 ```bash
-popfidelity elicit --config examples/ces/elicit/ollama.yaml --limit 8
-popfidelity aggregate records --config examples/ces/elicit/ollama.yaml --out model_cells.csv
-popfidelity score --survey examples/ces/data/survey_cells.csv --model model_cells.csv \
-    --questions examples/ces/questions.yaml --facets examples/ces/facets.yaml --out scores
+popfidelity fetch-example ces --dest ces
+popfidelity score --survey ces/survey_cells.csv --model ces/model_cells.csv \
+    --questions ces/questions.yaml --facets ces/facets.yaml --out scores
 popfidelity report --groups scores/groups.csv
 ```
+
+The quickstart reads the toy cells and the CES files that ship with the packages:
+96 cells of the Cooperative Election Study 2024, the answers of a small local model,
+and the questions and facets that describe them.
 
 ## Asking models
 
@@ -128,7 +130,21 @@ endpoint returns them and samples full answers otherwise.
 | `anthropic`, `google` | Claude and Gemini, full answers |
 | `transformers` | a local Hugging Face model, exact next-token probabilities |
 
+The CES example has a configuration for each backend. It reads the respondents and
+questions kept in the repository, so it runs from a clone:
+
+```bash
+git clone https://github.com/neemiasbsilva/popfidelity
+cd popfidelity
+popfidelity elicit --config examples/ces/elicit/ollama.yaml --limit 8
+popfidelity aggregate records --config examples/ces/elicit/ollama.yaml --out model_cells.csv
+```
+
 ## Examples
+
+The examples live in the repository with their fetch scripts, elicitation
+configurations and scored tables. Only the toy and CES files of the quickstart ship
+with the packages, so the rest runs from a clone, with commands given from its root.
 
 | Example | Survey | Model answers |
 | --- | --- | --- |

@@ -31,4 +31,6 @@ the other measures.
 
 ::: popfidelity.io
 
+::: popfidelity.examples
+
 ::: popfidelity.plot

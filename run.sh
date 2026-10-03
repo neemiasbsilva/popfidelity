@@ -15,7 +15,7 @@ Usage:
   ./run.sh crosscheck [arguments...]       recompute the paper's tables from its repository
   ./run.sh docs                            build the documentation site into site/
   ./run.sh examples                        rescore the toy and CES examples into their folders
-  ./run.sh sync                            copy the core and the toy data into the R package
+  ./run.sh sync                            copy the core and the example files into the packages
 
 The Python commands run through uv on the locked environment; the R package
 needs R 4.2 or newer with Cargo, as r/DESCRIPTION states.

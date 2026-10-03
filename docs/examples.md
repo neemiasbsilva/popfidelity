@@ -1,5 +1,19 @@
 # Examples
 
+The examples live in the
+[repository](https://github.com/neemiasbsilva/popfidelity/tree/main/examples) with
+their fetch scripts, elicitation configurations and scored tables. The Python and R
+packages ship only the toy and CES files that the
+[quickstart](getting-started.md) reads, so running an example end to end needs a
+clone:
+
+```bash
+git clone https://github.com/neemiasbsilva/popfidelity
+cd popfidelity
+```
+
+Each example's README gives its commands, run from the root of the clone.
+
 | Example | Survey | Model answers | Shows |
 | --- | --- | --- | --- |
 | [Toy](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/toy) | the paper's toy cells | models M1 to M3 | equal accuracy, different fidelity |
