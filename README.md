@@ -140,6 +140,15 @@ popfidelity elicit --config examples/ces/elicit/ollama.yaml --limit 8
 popfidelity aggregate records --config examples/ces/elicit/ollama.yaml --out model_cells.csv
 ```
 
+Add `--token-count` to project and verify spend before and after a run: the Anthropic
+and OpenAI-compatible backends report an exact or `tiktoken`-estimated input token count
+per pending prompt (no call made) and the actual input/output tokens billed once the run
+finishes, read back from each question's `manifest.json`.
+
+```bash
+popfidelity elicit --config examples/ces/elicit/openai.yaml --limit 8 --token-count
+```
+
 ## Examples
 
 The examples live in the repository with their fetch scripts, elicitation

@@ -8,14 +8,14 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, dataclass
 from datetime import UTC, datetime
 from functools import partial
-from typing import Any
+from typing import Any, cast
 
 import pandas as pd
 
 from .. import _core
 from ..questions import Mode, Question, read_questions
 from . import backends
-from .backends.base import Backend
+from .backends.base import Backend, TokenUsage
 from .config import ElicitConfig
 from .parser import attempt_seed, parse_full_answer, replicate_seed, sha256_text
 from .prompts import PromptRecord, prompt_records
@@ -34,6 +34,63 @@ class RunSummary:
     failed: int
     probe_mass: float | None
     note: str = ""
+
+
+@dataclass(frozen=True, slots=True)
+class TokenEstimate:
+    """A pre-run token projection for one question and mode; `max_tokens`/`attempts` echo the `fa:`
+    config driving the worst case.
+    """
+
+    question: str
+    mode: Mode
+    prompts: int
+    pending: int
+    input_tokens_low: int | None
+    input_tokens_high: int | None
+    output_tokens_low: int | None
+    output_tokens_high: int | None
+    max_tokens: int
+    attempts: int
+    lenient_parser: bool
+    note: str = ""
+
+
+def _usage_from(backend: Backend) -> TokenUsage | None:
+    getter = getattr(backend, "last_usage", None)
+    return getter() if getter is not None else None
+
+
+def _sum_usage(entries: Sequence[TokenUsage]) -> dict[str, int] | None:
+    if not entries:
+        return None
+    return {
+        "input_tokens": sum(entry.input_tokens for entry in entries),
+        "output_tokens": sum(entry.output_tokens for entry in entries),
+        "cache_creation_input_tokens": sum(entry.cache_creation_input_tokens for entry in entries),
+        "cache_read_input_tokens": sum(entry.cache_read_input_tokens for entry in entries),
+    }
+
+
+def _aggregate_usage(
+    store: RecordStore, question: str, modes: Sequence[Mode]
+) -> dict[str, int] | None:
+    totals = {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+    }
+    seen = False
+    for mode in modes:
+        for record in store.latest(question, mode).values():
+            usage = record.get("usage")
+            if not usage:
+                continue
+            seen = True
+            for key in totals:
+                totals[key] += usage.get(key, 0)
+    return totals if seen else None
 
 
 def _now() -> str:
@@ -70,9 +127,11 @@ def _ntp_record(
 ) -> dict[str, Any]:
     started = time.perf_counter()
     seed = replicate_seed(config.seed, config.replicate)
+    usage = None
     try:
         result = backend.ntp(record.text, question, seed=seed)
         error = None
+        usage = _usage_from(backend)
     except Exception as failure:
         result = None
         error = f"{type(failure).__name__}: {failure}"
@@ -91,6 +150,7 @@ def _ntp_record(
         else {"mass": result.mass, "shares": result.shares, "top_token": result.top_token},
         "seed": seed,
         "attempt_count": 1,
+        "usage": _sum_usage([usage] if usage else []),
         "duration_ms": round(1000 * (time.perf_counter() - started), 3),
     }
 
@@ -103,6 +163,7 @@ def _fa_record(
     history: list[dict[str, Any]] = []
     answer: str | None = None
     error: str | None = None
+    usages: list[TokenUsage] = []
     for attempt in range(attempts):
         draw = attempt_seed(record.prompt_id, attempt, seed)
         try:
@@ -116,8 +177,19 @@ def _fa_record(
             error = f"{type(failure).__name__}: {failure}"
             history.append({"index": attempt, "seed": draw, "error": error})
             continue
+        usage = _usage_from(backend)
+        if usage is not None:
+            usages.append(usage)
         parsed = parse_full_answer(text, question, lenient=config.lenient_parser)
-        history.append({"index": attempt, "seed": draw, "raw_text": text, "parsed": parsed})
+        history.append(
+            {
+                "index": attempt,
+                "seed": draw,
+                "raw_text": text,
+                "parsed": parsed,
+                "usage": _sum_usage([usage] if usage else []),
+            }
+        )
         if parsed is not None:
             answer = parsed
             break
@@ -132,6 +204,7 @@ def _fa_record(
         "seed": history[0]["seed"] if history else None,
         "attempt_count": len(history),
         "attempts": history,
+        "usage": _sum_usage(usages),
         "duration_ms": round(1000 * (time.perf_counter() - started), 3),
     }
 
@@ -273,6 +346,7 @@ def run(
                 },
                 "backend": endpoint.describe(),
                 "capabilities": asdict(endpoint.capabilities()),
+                "usage": _aggregate_usage(store, name, [mode for mode in chosen if mode in plan]),
                 "respondents": os.path.relpath(
                     config.respondents, store.manifest_path(name).parent
                 ),
@@ -284,3 +358,88 @@ def run(
             },
         )
     return summaries
+
+
+def estimate(
+    config: ElicitConfig,
+    *,
+    limit: int | None = None,
+    modes: Sequence[Mode] | None = None,
+    retry_failed: bool = False,
+    backend: Backend | None = None,
+) -> list[TokenEstimate]:
+    """Projects input/output tokens for the pending prompts of every configured question and mode,
+    without calling the backend to answer them. `_low` assumes the first `fa` attempt parses;
+    `_high` assumes every attempt is spent. `ntp` always costs one token, so low equals high.
+    """
+    questions = read_questions(config.questions)
+    names = config.ask or tuple(questions)
+    people = _respondents(config)
+    if limit is not None:
+        people = people.head(limit)
+    chosen = tuple(modes or config.modes)
+    store = RecordStore(config.records, config.run)
+    endpoint = backend if backend is not None else backends.create(config.backend)
+    counter = getattr(endpoint, "count_tokens", None)
+    results: list[TokenEstimate] = []
+    for name in names:
+        question = questions[name]
+        for mode in chosen:
+            records = prompt_records(
+                people, config.context, question, mode, respondent=config.respondent
+            )
+            finished = store.done(name, mode, retry_failed=retry_failed)
+            pending = [record for record in records if record.prompt_id not in finished]
+            per_prompt = None if counter is None else [counter(record.text) for record in pending]
+            if per_prompt is None or any(count is None for count in per_prompt):
+                results.append(
+                    TokenEstimate(
+                        name,
+                        mode,
+                        len(records),
+                        len(pending),
+                        None,
+                        None,
+                        None,
+                        None,
+                        config.fa_max_tokens,
+                        config.fa_attempts,
+                        config.lenient_parser,
+                        "backend has no count_tokens (or tiktoken isn't installed)",
+                    )
+                )
+                continue
+            single = sum(cast(list[int], per_prompt))
+            if mode == "ntp":
+                results.append(
+                    TokenEstimate(
+                        name,
+                        mode,
+                        len(records),
+                        len(pending),
+                        single,
+                        single,
+                        len(pending),
+                        len(pending),
+                        config.fa_max_tokens,
+                        config.fa_attempts,
+                        config.lenient_parser,
+                    )
+                )
+                continue
+            results.append(
+                TokenEstimate(
+                    name,
+                    mode,
+                    len(records),
+                    len(pending),
+                    single,
+                    single * config.fa_attempts,
+                    len(pending) * config.fa_max_tokens,
+                    len(pending) * config.fa_max_tokens * config.fa_attempts,
+                    config.fa_max_tokens,
+                    config.fa_attempts,
+                    config.lenient_parser,
+                )
+            )
+    return results

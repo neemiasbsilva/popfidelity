@@ -15,6 +15,7 @@ from popfidelity.elicit import (
     ContextItem,
     RecordStore,
     build_prompt,
+    estimate,
     parse_full_answer,
     profile_ids,
     prompt_records,
@@ -24,7 +25,8 @@ from popfidelity.elicit import (
     strip_reasoning,
 )
 from popfidelity.elicit.backends import option_shares
-from popfidelity.elicit.backends.base import Capabilities, NtpResult
+from popfidelity.elicit.backends.anthropic import AnthropicBackend
+from popfidelity.elicit.backends.base import Capabilities, NtpResult, TokenUsage
 from popfidelity.elicit.backends.openai_compatible import OpenAICompatibleBackend
 from popfidelity.elicit.config import BackendConfig, expand
 from popfidelity.elicit.parser import attempt_seed, replicate_seed
@@ -101,6 +103,14 @@ def test_the_parser_reads_the_first_line_like_the_paper_and_optionally_leniently
     assert parse_full_answer("<think>hmm</think>A. Very happy", HAPPY) == "A. Very happy"
     assert parse_full_answer("2", POLITICS) == "2"
     assert strip_reasoning("<think>never closes") == ""
+
+
+def test_the_parser_strips_a_restated_answer_label_from_chat_models() -> None:
+    assert parse_full_answer("Answer: B. Quite happy", HAPPY) == "B. Quite happy"
+    assert parse_full_answer("answer -B. Quite happy", HAPPY) == "B. Quite happy"
+    assert parse_full_answer("Answer:  **B. Quite happy**", HAPPY, lenient=True) == "B. Quite happy"
+    assert parse_full_answer("Answer: B", HAPPY, lenient=True) == "B. Quite happy"
+    assert parse_full_answer("Answers: B. Quite happy", HAPPY) is None
 
 
 def test_seeds_are_stable_and_replicates_shift_them() -> None:
@@ -245,6 +255,7 @@ class FakeCompletions:
     def __init__(self, reject: set[str]) -> None:
         self.reject = reject
         self.sent: list[dict[str, Any]] = []
+        self.usage: Any = None
 
     def create(self, **arguments: Any) -> Any:
         self.sent.append(arguments)
@@ -260,18 +271,23 @@ class FakeCompletions:
             ]
             content = [SimpleNamespace(top_logprobs=tops)]
             return SimpleNamespace(
-                choices=[SimpleNamespace(logprobs=SimpleNamespace(content=content))]
+                choices=[SimpleNamespace(logprobs=SimpleNamespace(content=content))],
+                usage=self.usage,
             )
         if "prompt" in arguments and arguments.get("logprobs"):
             table = [{" A": math.log(0.3), " D": math.log(0.3)}]
             return SimpleNamespace(
-                choices=[SimpleNamespace(logprobs=SimpleNamespace(top_logprobs=table))]
+                choices=[SimpleNamespace(logprobs=SimpleNamespace(top_logprobs=table))],
+                usage=self.usage,
             )
         if "messages" in arguments:
             return SimpleNamespace(
-                choices=[SimpleNamespace(message=SimpleNamespace(content="C. Not very happy"))]
+                choices=[SimpleNamespace(message=SimpleNamespace(content="C. Not very happy"))],
+                usage=self.usage,
             )
-        return SimpleNamespace(choices=[SimpleNamespace(text=" A. Very happy")])
+        return SimpleNamespace(
+            choices=[SimpleNamespace(text=" A. Very happy")], usage=self.usage
+        )
 
 
 def fake_client(reject: set[str] | None = None) -> Any:
@@ -321,3 +337,119 @@ def test_record_store_keeps_the_latest_record_per_prompt(tmp_path: Path) -> None
     assert store.latest("q", "fa")["p"]["status"] == "ok"
     store.append({"question": "q", "mode": "fa", "prompt_id": "x", "status": "failed"})
     assert store.done("q", "fa", retry_failed=True) == {"p"}
+
+
+def test_openai_backend_reports_usage_from_the_response(monkeypatch: pytest.MonkeyPatch) -> None:
+    client = fake_client()
+    client.chat.completions.usage = SimpleNamespace(prompt_tokens=11, completion_tokens=3)
+    backend = OpenAICompatibleBackend(
+        BackendConfig(kind="openai_compatible", model="m", preset="ollama"), client=client
+    )
+    assert backend.last_usage() is None
+    backend.full_answer("prompt", seed=1, temperature=0.7, max_tokens=8)
+    assert backend.last_usage() == TokenUsage(input_tokens=11, output_tokens=3)
+
+
+def test_openai_backend_counts_tokens_with_tiktoken() -> None:
+    pytest.importorskip("tiktoken")
+    backend = OpenAICompatibleBackend(
+        BackendConfig(kind="openai_compatible", model="gpt-4.1-mini", preset="openai"),
+        client=fake_client(),
+    )
+    assert backend.count_tokens("hello world") == 2
+
+
+def test_openai_backend_count_tokens_is_none_without_tiktoken(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import builtins
+
+    real_import = builtins.__import__
+
+    def blocked(name: str, *args: Any, **kwargs: Any) -> Any:
+        if name == "tiktoken":
+            raise ImportError("no tiktoken here")
+        return real_import(name, *args, **kwargs)
+
+    monkeypatch.setattr(builtins, "__import__", blocked)
+    backend = OpenAICompatibleBackend(
+        BackendConfig(kind="openai_compatible", model="m", preset="openai"), client=fake_client()
+    )
+    assert backend.count_tokens("hello world") is None
+
+
+class FakeAnthropicMessages:
+    def __init__(self) -> None:
+        self.sent: list[dict[str, Any]] = []
+
+    def create(self, **arguments: Any) -> Any:
+        self.sent.append(arguments)
+        return SimpleNamespace(
+            content=[SimpleNamespace(type="text", text="C. Not very happy")],
+            stop_reason="end_turn",
+            usage=SimpleNamespace(
+                input_tokens=20,
+                output_tokens=5,
+                cache_creation_input_tokens=0,
+                cache_read_input_tokens=15,
+            ),
+        )
+
+    def count_tokens(self, **arguments: Any) -> Any:
+        return SimpleNamespace(input_tokens=42)
+
+
+def test_anthropic_backend_counts_tokens_and_reports_usage() -> None:
+    client = SimpleNamespace(messages=FakeAnthropicMessages())
+    backend = AnthropicBackend(
+        BackendConfig(kind="anthropic", model="claude-haiku-4-5"), client=client
+    )
+    assert backend.count_tokens("hello world") == 42
+    assert backend.last_usage() is None
+    text = backend.full_answer("hello world", seed=None, temperature=None, max_tokens=64)
+    assert text == "C. Not very happy"
+    assert backend.last_usage() == TokenUsage(
+        input_tokens=20, output_tokens=5, cache_creation_input_tokens=0, cache_read_input_tokens=15
+    )
+
+
+class CountingBackend:
+    """A fake backend that only offers `count_tokens`, for `estimate()` tests."""
+
+    def capabilities(self) -> Capabilities:
+        return Capabilities(False, 0, False, False, "fake")
+
+    def ntp(self, prompt: str, question: pf.Question, *, seed: int | None) -> NtpResult:
+        raise AssertionError("estimate() must not call the backend to answer prompts")
+
+    def full_answer(
+        self, prompt: str, *, seed: int | None, temperature: float | None, max_tokens: int
+    ) -> str:
+        raise AssertionError("estimate() must not call the backend to answer prompts")
+
+    def describe(self) -> dict[str, Any]:
+        return {"kind": "counting-fake"}
+
+    def count_tokens(self, text: str) -> int:
+        return len(text.split())
+
+
+def test_estimate_projects_tokens_without_calling_the_backend(tmp_path: Path) -> None:
+    config = read_config(write_config(tmp_path, modes="[fa]"))
+    results = estimate(config, backend=CountingBackend())
+    assert len(results) == 1
+    only = results[0]
+    assert (only.question, only.mode, only.prompts, only.pending) == ("happy", "fa", 6, 6)
+    assert only.max_tokens == 8
+    assert only.attempts == 4
+    assert only.input_tokens_low is not None
+    assert only.input_tokens_high == only.input_tokens_low * 4
+    assert only.output_tokens_low == 6 * 8
+    assert only.output_tokens_high == 6 * 8 * 4
+
+
+def test_estimate_without_a_counter_reports_no_token_totals(tmp_path: Path) -> None:
+    config = read_config(write_config(tmp_path, modes="[fa]"))
+    results = estimate(config, backend=FakeBackend())
+    assert results[0].input_tokens_low is None
+    assert "no count_tokens" in results[0].note
