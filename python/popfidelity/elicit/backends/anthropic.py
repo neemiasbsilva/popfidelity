@@ -56,11 +56,17 @@ class AnthropicBackend:
             extra_body=extra or None,
         )
         usage = getattr(response, "usage", None)
-        self._last_usage = None if usage is None else TokenUsage(
-            input_tokens=int(getattr(usage, "input_tokens", 0) or 0),
-            output_tokens=int(getattr(usage, "output_tokens", 0) or 0),
-            cache_creation_input_tokens=int(getattr(usage, "cache_creation_input_tokens", 0) or 0),
-            cache_read_input_tokens=int(getattr(usage, "cache_read_input_tokens", 0) or 0),
+        self._last_usage = (
+            None
+            if usage is None
+            else TokenUsage(
+                input_tokens=int(getattr(usage, "input_tokens", 0) or 0),
+                output_tokens=int(getattr(usage, "output_tokens", 0) or 0),
+                cache_creation_input_tokens=int(
+                    getattr(usage, "cache_creation_input_tokens", 0) or 0
+                ),
+                cache_read_input_tokens=int(getattr(usage, "cache_read_input_tokens", 0) or 0),
+            )
         )
         if getattr(response, "stop_reason", None) == "refusal":
             return ""

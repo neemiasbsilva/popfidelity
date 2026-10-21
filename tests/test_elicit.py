@@ -285,9 +285,7 @@ class FakeCompletions:
                 choices=[SimpleNamespace(message=SimpleNamespace(content="C. Not very happy"))],
                 usage=self.usage,
             )
-        return SimpleNamespace(
-            choices=[SimpleNamespace(text=" A. Very happy")], usage=self.usage
-        )
+        return SimpleNamespace(choices=[SimpleNamespace(text=" A. Very happy")], usage=self.usage)
 
 
 def fake_client(reject: set[str] | None = None) -> Any:

@@ -141,9 +141,13 @@ class OpenAICompatibleBackend:
                 self.dropped.update(blocked)
                 continue
             usage = getattr(response, "usage", None)
-            self._last_usage = None if usage is None else TokenUsage(
-                input_tokens=int(getattr(usage, "prompt_tokens", 0) or 0),
-                output_tokens=int(getattr(usage, "completion_tokens", 0) or 0),
+            self._last_usage = (
+                None
+                if usage is None
+                else TokenUsage(
+                    input_tokens=int(getattr(usage, "prompt_tokens", 0) or 0),
+                    output_tokens=int(getattr(usage, "completion_tokens", 0) or 0),
+                )
             )
             return response
 
