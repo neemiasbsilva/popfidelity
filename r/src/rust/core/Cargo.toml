@@ -1,6 +1,6 @@
 [package]
 name = "popfidelity"
-version = "0.1.1"
+version = "0.1.2"
 authors = ["Neemias B. da Silva <neemiasbsilva@gmail.com>"]
 edition = "2024"
 rust-version = "1.85"
