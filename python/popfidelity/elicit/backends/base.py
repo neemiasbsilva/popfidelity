@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import math
+import threading
 from collections.abc import Iterable
 from dataclasses import dataclass, field
 from typing import Any, Protocol
@@ -28,6 +29,14 @@ class TokenUsage:
     output_tokens: int
     cache_creation_input_tokens: int = 0
     cache_read_input_tokens: int = 0
+
+
+class LastUsage(threading.local):
+    """The usage of a backend's latest call, kept per thread so that concurrent workers each read
+    the usage of their own call.
+    """
+
+    last: TokenUsage | None = None
 
 
 @dataclass(frozen=True, slots=True)

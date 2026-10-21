@@ -5,7 +5,7 @@ from typing import Any
 
 from ...questions import Question
 from ..config import BackendConfig
-from .base import Capabilities, NtpResult, TokenUsage
+from .base import Capabilities, LastUsage, NtpResult, TokenUsage
 
 
 class AnthropicBackend:
@@ -26,7 +26,7 @@ class AnthropicBackend:
                 max_retries=int(config.options.get("max_retries", 5)),
             )
         self.client = client
-        self._last_usage: TokenUsage | None = None
+        self._usage = LastUsage()
 
     def capabilities(self) -> Capabilities:
         """No log-probabilities and no seed; temperature only where the model accepts it."""
@@ -40,6 +40,7 @@ class AnthropicBackend:
 
     def ntp(self, prompt: str, question: Question, *, seed: int | None) -> NtpResult:
         """Always degenerate: the runner then elicits full answers only."""
+        self._usage.last = None
         return NtpResult(0.0, None)
 
     def full_answer(
@@ -56,7 +57,7 @@ class AnthropicBackend:
             extra_body=extra or None,
         )
         usage = getattr(response, "usage", None)
-        self._last_usage = (
+        self._usage.last = (
             None
             if usage is None
             else TokenUsage(
@@ -77,8 +78,8 @@ class AnthropicBackend:
         )
 
     def last_usage(self) -> TokenUsage | None:
-        """Tokens billed by the most recent `full_answer` call."""
-        return self._last_usage
+        """Tokens billed by this thread's most recent `full_answer` call."""
+        return self._usage.last
 
     def count_tokens(self, text: str) -> int | None:
         """Exact input token count for a prompt, via the Messages token-counting endpoint."""

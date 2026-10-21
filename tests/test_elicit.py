@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import math
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from types import SimpleNamespace
 from typing import Any
@@ -348,6 +349,27 @@ def test_openai_backend_reports_usage_from_the_response(monkeypatch: pytest.Monk
     assert backend.last_usage() == TokenUsage(input_tokens=11, output_tokens=3)
 
 
+def test_each_worker_thread_reads_the_usage_of_its_own_call() -> None:
+    client = fake_client()
+    backend = OpenAICompatibleBackend(
+        BackendConfig(kind="openai_compatible", model="m", preset="ollama"), client=client
+    )
+    client.chat.completions.usage = SimpleNamespace(prompt_tokens=11, completion_tokens=3)
+    backend.full_answer("prompt", seed=1, temperature=0.7, max_tokens=8)
+
+    def worker() -> TokenUsage | None:
+        client.chat.completions.usage = SimpleNamespace(prompt_tokens=99, completion_tokens=9)
+        backend.full_answer("prompt", seed=2, temperature=0.7, max_tokens=8)
+        return backend.last_usage()
+
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        assert pool.submit(worker).result() == TokenUsage(input_tokens=99, output_tokens=9)
+    assert backend.last_usage() == TokenUsage(input_tokens=11, output_tokens=3)
+    backend.dropped.add("logprobs")
+    backend.ntp("prompt", HAPPY, seed=1)
+    assert backend.last_usage() is None
+
+
 def test_openai_backend_counts_tokens_with_tiktoken() -> None:
     pytest.importorskip("tiktoken")
     backend = OpenAICompatibleBackend(
@@ -409,6 +431,8 @@ def test_anthropic_backend_counts_tokens_and_reports_usage() -> None:
     assert backend.last_usage() == TokenUsage(
         input_tokens=20, output_tokens=5, cache_creation_input_tokens=0, cache_read_input_tokens=15
     )
+    backend.ntp("hello world", HAPPY, seed=None)
+    assert backend.last_usage() is None
 
 
 class CountingBackend:

@@ -6,7 +6,7 @@ from typing import Any
 
 from ...questions import Question
 from ..config import BackendConfig
-from .base import Capabilities, NtpResult, TokenUsage, option_shares
+from .base import Capabilities, LastUsage, NtpResult, TokenUsage, option_shares
 
 PRESETS: dict[str, dict[str, Any]] = {
     "openai": {
@@ -97,7 +97,7 @@ class OpenAICompatibleBackend:
         )
         self.reasoning_effort = config.options.get("reasoning_effort")
         self.dropped: set[str] = set()
-        self._last_usage: TokenUsage | None = None
+        self._usage = LastUsage()
         if client is None:
             from openai import OpenAI
 
@@ -141,7 +141,7 @@ class OpenAICompatibleBackend:
                 self.dropped.update(blocked)
                 continue
             usage = getattr(response, "usage", None)
-            self._last_usage = (
+            self._usage.last = (
                 None
                 if usage is None
                 else TokenUsage(
@@ -164,6 +164,7 @@ class OpenAICompatibleBackend:
 
     def ntp(self, prompt: str, question: Question, *, seed: int | None) -> NtpResult:
         """Option probabilities from the top log-probabilities of the first generated token."""
+        self._usage.last = None
         if "logprobs" in self.dropped:
             return NtpResult(0.0, None)
         top = min(self.config.options.get("top_logprobs", 20), self.max_top)
@@ -202,8 +203,8 @@ class OpenAICompatibleBackend:
         return str(choice.text or "")
 
     def last_usage(self) -> TokenUsage | None:
-        """Tokens billed by the most recent `ntp` or `full_answer` call."""
-        return self._last_usage
+        """Tokens billed by this thread's most recent `ntp` or `full_answer` call."""
+        return self._usage.last
 
     def count_tokens(self, text: str) -> int | None:
         """An estimated input token count via `tiktoken`, or None if it isn't installed."""
