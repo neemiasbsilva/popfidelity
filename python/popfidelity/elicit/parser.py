@@ -11,6 +11,8 @@ UNCLOSED = re.compile(r"<think>.*$", flags=re.DOTALL | re.IGNORECASE)
 
 DECORATION = " \t\"'*`_"
 
+LABEL = re.compile(r"^\s*answer\s*[:\-]\s*", re.IGNORECASE)
+
 
 def strip_reasoning(text: str) -> str:
     """The text with `<think>` blocks removed; an unclosed block removes everything after it."""
@@ -30,6 +32,7 @@ def _letters_for_digits(line: str, question: Question) -> str:
 
 
 def _strict(line: str, question: Question) -> str | None:
+    line = LABEL.sub("", line)
     line = _letters_for_digits(line, question)
     for expected in question.canonical:
         if line.casefold() == expected.casefold():
@@ -46,7 +49,7 @@ def parse_full_answer(text: str, question: Question, *, lenient: bool = False) -
     if found is not None or not lenient:
         return found
     for line in cleaned.splitlines():
-        candidate = line.strip().strip(DECORATION).rstrip(".").strip()
+        candidate = LABEL.sub("", line.strip()).strip(DECORATION).rstrip(".").strip()
         if not candidate:
             continue
         found = _strict(candidate, question)

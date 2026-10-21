@@ -5,7 +5,7 @@ from typing import Any
 
 from ...questions import Question
 from ..config import BackendConfig
-from .base import Capabilities, NtpResult
+from .base import Capabilities, LastUsage, NtpResult, TokenUsage
 
 
 class AnthropicBackend:
@@ -26,6 +26,7 @@ class AnthropicBackend:
                 max_retries=int(config.options.get("max_retries", 5)),
             )
         self.client = client
+        self._usage = LastUsage()
 
     def capabilities(self) -> Capabilities:
         """No log-probabilities and no seed; temperature only where the model accepts it."""
@@ -39,6 +40,7 @@ class AnthropicBackend:
 
     def ntp(self, prompt: str, question: Question, *, seed: int | None) -> NtpResult:
         """Always degenerate: the runner then elicits full answers only."""
+        self._usage.last = None
         return NtpResult(0.0, None)
 
     def full_answer(
@@ -54,6 +56,19 @@ class AnthropicBackend:
             messages=[{"role": "user", "content": prompt}],
             extra_body=extra or None,
         )
+        usage = getattr(response, "usage", None)
+        self._usage.last = (
+            None
+            if usage is None
+            else TokenUsage(
+                input_tokens=int(getattr(usage, "input_tokens", 0) or 0),
+                output_tokens=int(getattr(usage, "output_tokens", 0) or 0),
+                cache_creation_input_tokens=int(
+                    getattr(usage, "cache_creation_input_tokens", 0) or 0
+                ),
+                cache_read_input_tokens=int(getattr(usage, "cache_read_input_tokens", 0) or 0),
+            )
+        )
         if getattr(response, "stop_reason", None) == "refusal":
             return ""
         return "".join(
@@ -61,6 +76,17 @@ class AnthropicBackend:
             for block in response.content
             if getattr(block, "type", "") == "text"
         )
+
+    def last_usage(self) -> TokenUsage | None:
+        """Tokens billed by this thread's most recent `full_answer` call."""
+        return self._usage.last
+
+    def count_tokens(self, text: str) -> int | None:
+        """Exact input token count for a prompt, via the Messages token-counting endpoint."""
+        response = self.client.messages.count_tokens(
+            model=self.config.model, messages=[{"role": "user", "content": text}]
+        )
+        return int(response.input_tokens)
 
     def describe(self) -> dict[str, Any]:
         """Backend identity for the run manifest."""

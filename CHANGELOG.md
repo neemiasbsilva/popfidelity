@@ -5,6 +5,24 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Added
+
+- `popfidelity elicit --token-count` prints the input and output tokens that the
+  pending prompts will use before a run, and the tokens the provider billed after
+  it. The Anthropic backend counts input tokens with the Messages token-counting
+  endpoint; the OpenAI-compatible backend estimates them with `tiktoken`, which the
+  `api` extra now installs. `popfidelity.elicit.estimate()` returns the same
+  projection.
+- Every elicitation record and each question's `manifest.json` store the tokens the
+  provider reported, under `usage`.
+
+### Fixed
+
+- The full-answer parser reads replies that repeat the `Answer:` label, as chat
+  models such as `gpt-4.1-mini` do; those replies failed to parse.
+
 ## [0.1.1] - 2026-10-03
 
 ### Added

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import math
+import threading
 from collections.abc import Iterable
 from dataclasses import dataclass, field
 from typing import Any, Protocol
@@ -21,6 +22,24 @@ class Capabilities:
 
 
 @dataclass(frozen=True, slots=True)
+class TokenUsage:
+    """Tokens billed for one API call, as the provider reports them."""
+
+    input_tokens: int
+    output_tokens: int
+    cache_creation_input_tokens: int = 0
+    cache_read_input_tokens: int = 0
+
+
+class LastUsage(threading.local):
+    """The usage of a backend's latest call, kept per thread so that concurrent workers each read
+    the usage of their own call.
+    """
+
+    last: TokenUsage | None = None
+
+
+@dataclass(frozen=True, slots=True)
 class NtpResult:
     """Next-token probabilities of the answer options: their total mass and the renormalised
     shares.
@@ -38,7 +57,11 @@ class NtpResult:
 
 
 class Backend(Protocol):
-    """An endpoint that can answer prompts with option probabilities or with sampled text."""
+    """An endpoint that can answer prompts with option probabilities or with sampled text.
+
+    Two methods are optional (checked with `getattr`, not part of this Protocol): `count_tokens`
+    for a pre-call estimate, `last_usage` for the tokens billed by the most recent call.
+    """
 
     def capabilities(self) -> Capabilities: ...
 

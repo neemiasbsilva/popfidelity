@@ -6,7 +6,7 @@
 ![uv](https://img.shields.io/badge/uv-locked-DE5FE9?logo=uv&logoColor=white)
 ![Ruff](https://img.shields.io/badge/Ruff-passing-D7FF64?logo=ruff&logoColor=black)
 ![mypy](https://img.shields.io/badge/mypy-strict-2A6DB2)
-![tests](https://img.shields.io/badge/tests-171-4c1)
+![tests](https://img.shields.io/badge/tests-180-4c1)
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.36253-B31B1B)](https://arxiv.org/abs/2609.36253)
 
@@ -138,6 +138,15 @@ git clone https://github.com/neemiasbsilva/popfidelity
 cd popfidelity
 popfidelity elicit --config examples/ces/elicit/ollama.yaml --limit 8
 popfidelity aggregate records --config examples/ces/elicit/ollama.yaml --out model_cells.csv
+```
+
+Add `--token-count` to project and verify spend before and after a run: the Anthropic
+and OpenAI-compatible backends report an exact or `tiktoken`-estimated input token count
+per pending prompt (no call made) and the actual input/output tokens billed once the run
+finishes, read back from each question's `manifest.json`.
+
+```bash
+popfidelity elicit --config examples/ces/elicit/openai.yaml --limit 8 --token-count
 ```
 
 ## Examples

@@ -7,6 +7,7 @@ import sys
 from collections.abc import Sequence
 from dataclasses import replace
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 import pandas as pd
 
@@ -23,6 +24,10 @@ from .questions import Question, read_questions
 from .report import markdown
 from .uncertainty import bootstrap
 from .variants import DEFAULT, Variant, variant
+
+if TYPE_CHECKING:
+    from .elicit import ElicitConfig
+    from .elicit.runner import TokenEstimate
 
 USAGE_ERROR = 2
 
@@ -215,12 +220,49 @@ def _load_environment() -> None:
     load_dotenv(Path.cwd() / ".env")
 
 
+def _print_token_estimates(estimates: Sequence[TokenEstimate]) -> None:
+    for item in estimates:
+        if item.input_tokens_low is None:
+            print(f"estimate {item.question}/{item.mode}: {item.pending} pending; {item.note}")
+            continue
+        print(
+            f"estimate {item.question}/{item.mode}: {item.pending} pending, "
+            f"input {item.input_tokens_low}-{item.input_tokens_high} tokens, "
+            f"output {item.output_tokens_low}-{item.output_tokens_high} tokens "
+            f"(max_tokens={item.max_tokens}, attempts={item.attempts})"
+        )
+
+
+def _print_actual_usage(config: ElicitConfig, questions: Sequence[str]) -> None:
+    from .elicit.records import RecordStore
+
+    store = RecordStore(config.records, config.run)
+    for name in questions:
+        manifest_path = store.manifest_path(name)
+        if not manifest_path.exists():
+            continue
+        usage = json.loads(manifest_path.read_text()).get("usage")
+        if usage is None:
+            print(f"actual {name}: no usage reported by the backend")
+        else:
+            print(
+                f"actual {name}: input {usage['input_tokens']} tokens, "
+                f"output {usage['output_tokens']} tokens"
+            )
+
+
 def command_elicit(arguments: argparse.Namespace) -> int:
-    from .elicit import read_config, run
+    from .elicit import estimate, read_config, run
 
     _load_environment()
     config = read_config(arguments.config)
     modes = None if arguments.mode == "all" else [arguments.mode]
+    if arguments.token_count:
+        _print_token_estimates(
+            estimate(
+                config, limit=arguments.limit, modes=modes, retry_failed=arguments.retry_failed
+            )
+        )
     summaries = run(
         config,
         limit=arguments.limit,
@@ -235,6 +277,9 @@ def command_elicit(arguments: argparse.Namespace) -> int:
             f"{summary.requested} requested, {summary.ok} ok, {summary.failed} failed"
             + (f"; {summary.note}" if summary.note else "")
         )
+    if arguments.token_count and not arguments.dry_run:
+        names = list(dict.fromkeys(summary.question for summary in summaries))
+        _print_actual_usage(config, names)
     return 0
 
 
@@ -329,6 +374,7 @@ def parser() -> argparse.ArgumentParser:
     elicitation.add_argument("--mode", choices=("ntp", "fa", "all"), default="all")
     elicitation.add_argument("--retry-failed", action="store_true")
     elicitation.add_argument("--dry-run", action="store_true")
+    elicitation.add_argument("--token-count", action="store_true")
     elicitation.set_defaults(handler=command_elicit)
 
     reporting = commands.add_parser("report", help="write a Markdown summary of a groups table")

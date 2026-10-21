@@ -6,7 +6,7 @@ from typing import Any
 
 from ...questions import Question
 from ..config import BackendConfig
-from .base import Capabilities, NtpResult, option_shares
+from .base import Capabilities, LastUsage, NtpResult, TokenUsage, option_shares
 
 PRESETS: dict[str, dict[str, Any]] = {
     "openai": {
@@ -97,6 +97,7 @@ class OpenAICompatibleBackend:
         )
         self.reasoning_effort = config.options.get("reasoning_effort")
         self.dropped: set[str] = set()
+        self._usage = LastUsage()
         if client is None:
             from openai import OpenAI
 
@@ -132,12 +133,23 @@ class OpenAICompatibleBackend:
                 if key not in self.dropped and value is not None
             }
             try:
-                return endpoint.create(**sent)
+                response = endpoint.create(**sent)
             except Exception as error:
                 blocked = [name for name in OPTIONAL if name in sent and _unsupported(error, name)]
                 if not blocked:
                     raise
                 self.dropped.update(blocked)
+                continue
+            usage = getattr(response, "usage", None)
+            self._usage.last = (
+                None
+                if usage is None
+                else TokenUsage(
+                    input_tokens=int(getattr(usage, "prompt_tokens", 0) or 0),
+                    output_tokens=int(getattr(usage, "completion_tokens", 0) or 0),
+                )
+            )
+            return response
 
     def _request(self, prompt: str, **arguments: Any) -> Any:
         if self.transport == "chat":
@@ -152,6 +164,7 @@ class OpenAICompatibleBackend:
 
     def ntp(self, prompt: str, question: Question, *, seed: int | None) -> NtpResult:
         """Option probabilities from the top log-probabilities of the first generated token."""
+        self._usage.last = None
         if "logprobs" in self.dropped:
             return NtpResult(0.0, None)
         top = min(self.config.options.get("top_logprobs", 20), self.max_top)
@@ -188,6 +201,22 @@ class OpenAICompatibleBackend:
         if self.transport == "chat":
             return str(choice.message.content or "")
         return str(choice.text or "")
+
+    def last_usage(self) -> TokenUsage | None:
+        """Tokens billed by this thread's most recent `ntp` or `full_answer` call."""
+        return self._usage.last
+
+    def count_tokens(self, text: str) -> int | None:
+        """An estimated input token count via `tiktoken`, or None if it isn't installed."""
+        try:
+            import tiktoken
+        except ImportError:
+            return None
+        try:
+            encoding = tiktoken.encoding_for_model(self.config.model)
+        except KeyError:
+            encoding = tiktoken.get_encoding("o200k_base")
+        return len(encoding.encode(text))
 
     def describe(self) -> dict[str, Any]:
         """Backend identity for the run manifest; never includes the key."""
