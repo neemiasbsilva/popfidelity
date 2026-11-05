@@ -45,6 +45,26 @@ and output tokens of the pending prompts first, and the tokens billed after the 
 Anthropic counts the input tokens exactly; for OpenAI-compatible endpoints
 `tiktoken` estimates them.
 
+An `openai_compatible` backend sends the model, the prompt, the sampling settings and
+`reasoning_effort`. `extra_body` adds fields to every request, for settings such as
+OpenRouter's provider routing and reasoning, and `drop` names parameters never to
+send (`temperature`, `seed`, `logprobs`, `top_logprobs` or `reasoning_effort`):
+
+```yaml
+backend:
+  kind: openai_compatible
+  preset: openrouter
+  model: vendor/model-name
+  extra_body:
+    reasoning: {enabled: false}
+    provider: {order: [provider-name], allow_fallbacks: false, require_parameters: true}
+  drop: [seed]
+```
+
+The backend also stops sending a parameter that an endpoint's error names, but a
+router that finds no provider for a parameter, as OpenRouter does with
+`require_parameters: true`, does not name it.
+
 ## Records and manifests
 
 Every record holds the prompt and its SHA-256, the seed, the parsed answer or the

@@ -5,6 +5,14 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Added
+
+- The `openai_compatible` backend options `extra_body`, fields added to every request
+  (OpenRouter's `provider` and `reasoning` settings), and `drop`, parameters never
+  sent. The manifest's backend block records both.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added
