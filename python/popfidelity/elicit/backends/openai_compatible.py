@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import os
 import re
+import warnings
 from typing import Any
 
 from ...questions import Question
@@ -72,9 +73,30 @@ UNSUPPORTED = re.compile(
 )
 
 
+UPPER_BOUND = re.compile(
+    r"(?:less than or equal to|<=|at most|up to)\s*(\d+)"
+    r"|\[\s*\d+\s*,\s*(\d+)\s*\]"
+    r"|between\s+\d+\s+and\s+(\d+)",
+    re.IGNORECASE,
+)
+
+
+def _names(error: Exception, parameter: str) -> bool:
+    param = getattr(error, "param", None)
+    if param:
+        return bool(param == parameter)
+    return re.search(rf"(?<!\w){re.escape(parameter)}(?!\w)", str(error)) is not None
+
+
 def _unsupported(error: Exception, parameter: str) -> bool:
-    message = str(error)
-    return parameter in message and bool(UNSUPPORTED.search(message))
+    return _names(error, parameter) and bool(UNSUPPORTED.search(str(error)))
+
+
+def _upper_bound(error: Exception) -> int | None:
+    found = UPPER_BOUND.search(str(error))
+    if found is None:
+        return None
+    return int(next(group for group in found.groups() if group is not None))
 
 
 class OpenAICompatibleBackend:
@@ -138,7 +160,19 @@ class OpenAICompatibleBackend:
                 blocked = [name for name in OPTIONAL if name in sent and _unsupported(error, name)]
                 if not blocked:
                     raise
+                bound = _upper_bound(error) if "top_logprobs" in blocked else None
+                if bound is not None and 0 < bound < int(sent["top_logprobs"]):
+                    self.max_top = bound
+                    arguments["top_logprobs"] = bound
+                    continue
                 self.dropped.update(blocked)
+                if "logprobs" in blocked:
+                    warnings.warn(
+                        f"{self.config.model}: the endpoint rejected logprobs, so next-token "
+                        f"elicitation returns no answers ({str(error)[:300]})",
+                        RuntimeWarning,
+                        stacklevel=2,
+                    )
                 continue
             usage = getattr(response, "usage", None)
             self._usage.last = (

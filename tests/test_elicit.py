@@ -322,8 +322,66 @@ def test_completions_transport_and_refused_logprobs() -> None:
         BackendConfig(kind="openai_compatible", model="m", preset="openai"),
         client=fake_client({"logprobs"}),
     )
-    assert refusing.ntp("prompt", HAPPY, seed=1).degenerate
+    with pytest.warns(RuntimeWarning, match="rejected logprobs"):
+        assert refusing.ntp("prompt", HAPPY, seed=1).degenerate
     assert refusing.capabilities().logprobs is False
+
+
+class LimitError(Exception):
+    def __init__(self, message: str, param: str | None) -> None:
+        super().__init__(message)
+        self.param = param
+
+
+class CappedCompletions(FakeCompletions):
+    def __init__(self, message: str, param: str | None) -> None:
+        super().__init__(set())
+        self.message = message
+        self.param = param
+
+    def create(self, **arguments: Any) -> Any:
+        if arguments.get("top_logprobs", 0) > 5:
+            self.sent.append(arguments)
+            raise LimitError(self.message, self.param)
+        return super().create(**arguments)
+
+
+@pytest.mark.parametrize(
+    ("message", "param"),
+    [
+        ("Invalid value for 'top_logprobs': must be less than or equal to 5.", "top_logprobs"),
+        (
+            "Error code: 400 - {'error': {'message': 'Provider returned error', 'metadata': "
+            '{\'raw\': \'{"code":"invalid_parameter_error","param":null,'
+            '"message":"Range of top_logprobs should be [0, 5]"}\'}}}',
+            None,
+        ),
+    ],
+)
+def test_a_top_logprobs_limit_lowers_the_request_and_keeps_logprobs(
+    message: str, param: str | None
+) -> None:
+    completions = CappedCompletions(message, param)
+    client = SimpleNamespace(chat=SimpleNamespace(completions=completions))
+    backend = OpenAICompatibleBackend(
+        BackendConfig(kind="openai_compatible", model="m", preset="openai"), client=client
+    )
+    assert not backend.ntp("prompt", HAPPY, seed=1).degenerate
+    assert completions.sent[0]["top_logprobs"] == 20
+    assert completions.sent[-1]["top_logprobs"] == 5
+    assert completions.sent[-1]["logprobs"] is True
+    assert backend.capabilities() == Capabilities(True, 5, True, True, "chat", ())
+
+
+def test_a_rejected_top_logprobs_is_dropped_without_logprobs() -> None:
+    client = fake_client({"top_logprobs"})
+    backend = OpenAICompatibleBackend(
+        BackendConfig(kind="openai_compatible", model="m", preset="ollama"), client=client
+    )
+    backend.ntp("prompt", HAPPY, seed=1)
+    assert backend.capabilities().dropped == ("top_logprobs",)
+    assert backend.capabilities().logprobs is True
+    assert client.chat.completions.sent[-1]["logprobs"] is True
 
 
 def test_record_store_keeps_the_latest_record_per_prompt(tmp_path: Path) -> None:

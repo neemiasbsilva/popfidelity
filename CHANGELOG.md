@@ -5,6 +5,17 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Fixed
+
+- The OpenAI-compatible backend no longer stops sending `logprobs` when an endpoint
+  rejects `top_logprobs`, whose name contains it; next-token elicitation then
+  returned no answers for the rest of the run. Parameters are matched by the error's
+  `param` field or by their whole name, a `top_logprobs` above the endpoint's stated
+  maximum ("less than or equal to 5", "[0, 5]") is lowered to it, and a rejected
+  `logprobs` raises a `RuntimeWarning`.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added
