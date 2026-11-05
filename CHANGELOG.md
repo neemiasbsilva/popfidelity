@@ -5,6 +5,15 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Added
+
+- The elicitation guide warns that on scales of nine or more options the default
+  letter of option 9, I, is also the first token of many refusals, which next-token
+  elicitation then counts as option 9, and shows how to skip I with per-option
+  `canonical` and `token`.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added
