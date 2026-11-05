@@ -6,6 +6,7 @@ from typing import Any
 
 import pandas as pd
 
+from ._csv import read_csv_exact
 from .cells import Cells
 from .elicit.records import read_records
 from .errors import SpecError
@@ -37,12 +38,7 @@ def read_table(path: str | Path) -> pd.DataFrame:
     if suffix in {".jsonl", ".ndjson"}:
         return pd.read_json(location, lines=True)
     separator = "\t" if suffix in {".tsv", ".tab"} else ","
-    return pd.read_csv(
-        location,
-        sep=separator,
-        float_precision="round_trip",
-        dtype=dict.fromkeys(TEXT_COLUMNS, str),
-    )
+    return read_csv_exact(location, sep=separator, dtype=dict.fromkeys(TEXT_COLUMNS, str))
 
 
 def write_table(frame: pd.DataFrame, path: str | Path) -> None:
