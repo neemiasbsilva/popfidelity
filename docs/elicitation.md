@@ -49,7 +49,8 @@ Anthropic counts the input tokens exactly; for OpenAI-compatible endpoints
 
 Every record holds the prompt and its SHA-256, the seed, the parsed answer or the
 option shares with their probability mass, the attempts, the status, and the tokens
-the provider reported. A `manifest.json` per question records the backend, its
+the provider reported: input, output, cached input, reasoning (part of output) and,
+where the provider reports it as OpenRouter does, the cost in dollars. A `manifest.json` per question records the backend, its
 capabilities, the sampling settings, the probe result, the summed token usage, the
 respondent file's SHA-256 and the library version.
 `popfidelity aggregate records --config run.yaml --out model_cells.csv` turns the

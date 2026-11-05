@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import math
 import os
 import time
 from collections.abc import Callable, Sequence
@@ -61,36 +62,39 @@ def _usage_from(backend: Backend) -> TokenUsage | None:
     return getter() if getter is not None else None
 
 
-def _sum_usage(entries: Sequence[TokenUsage]) -> dict[str, int] | None:
+TOKEN_COUNTS = (
+    "input_tokens",
+    "output_tokens",
+    "cache_creation_input_tokens",
+    "cache_read_input_tokens",
+    "reasoning_tokens",
+)
+
+
+def _total(usages: Sequence[dict[str, Any]]) -> dict[str, Any]:
+    costs = [float(usage["cost"]) for usage in usages if usage.get("cost") is not None]
+    return {
+        **{key: sum(int(usage.get(key) or 0) for usage in usages) for key in TOKEN_COUNTS},
+        "cost": math.fsum(costs) if costs else None,
+    }
+
+
+def _sum_usage(entries: Sequence[TokenUsage]) -> dict[str, Any] | None:
     if not entries:
         return None
-    return {
-        "input_tokens": sum(entry.input_tokens for entry in entries),
-        "output_tokens": sum(entry.output_tokens for entry in entries),
-        "cache_creation_input_tokens": sum(entry.cache_creation_input_tokens for entry in entries),
-        "cache_read_input_tokens": sum(entry.cache_read_input_tokens for entry in entries),
-    }
+    return _total([asdict(entry) for entry in entries])
 
 
 def _aggregate_usage(
     store: RecordStore, question: str, modes: Sequence[Mode]
-) -> dict[str, int] | None:
-    totals = {
-        "input_tokens": 0,
-        "output_tokens": 0,
-        "cache_creation_input_tokens": 0,
-        "cache_read_input_tokens": 0,
-    }
-    seen = False
-    for mode in modes:
-        for record in store.latest(question, mode).values():
-            usage = record.get("usage")
-            if not usage:
-                continue
-            seen = True
-            for key in totals:
-                totals[key] += usage.get(key, 0)
-    return totals if seen else None
+) -> dict[str, Any] | None:
+    usages = [
+        record["usage"]
+        for mode in modes
+        for record in store.latest(question, mode).values()
+        if record.get("usage")
+    ]
+    return _total(usages) if usages else None
 
 
 def _now() -> str:

@@ -5,6 +5,16 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Added
+
+- Token usage in records and manifests includes reasoning tokens
+  (`completion_tokens_details.reasoning_tokens`, part of the output tokens), cached
+  input tokens from OpenAI-compatible endpoints (`prompt_tokens_details.cached_tokens`)
+  and the provider's reported cost where it gives one (OpenRouter's `usage.cost`).
+  `--token-count` prints the reasoning tokens and the reported cost after a run.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added
