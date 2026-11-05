@@ -5,6 +5,15 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Changed
+
+- The next-token probe asks its prompts concurrently, up to `backend.concurrency`,
+  and its answers become the records of those prompts instead of being asked again
+  with the same seed; prompts with stored answers are not asked again for the probe
+  of a resumed run. A probe request that fails still stops the run.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added

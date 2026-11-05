@@ -45,6 +45,12 @@ and output tokens of the pending prompts first, and the tokens billed after the 
 Anthropic counts the input tokens exactly; for OpenAI-compatible endpoints
 `tiktoken` estimates them.
 
+Before a question's next-token prompts, the probe asks the first `probe.prompts` of
+them, `backend.concurrency` at a time. If their mean answer mass is under
+`probe.min_mass` and `degrade_to_fa` is set, the question is asked for full answers
+instead; otherwise the probe's answers are stored as those prompts' records, so the
+probe adds no requests, and a resumed run reads the probe from the stored records.
+
 ## Records and manifests
 
 Every record holds the prompt and its SHA-256, the seed, the parsed answer or the

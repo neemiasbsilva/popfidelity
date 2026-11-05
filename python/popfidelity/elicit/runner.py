@@ -110,20 +110,40 @@ def _respondents(config: ElicitConfig) -> pd.DataFrame:
 
 
 def _probe(
-    backend: Backend, records: Sequence[PromptRecord], question: Question, config: ElicitConfig
-) -> tuple[float, str | None]:
+    backend: Backend,
+    records: Sequence[PromptRecord],
+    question: Question,
+    config: ElicitConfig,
+    stored: dict[str, dict[str, Any]],
+    finished: set[str],
+) -> tuple[float, str | None, list[dict[str, Any]]]:
     sample = list(records[: config.probe_prompts])
     if not sample:
-        return 0.0, None
-    seed = replicate_seed(config.seed, config.replicate)
-    results = [backend.ntp(record.text, question, seed=seed) for record in sample]
-    tops = [result.top_token for result in results if result.top_token]
+        return 0.0, None, []
+    known = {
+        record.prompt_id: stored[record.prompt_id]["result"]
+        for record in sample
+        if record.prompt_id in finished
+        and (stored.get(record.prompt_id) or {}).get("result") is not None
+    }
+    asked = [record for record in sample if record.prompt_id not in known]
+    request = partial(_request, backend, question, config, "ntp", 1, strict=True)
+    with ThreadPoolExecutor(max_workers=max(1, config.backend.concurrency)) as pool:
+        fresh = list(pool.map(request, asked))
+    answers = {**known, **{item["prompt_id"]: item["result"] for item in fresh}}
+    results = [answers[record.prompt_id] for record in sample]
+    tops = [str(result["top_token"]) for result in results if result.get("top_token")]
     thinking = next((token for token in tops if "think" in token.lower()), None)
-    return sum(result.mass for result in results) / len(results), thinking
+    return sum(float(result["mass"]) for result in results) / len(results), thinking, fresh
 
 
 def _ntp_record(
-    backend: Backend, record: PromptRecord, question: Question, config: ElicitConfig
+    backend: Backend,
+    record: PromptRecord,
+    question: Question,
+    config: ElicitConfig,
+    *,
+    strict: bool = False,
 ) -> dict[str, Any]:
     started = time.perf_counter()
     seed = replicate_seed(config.seed, config.replicate)
@@ -133,6 +153,8 @@ def _ntp_record(
         error = None
         usage = _usage_from(backend)
     except Exception as failure:
+        if strict:
+            raise
         result = None
         error = f"{type(failure).__name__}: {failure}"
     status = "ok" if result is not None and not result.degenerate else "failed"
@@ -216,9 +238,11 @@ def _request(
     mode: Mode,
     attempts: int,
     record: PromptRecord,
+    *,
+    strict: bool = False,
 ) -> dict[str, Any]:
     if mode == "ntp":
-        body = _ntp_record(backend, record, question, config)
+        body = _ntp_record(backend, record, question, config, strict=strict)
     else:
         body = _fa_record(backend, record, question, config, attempts)
     return {
@@ -283,8 +307,11 @@ def run(
         waiting = "ntp" in plan and any(
             record.prompt_id not in finished_ntp for record in plan["ntp"]
         )
+        answered: list[dict[str, Any]] = []
         if waiting:
-            probe_mass, thinking = _probe(endpoint, plan["ntp"], question, config)
+            probe_mass, thinking, answered = _probe(
+                endpoint, plan["ntp"], question, config, store.latest(name, "ntp"), finished_ntp
+            )
             uninformative = probe_mass < config.probe_min_mass
             if uninformative and config.degrade_to_fa:
                 reason = (
@@ -296,8 +323,16 @@ def run(
                 plan.pop("ntp")
                 attempts = min(attempts, config.degenerate_attempts)
                 say(f"{name}: next-token elicitation skipped, {reason}")
+        probed: set[str] = set()
+        if "ntp" in plan:
+            for item in answered:
+                if item["prompt_id"] not in finished_ntp:
+                    store.append(item)
+                    probed.add(item["prompt_id"])
         for mode, records in plan.items():
             finished = store.done(name, mode, retry_failed=retry_failed)
+            if mode == "ntp":
+                finished |= probed
             pending = [record for record in records if record.prompt_id not in finished]
             say(f"{name}/{mode}: {len(pending)} of {len(records)} prompts to request")
 
@@ -314,7 +349,7 @@ def run(
                     name,
                     mode,
                     len(records),
-                    len(pending),
+                    len(pending) + (len(probed) if mode == "ntp" else 0),
                     sum(1 for item in latest.values() if item.get("status") == "ok"),
                     sum(1 for item in latest.values() if item.get("status") == "failed"),
                     probe_mass if mode == "ntp" else None,
