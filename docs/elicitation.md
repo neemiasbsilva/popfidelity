@@ -45,6 +45,12 @@ and output tokens of the pending prompts first, and the tokens billed after the 
 Anthropic counts the input tokens exactly; for OpenAI-compatible endpoints
 `tiktoken` estimates them.
 
+## Replicates
+
+`replicate: 2` repeats a run with new seeds. Records are kept per prompt under the
+run name, so each replicate needs a `run` name of its own, such as
+`gpt-4.1-mini-r2`; the runner refuses a replicate whose run folder holds another.
+
 ## Records and manifests
 
 Every record holds the prompt and its SHA-256, the seed, the parsed answer or the

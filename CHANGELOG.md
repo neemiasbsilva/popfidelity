@@ -5,6 +5,16 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Fixed
+
+- A run whose folder holds records of another replicate stops with a `SpecError`.
+  Records are kept per prompt whatever the replicate, so a second replicate under
+  the same run name found every prompt done, asked nothing and rewrote the
+  manifests as if it had run. The elicitation guide says to give each replicate its
+  own run name.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added

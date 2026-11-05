@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import dataclasses
 import json
 import math
 from concurrent.futures import ThreadPoolExecutor
@@ -31,6 +32,7 @@ from popfidelity.elicit.backends.base import Capabilities, NtpResult, TokenUsage
 from popfidelity.elicit.backends.openai_compatible import OpenAICompatibleBackend
 from popfidelity.elicit.config import BackendConfig, expand
 from popfidelity.elicit.parser import attempt_seed, replicate_seed
+from popfidelity.errors import SpecError
 from popfidelity.io import read_records
 from popfidelity.questions import question_from_mapping
 
@@ -236,6 +238,17 @@ def test_an_uninformative_probe_drops_next_token_elicitation(tmp_path: Path) -> 
     )
     assert "reasoning tag" in manifest["notes"]["ntp"]
     assert manifest["sampling"]["fa_attempts"] == 3
+
+
+def test_a_second_replicate_needs_its_own_run_name(tmp_path: Path) -> None:
+    config = read_config(write_config(tmp_path))
+    run(config, backend=FakeBackend())
+    second = dataclasses.replace(config, replicate=2)
+    backend = FakeBackend()
+    with pytest.raises(SpecError, match="holds replicate 1"):
+        run(second, backend=backend)
+    assert backend.calls == []
+    assert run(dataclasses.replace(second, run="fake-run-2"), backend=backend)
 
 
 def test_a_dry_run_counts_prompts_without_a_backend(tmp_path: Path) -> None:
