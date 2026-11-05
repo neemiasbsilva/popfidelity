@@ -5,6 +5,15 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Added
+
+- The elicitation guide describes how next-token probabilities from hosted models
+  behave: they can vary between identical requests at temperature 0, do not depend
+  on temperature on OpenAI, and on models that think amount to one sampled answer
+  per request.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added
