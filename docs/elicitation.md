@@ -45,6 +45,14 @@ and output tokens of the pending prompts first, and the tokens billed after the 
 Anthropic counts the input tokens exactly; for OpenAI-compatible endpoints
 `tiktoken` estimates them.
 
+`budget: {tokens: N}` stops a run once its requests, the probe's included, have used
+N input and output tokens as the provider reports them. No request starts after that:
+`run()` raises `BudgetReached` and `popfidelity elicit` exits with status 3, with the
+finished records stored. Requests already sent still finish, so a run can pass the
+budget by up to `backend.concurrency` requests, and a prompt stopped between
+full-answer attempts is asked again when the run resumes, which starts a new count.
+A budget needs a backend that reports usage (`openai_compatible` or `anthropic`).
+
 ## Records and manifests
 
 Every record holds the prompt and its SHA-256, the seed, the parsed answer or the

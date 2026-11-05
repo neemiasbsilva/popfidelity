@@ -5,6 +5,15 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Added
+
+- `budget: {tokens: N}` in an elicitation config stops the run once its requests,
+  probe requests included, have used N input and output tokens as the provider
+  reports them; `run()` raises `popfidelity.elicit.BudgetReached` and `popfidelity
+  elicit` exits with status 3, keeping the records finished so far.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added
