@@ -5,6 +5,19 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Fixed
+
+- `ntp: {top_logprobs: N}` in an elicitation config sets the number of alternatives
+  that next-token requests ask for; the backends read `top_logprobs` only from the
+  backend options, so the configured value reached the manifest but not the request.
+
+### Added
+
+- The elicitation guide documents the backend option `max_top_logprobs` for endpoints
+  that return fewer than 20 alternatives, and what such a cap leaves out.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added
