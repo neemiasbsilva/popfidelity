@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import math
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from types import SimpleNamespace
@@ -236,6 +237,46 @@ def test_an_uninformative_probe_drops_next_token_elicitation(tmp_path: Path) -> 
     )
     assert "reasoning tag" in manifest["notes"]["ntp"]
     assert manifest["sampling"]["fa_attempts"] == 3
+
+
+def test_the_probe_answers_become_records_and_are_not_asked_twice(tmp_path: Path) -> None:
+    config = read_config(write_config(tmp_path, modes="[ntp]"))
+    backend = FakeBackend()
+    run(config, limit=1, backend=backend)
+    assert backend.calls == ["ntp"]
+    summaries = run(config, backend=backend)
+    assert backend.calls == ["ntp", "ntp"]
+    assert [(item.requested, item.ok) for item in summaries] == [(1, 2)]
+    stored = tmp_path / "records" / "fake-run" / "happy" / "ntp.jsonl"
+    assert len(stored.read_text(encoding="utf-8").splitlines()) == 2
+
+
+class BarrierBackend(FakeBackend):
+    def __init__(self, parties: int) -> None:
+        super().__init__()
+        self.barrier = threading.Barrier(parties, timeout=5)
+
+    def ntp(self, prompt: str, question: pf.Question, *, seed: int | None) -> NtpResult:
+        self.barrier.wait()
+        return super().ntp(prompt, question, seed=seed)
+
+
+def test_the_probe_asks_its_prompts_concurrently(tmp_path: Path) -> None:
+    config = read_config(write_config(tmp_path, modes="[ntp]"))
+    backend = BarrierBackend(parties=2)
+    assert [item.ok for item in run(config, backend=backend)] == [2]
+    assert backend.calls == ["ntp", "ntp"]
+
+
+class FailingBackend(FakeBackend):
+    def ntp(self, prompt: str, question: pf.Question, *, seed: int | None) -> NtpResult:
+        raise RuntimeError("401: invalid key")
+
+
+def test_a_failing_probe_request_stops_the_run(tmp_path: Path) -> None:
+    config = read_config(write_config(tmp_path, modes="[ntp]"))
+    with pytest.raises(RuntimeError, match="invalid key"):
+        run(config, backend=FailingBackend())
 
 
 def test_a_dry_run_counts_prompts_without_a_backend(tmp_path: Path) -> None:

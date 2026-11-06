@@ -18,6 +18,13 @@ Python package and the R package.
   and template tokens, for chat and completions transports; the manifest's backend
   block records the limit and `estimate()` counts it.
 
+### Changed
+
+- The next-token probe asks its prompts concurrently, up to `backend.concurrency`,
+  and its answers become the records of those prompts instead of being asked again
+  with the same seed; prompts with stored answers are not asked again for the probe
+  of a resumed run. A probe request that fails still stops the run.
+
 ### Fixed
 
 - Reading a CSV table or respondent file no longer raises `Pandas4Warning` on pandas
