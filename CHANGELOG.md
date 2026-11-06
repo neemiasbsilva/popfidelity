@@ -33,6 +33,10 @@ Python package and the R package.
   input tokens from OpenAI-compatible endpoints (`prompt_tokens_details.cached_tokens`)
   and the provider's reported cost where it gives one (OpenRouter's `usage.cost`).
   `--token-count` prints the reasoning tokens and the reported cost after a run.
+- `budget: {tokens: N}` in an elicitation config stops the run once its requests,
+  probe requests included, have used N input and output tokens as the provider
+  reports them; `run()` raises `popfidelity.elicit.BudgetReached` and `popfidelity
+  elicit` exits with status 3, keeping the records finished so far.
 
 ### Changed
 

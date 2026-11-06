@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import math
 import os
+import threading
 import time
 from collections.abc import Callable, Sequence
 from concurrent.futures import ThreadPoolExecutor
@@ -15,9 +16,10 @@ import pandas as pd
 
 from .. import _core
 from .._csv import read_csv_exact
+from ..errors import SpecError
 from ..questions import Mode, Question, read_questions
 from . import backends
-from .backends.base import Backend, TokenUsage
+from .backends.base import Backend, Capabilities, NtpResult, TokenUsage
 from .config import ElicitConfig
 from .parser import attempt_seed, parse_full_answer, replicate_seed, sha256_text
 from .prompts import PromptRecord, prompt_records
@@ -58,9 +60,58 @@ class TokenEstimate:
     note: str = ""
 
 
+class BudgetReached(RuntimeError):
+    """Raised when a run's requests have used the token budget set in its config."""
+
+
 def _usage_from(backend: Backend) -> TokenUsage | None:
     getter = getattr(backend, "last_usage", None)
     return getter() if getter is not None else None
+
+
+class _Metered:
+    def __init__(self, backend: Backend, tokens: int) -> None:
+        self.backend = backend
+        self.tokens = tokens
+        self.used = 0
+        self._lock = threading.Lock()
+
+    def _check(self) -> None:
+        if self.used >= self.tokens:
+            raise BudgetReached(
+                f"the run's requests used {self.used} tokens of its budget of {self.tokens}"
+            )
+
+    def _charge(self) -> None:
+        usage = _usage_from(self.backend)
+        if usage is not None:
+            with self._lock:
+                self.used += usage.input_tokens + usage.output_tokens
+
+    def capabilities(self) -> Capabilities:
+        return self.backend.capabilities()
+
+    def ntp(self, prompt: str, question: Question, *, seed: int | None) -> NtpResult:
+        self._check()
+        result = self.backend.ntp(prompt, question, seed=seed)
+        self._charge()
+        return result
+
+    def full_answer(
+        self, prompt: str, *, seed: int | None, temperature: float | None, max_tokens: int
+    ) -> str:
+        self._check()
+        text = self.backend.full_answer(
+            prompt, seed=seed, temperature=temperature, max_tokens=max_tokens
+        )
+        self._charge()
+        return text
+
+    def last_usage(self) -> TokenUsage | None:
+        return _usage_from(self.backend)
+
+    def describe(self) -> dict[str, Any]:
+        return self.backend.describe()
 
 
 TOKEN_COUNTS = (
@@ -157,6 +208,8 @@ def _ntp_record(
         result = backend.ntp(record.text, question, seed=seed)
         error = None
         usage = _usage_from(backend)
+    except BudgetReached:
+        raise
     except Exception as failure:
         if strict:
             raise
@@ -200,6 +253,8 @@ def _fa_record(
                 temperature=config.fa_temperature,
                 max_tokens=config.fa_max_tokens,
             )
+        except BudgetReached:
+            raise
         except Exception as failure:
             error = f"{type(failure).__name__}: {failure}"
             history.append({"index": attempt, "seed": draw, "error": error})
@@ -270,7 +325,7 @@ def run(
     progress: Callable[[str], None] | None = None,
 ) -> list[RunSummary]:
     """Elicits every configured question and mode, resuming from stored records; returns one summary
-    per mode.
+    per mode. Raises `BudgetReached` once the requests have used `budget.tokens`.
     """
     questions = read_questions(config.questions)
     names = config.ask or tuple(questions)
@@ -282,6 +337,10 @@ def run(
     endpoint = backend
     if endpoint is None and not dry_run:
         endpoint = backends.create(config.backend)
+    if endpoint is not None and not dry_run and config.budget_tokens is not None:
+        if getattr(endpoint, "last_usage", None) is None:
+            raise SpecError("a token budget needs a backend that reports token usage")
+        endpoint = _Metered(endpoint, config.budget_tokens)
     say = progress or (lambda message: None)
     summaries: list[RunSummary] = []
     for name in names:
@@ -341,13 +400,19 @@ def run(
             pending = [record for record in records if record.prompt_id not in finished]
             say(f"{name}/{mode}: {len(pending)} of {len(records)} prompts to request")
 
+            reached: BudgetReached | None = None
             with ThreadPoolExecutor(max_workers=max(1, config.backend.concurrency)) as pool:
-                requests = [
-                    partial(_request, endpoint, question, config, mode, attempts, record)
+                futures = [
+                    pool.submit(_request, endpoint, question, config, mode, attempts, record)
                     for record in pending
                 ]
-                for record in pool.map(lambda request: request(), requests):
-                    store.append(record)
+                for future in futures:
+                    try:
+                        store.append(future.result())
+                    except BudgetReached as stop:
+                        reached = stop
+            if reached is not None:
+                raise reached
             latest = store.latest(name, mode)
             summaries.append(
                 RunSummary(

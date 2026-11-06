@@ -74,6 +74,7 @@ class ElicitConfig:
     probe_min_mass: float = 0.10
     degrade_to_fa: bool = True
     degenerate_attempts: int = 3
+    budget_tokens: int | None = None
 
 
 def _path(base: Path, value: Any) -> Path:
@@ -120,6 +121,10 @@ def config_from_mapping(raw: Mapping[str, Any], base: Path) -> ElicitConfig:
     ntp = raw.get("ntp") or {}
     fa = raw.get("fa") or {}
     probe = raw.get("probe") or {}
+    budget = raw.get("budget") or {}
+    budget_tokens = None if budget.get("tokens") is None else int(budget["tokens"])
+    if budget_tokens is not None and budget_tokens < 1:
+        raise SpecError("budget.tokens must be a positive number of tokens")
     ask = raw.get("ask")
     options = {key: value for key, value in backend.items() if key not in known}
     top_logprobs = int(ntp.get("top_logprobs", options.get("top_logprobs", 20)))
@@ -157,6 +162,7 @@ def config_from_mapping(raw: Mapping[str, Any], base: Path) -> ElicitConfig:
         probe_min_mass=float(probe.get("min_mass", 0.10)),
         degrade_to_fa=bool(probe.get("degrade_to_fa", True)),
         degenerate_attempts=int(probe.get("degenerate_attempts", 3)),
+        budget_tokens=budget_tokens,
     )
 
 

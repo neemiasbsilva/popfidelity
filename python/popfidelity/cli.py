@@ -30,6 +30,7 @@ if TYPE_CHECKING:
     from .elicit.runner import TokenEstimate
 
 USAGE_ERROR = 2
+BUDGET_REACHED = 3
 
 
 def _facets(arguments: argparse.Namespace, labels: Sequence[str]) -> Facets | None:
@@ -256,7 +257,7 @@ def _print_actual_usage(config: ElicitConfig, questions: Sequence[str]) -> None:
 
 
 def command_elicit(arguments: argparse.Namespace) -> int:
-    from .elicit import estimate, read_config, run
+    from .elicit import BudgetReached, estimate, read_config, run
 
     _load_environment()
     config = read_config(arguments.config)
@@ -267,14 +268,18 @@ def command_elicit(arguments: argparse.Namespace) -> int:
                 config, limit=arguments.limit, modes=modes, retry_failed=arguments.retry_failed
             )
         )
-    summaries = run(
-        config,
-        limit=arguments.limit,
-        modes=modes,
-        retry_failed=arguments.retry_failed,
-        dry_run=arguments.dry_run,
-        progress=lambda message: print(message, flush=True),
-    )
+    try:
+        summaries = run(
+            config,
+            limit=arguments.limit,
+            modes=modes,
+            retry_failed=arguments.retry_failed,
+            dry_run=arguments.dry_run,
+            progress=lambda message: print(message, flush=True),
+        )
+    except BudgetReached as stop:
+        print(f"popfidelity: {stop}; the records so far are stored", file=sys.stderr)
+        return BUDGET_REACHED
     for summary in summaries:
         print(
             f"{summary.question}/{summary.mode}: {summary.prompts} prompts, "

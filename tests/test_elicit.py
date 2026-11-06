@@ -14,7 +14,9 @@ import pytest
 import popfidelity as pf
 from popfidelity.aggregate import record_cells
 from popfidelity.elicit import (
+    BudgetReached,
     ContextItem,
+    ElicitConfig,
     RecordStore,
     build_prompt,
     estimate,
@@ -32,6 +34,7 @@ from popfidelity.elicit.backends.base import Capabilities, NtpResult, TokenUsage
 from popfidelity.elicit.backends.openai_compatible import OpenAICompatibleBackend
 from popfidelity.elicit.config import BackendConfig, expand
 from popfidelity.elicit.parser import attempt_seed, replicate_seed
+from popfidelity.errors import SpecError
 from popfidelity.io import read_records
 from popfidelity.questions import question_from_mapping
 
@@ -299,6 +302,42 @@ def test_a_failing_probe_request_stops_the_run(tmp_path: Path) -> None:
     config = read_config(write_config(tmp_path, modes="[ntp]"))
     with pytest.raises(RuntimeError, match="invalid key"):
         run(config, backend=FailingBackend())
+
+
+class UsageBackend(FakeBackend):
+    def last_usage(self) -> TokenUsage:
+        return TokenUsage(10, 5)
+
+
+def budget_config(folder: Path, tokens: int) -> ElicitConfig:
+    path = write_config(folder, modes="[ntp]")
+    text = (
+        path.read_text(encoding="utf-8")
+        .replace("concurrency: 2", "concurrency: 1")
+        .replace("prompts: 2", "prompts: 1")
+    )
+    path.write_text(text + f"budget: {{tokens: {tokens}}}\n", encoding="utf-8")
+    return read_config(path)
+
+
+def test_a_token_budget_stops_the_run_and_keeps_its_records(tmp_path: Path) -> None:
+    config = budget_config(tmp_path, 10)
+    backend = UsageBackend()
+    with pytest.raises(BudgetReached, match="used 15 tokens of its budget of 10"):
+        run(config, backend=backend)
+    assert backend.calls == ["ntp"]
+    stored = tmp_path / "records" / "fake-run" / "happy" / "ntp.jsonl"
+    assert len(stored.read_text(encoding="utf-8").splitlines()) == 1
+
+
+def test_a_token_budget_needs_a_backend_that_reports_usage(tmp_path: Path) -> None:
+    with pytest.raises(SpecError, match="reports token usage"):
+        run(budget_config(tmp_path, 40), backend=FakeBackend())
+
+
+def test_a_token_budget_must_be_positive(tmp_path: Path) -> None:
+    with pytest.raises(SpecError, match="positive"):
+        budget_config(tmp_path, 0)
 
 
 def test_a_dry_run_counts_prompts_without_a_backend(tmp_path: Path) -> None:
