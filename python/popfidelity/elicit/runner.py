@@ -370,8 +370,8 @@ def estimate(
     backend: Backend | None = None,
 ) -> list[TokenEstimate]:
     """Projects input/output tokens for the pending prompts of every configured question and mode,
-    without calling the backend to answer them. `_low` assumes the first `fa` attempt parses;
-    `_high` assumes every attempt is spent. `ntp` always costs one token, so low equals high.
+    without calling the backend to answer them. `_low` assumes the first `fa` attempt parses
+    and one `ntp` token; `_high` assumes every attempt and the whole `ntp_max_tokens` are spent.
     """
     questions = read_questions(config.questions)
     names = config.ask or tuple(questions)
@@ -382,6 +382,7 @@ def estimate(
     store = RecordStore(config.records, config.run)
     endpoint = backend if backend is not None else backends.create(config.backend)
     counter = getattr(endpoint, "count_tokens", None)
+    ntp_limit = int(config.backend.options.get("ntp_max_tokens", 1))
     results: list[TokenEstimate] = []
     for name in names:
         question = questions[name]
@@ -421,7 +422,7 @@ def estimate(
                         single,
                         single,
                         len(pending),
-                        len(pending),
+                        len(pending) * ntp_limit,
                         config.fa_max_tokens,
                         config.fa_attempts,
                         config.lenient_parser,

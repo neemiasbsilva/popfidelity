@@ -11,6 +11,12 @@ Python package and the R package.
 
 - The elicitation guide documents the backend option `max_top_logprobs` for endpoints
   that return fewer than 20 alternatives, and what such a cap leaves out.
+- The `openai_compatible` backend option `ntp_max_tokens` lets a next-token request
+  generate more than one token, for endpoints that refuse a one-token limit (some
+  OpenAI models) and models that think before answering. The option probabilities
+  are read at the first answer token, after any closing `</think>` tag, whitespace
+  and template tokens, for chat and completions transports; the manifest's backend
+  block records the limit and `estimate()` counts it.
 
 ### Fixed
 

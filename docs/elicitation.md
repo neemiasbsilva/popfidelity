@@ -54,6 +54,17 @@ out the tail of the distribution; some endpoints also omit tokens of very low
 probability and return fewer alternatives than asked for. The manifest records the
 cap as `capabilities.max_top_logprobs`.
 
+A next-token request asks for one output token. Some endpoints refuse that: some
+OpenAI models answer `max_completion_tokens: 1` with "Could not finish the message
+because max_tokens or model output limit was reached", and models that always think
+emit their thinking first. For these, set the `openai_compatible` backend option
+`ntp_max_tokens`, for example to 128. The reply may then run to that many tokens, all
+billed, and the option probabilities are read at its first answer token: after the
+last closing `</think>` tag, skipping whitespace and template tokens such as
+`<|message|>`. On a model that thinks, that token is often nearly certain once the
+thinking is done, so each request amounts to one sampled answer rather than a
+distribution. `--token-count` counts the whole limit in its upper estimate.
+
 ## Records and manifests
 
 Every record holds the prompt and its SHA-256, the seed, the parsed answer or the

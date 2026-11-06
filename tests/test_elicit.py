@@ -394,6 +394,85 @@ def test_the_configured_top_logprobs_reach_the_request(tmp_path: Path) -> None:
     assert client.chat.completions.sent[-1]["top_logprobs"] == 7
 
 
+class ThinkingCompletions:
+    def __init__(self, tokens: list[tuple[str, dict[str, float]]]) -> None:
+        self.tokens = tokens
+        self.sent: list[dict[str, Any]] = []
+
+    def create(self, **arguments: Any) -> Any:
+        self.sent.append(arguments)
+        if "messages" not in arguments:
+            logprobs = SimpleNamespace(
+                tokens=[token for token, _ in self.tokens],
+                top_logprobs=[table for _, table in self.tokens],
+            )
+            return SimpleNamespace(choices=[SimpleNamespace(logprobs=logprobs)], usage=None)
+        content = [
+            SimpleNamespace(
+                token=token,
+                logprob=max(table.values()),
+                top_logprobs=[
+                    SimpleNamespace(token=key, logprob=value) for key, value in table.items()
+                ],
+            )
+            for token, table in self.tokens
+        ]
+        return SimpleNamespace(
+            choices=[SimpleNamespace(logprobs=SimpleNamespace(content=content))], usage=None
+        )
+
+
+def thinking_backend(
+    opening: list[str], preset: str, options: dict[str, Any]
+) -> tuple[OpenAICompatibleBackend, ThinkingCompletions]:
+    answer = (" C", {" C": math.log(0.6), "B": math.log(0.2)})
+    tokens = [(token, {token: math.log(0.9)}) for token in opening] + [answer, (".", {".": 0.0})]
+    completions = ThinkingCompletions(tokens)
+    client = SimpleNamespace(chat=SimpleNamespace(completions=completions), completions=completions)
+    config = BackendConfig(kind="openai_compatible", model="m", preset=preset, options=options)
+    return OpenAICompatibleBackend(config, client=client), completions
+
+
+@pytest.mark.parametrize(
+    "opening",
+    [
+        ["<think>", "Hmm", "</think>", "\n\n"],
+        ["<think>", "Hmm", "</think>", "<|message|>"],
+        [" ", "\n"],
+        [],
+    ],
+)
+@pytest.mark.parametrize("preset", ["openai", "vllm"])
+def test_a_longer_ntp_limit_reads_the_first_answer_token(opening: list[str], preset: str) -> None:
+    backend, completions = thinking_backend(opening, preset, {"ntp_max_tokens": 64})
+    result = backend.ntp("prompt", HAPPY, seed=1)
+    assert completions.sent[-1][backend.limit_parameter] == 64
+    assert result.top_token == " C"
+    assert result.shares == pytest.approx(
+        {"Very happy": 0.0, "Quite happy": 0.25, "Not very happy": 0.75, "Not at all happy": 0.0}
+    )
+    assert backend.describe()["ntp_max_tokens"] == 64
+
+
+def test_the_default_ntp_limit_reads_the_first_generated_token() -> None:
+    backend, completions = thinking_backend(["\n"], "openai", {})
+    result = backend.ntp("prompt", HAPPY, seed=1)
+    assert completions.sent[-1]["max_completion_tokens"] == 1
+    assert result.top_token == "\n"
+    assert result.degenerate
+
+
+def test_an_answer_that_never_leaves_the_thinking_is_degenerate() -> None:
+    completions = ThinkingCompletions([("</think>", {"</think>": 0.0})])
+    backend = OpenAICompatibleBackend(
+        BackendConfig(
+            kind="openai_compatible", model="m", preset="openai", options={"ntp_max_tokens": 8}
+        ),
+        client=SimpleNamespace(chat=SimpleNamespace(completions=completions)),
+    )
+    assert backend.ntp("prompt", HAPPY, seed=1).degenerate
+
+
 def test_record_store_keeps_the_latest_record_per_prompt(tmp_path: Path) -> None:
     store = RecordStore(tmp_path, "run")
     store.append({"question": "q", "mode": "fa", "prompt_id": "p", "status": "failed"})
@@ -543,3 +622,13 @@ def test_estimate_without_a_counter_reports_no_token_totals(tmp_path: Path) -> N
     results = estimate(config, backend=FakeBackend())
     assert results[0].input_tokens_low is None
     assert "no count_tokens" in results[0].note
+
+
+def test_estimate_counts_the_ntp_output_limit(tmp_path: Path) -> None:
+    path = write_config(tmp_path, modes="[ntp]")
+    text = path.read_text(encoding="utf-8").replace(
+        "concurrency: 2}", "concurrency: 2, ntp_max_tokens: 64}"
+    )
+    path.write_text(text, encoding="utf-8")
+    only = estimate(read_config(path), backend=CountingBackend())[0]
+    assert (only.output_tokens_low, only.output_tokens_high) == (2, 2 * 64)

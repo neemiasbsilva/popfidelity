@@ -3,6 +3,7 @@ from __future__ import annotations
 import os
 import re
 import warnings
+from collections.abc import Sequence
 from typing import Any
 
 from ...questions import Question
@@ -88,6 +89,18 @@ def _names(error: Exception, parameter: str) -> bool:
     return re.search(rf"(?<!\w){re.escape(parameter)}(?!\w)", str(error)) is not None
 
 
+TEMPLATE_TOKEN = re.compile(r"<\|[^|]*\|>")
+
+
+def _answer_position(tokens: Sequence[str]) -> int | None:
+    closes = [index for index, token in enumerate(tokens) if "</think" in token.lower()]
+    for index in range(closes[-1] + 1 if closes else 0, len(tokens)):
+        text = tokens[index].strip()
+        if text and not TEMPLATE_TOKEN.fullmatch(text):
+            return index
+    return None
+
+
 def _unsupported(error: Exception, parameter: str) -> bool:
     return _names(error, parameter) and bool(UNSUPPORTED.search(str(error)))
 
@@ -118,6 +131,7 @@ class OpenAICompatibleBackend:
             config.options.get("max_top_logprobs", preset.get("max_top_logprobs", 20))
         )
         self.reasoning_effort = config.options.get("reasoning_effort")
+        self.ntp_max_tokens = int(config.options.get("ntp_max_tokens", 1))
         self.dropped: set[str] = set()
         self._usage = LastUsage()
         if client is None:
@@ -196,13 +210,20 @@ class OpenAICompatibleBackend:
             )
         return self._call(model=self.config.model, prompt=prompt, **arguments)
 
+    def _position(self, tokens: Sequence[str]) -> int | None:
+        if not tokens:
+            return None
+        return 0 if self.ntp_max_tokens == 1 else _answer_position(tokens)
+
     def ntp(self, prompt: str, question: Question, *, seed: int | None) -> NtpResult:
-        """Option probabilities from the top log-probabilities of the first generated token."""
+        """Option probabilities from the top log-probabilities of the first answer token: the
+        first generated token, or with `ntp_max_tokens` above 1 the first after any thinking.
+        """
         self._usage.last = None
         if "logprobs" in self.dropped:
             return NtpResult(0.0, None)
         top = min(self.config.options.get("top_logprobs", 20), self.max_top)
-        limit = {self.limit_parameter: 1}
+        limit = {self.limit_parameter: self.ntp_max_tokens}
         if self.transport == "chat":
             response = self._request(
                 prompt, logprobs=True, top_logprobs=top, temperature=0.0, seed=seed, **limit
@@ -210,19 +231,24 @@ class OpenAICompatibleBackend:
             if "logprobs" in self.dropped:
                 return NtpResult(0.0, None)
             content = getattr(response.choices[0].logprobs, "content", None) or []
-            if not content:
+            index = self._position([str(getattr(entry, "token", "")) for entry in content])
+            if index is None:
                 return NtpResult(0.0, None)
-            pairs = [(str(entry.token), float(entry.logprob)) for entry in content[0].top_logprobs]
+            pairs = [
+                (str(entry.token), float(entry.logprob)) for entry in content[index].top_logprobs
+            ]
             return option_shares(pairs, question)
         response = self._request(prompt, logprobs=top, temperature=0.0, seed=seed, **limit)
         if "logprobs" in self.dropped:
             return NtpResult(0.0, None)
         logprobs = response.choices[0].logprobs
         tables = getattr(logprobs, "top_logprobs", None) or []
-        if not tables:
+        tokens = getattr(logprobs, "tokens", None) or [""] * len(tables)
+        index = self._position([str(token) for token in tokens[: len(tables)]])
+        if index is None:
             return NtpResult(0.0, None)
         return option_shares(
-            [(str(token), float(value)) for token, value in tables[0].items()], question
+            [(str(token), float(value)) for token, value in tables[index].items()], question
         )
 
     def full_answer(
@@ -262,4 +288,5 @@ class OpenAICompatibleBackend:
             "transport": self.transport,
             "limit_parameter": self.limit_parameter,
             "reasoning_effort": self.reasoning_effort,
+            "ntp_max_tokens": self.ntp_max_tokens,
         }
