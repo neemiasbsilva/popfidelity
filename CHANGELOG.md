@@ -21,6 +21,10 @@ Python package and the R package.
   behave: they can vary between identical requests at temperature 0, do not depend
   on temperature on OpenAI, and on models that think amount to one sampled answer
   per request.
+- The elicitation guide warns that on scales of nine or more options the default
+  letter of option 9, I, is also the first token of many refusals, which next-token
+  elicitation then counts as option 9, and shows how to skip I with per-option
+  `canonical` and `token`.
 
 ### Changed
 

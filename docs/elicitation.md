@@ -88,6 +88,36 @@ them, `backend.concurrency` at a time. If their mean answer mass is under
 instead; otherwise the probe's answers are stored as those prompts' records, so the
 probe adds no requests, and a resumed run reads the probe from the stored records.
 
+## Option letters
+
+Options are lettered A, B, C, … by default: the prompt lists `'A. Very happy'`, a
+full answer is matched against that string, and next-token elicitation reads the
+token `' A'`.
+
+On a scale of nine or more options the ninth letter is I, which is also the first
+token of many refusals, such as "I can't determine the answer from the information
+provided". Next-token elicitation counts the probability of such a refusal as
+option 9, so on long scales a model that sometimes declines shifts the answers
+towards option 9, more for the questions and respondents it declines most.
+Full-answer parsing is not affected. Each option's `canonical` (the full-answer
+string) and `token` (the next-token string) can be set, so a long scale can skip I:
+
+```yaml
+  - id: self_placement
+    text: "Where would you place yourself on a scale from 1 to 10? {options}"
+    options:
+      - {label: "1", canonical: "A. 1", token: " A"}
+      - {label: "2", canonical: "B. 2", token: " B"}
+      - {label: "3", canonical: "C. 3", token: " C"}
+      - {label: "4", canonical: "D. 4", token: " D"}
+      - {label: "5", canonical: "E. 5", token: " E"}
+      - {label: "6", canonical: "F. 6", token: " F"}
+      - {label: "7", canonical: "G. 7", token: " G"}
+      - {label: "8", canonical: "H. 8", token: " H"}
+      - {label: "9", canonical: "J. 9", token: " J"}
+      - {label: "10", canonical: "K. 10", token: " K"}
+```
+
 ## Records and manifests
 
 Every record holds the prompt and its SHA-256, the seed, the parsed answer or the
