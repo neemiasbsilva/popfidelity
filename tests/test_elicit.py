@@ -107,6 +107,28 @@ def test_the_parser_reads_the_first_line_like_the_paper_and_optionally_leniently
     assert strip_reasoning("<think>never closes") == ""
 
 
+def test_the_parser_maps_a_leading_number_to_the_letter_of_that_option() -> None:
+    letters = question_from_mapping(
+        {"id": "ten", "text": "{options}", "options": [f"o{index}" for index in range(1, 11)]}
+    )
+    assert parse_full_answer("10. o10", letters) == "J. o10"
+    assert parse_full_answer("1. o1", letters) == "A. o1"
+    assert parse_full_answer("11. o10", letters) is None
+    without_i = question_from_mapping(
+        {
+            "id": "god",
+            "text": "{options}",
+            "options": [
+                {"label": str(number), "canonical": f"{letter}. {number}", "token": f" {letter}"}
+                for number, letter in zip(range(1, 11), "ABCDEFGHJK", strict=True)
+            ],
+        }
+    )
+    assert parse_full_answer("9. 9", without_i) == "J. 9"
+    assert parse_full_answer("10. 10", without_i) == "K. 10"
+    assert parse_full_answer("I. 9", without_i) is None
+
+
 def test_the_parser_strips_a_restated_answer_label_from_chat_models() -> None:
     assert parse_full_answer("Answer: B. Quite happy", HAPPY) == "B. Quite happy"
     assert parse_full_answer("answer -B. Quite happy", HAPPY) == "B. Quite happy"

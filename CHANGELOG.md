@@ -44,6 +44,10 @@ Python package and the R package.
 - `ntp: {top_logprobs: N}` in an elicitation config sets the number of alternatives
   that next-token requests ask for; the backends read `top_logprobs` only from the
   backend options, so the configured value reached the manifest but not the request.
+- The full-answer parser reads a reply that starts with an option's number as that
+  option's letter taken from its `token`, so options lettered other than A, B, C, …
+  map correctly, and numbers of two digits map to their option ("10. …" was read as
+  "A0. …" and failed to parse).
 
 ## [0.1.2] - 2026-10-21
 

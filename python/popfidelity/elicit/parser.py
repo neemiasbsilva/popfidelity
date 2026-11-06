@@ -3,7 +3,7 @@ from __future__ import annotations
 import hashlib
 import re
 
-from ..questions import LETTERS, Question
+from ..questions import Question
 
 THINKING = re.compile(r"<think>.*?</think>", flags=re.DOTALL | re.IGNORECASE)
 
@@ -12,6 +12,8 @@ UNCLOSED = re.compile(r"<think>.*$", flags=re.DOTALL | re.IGNORECASE)
 DECORATION = " \t\"'*`_"
 
 LABEL = re.compile(r"^\s*answer\s*[:\-]\s*", re.IGNORECASE)
+
+LEADING_NUMBER = re.compile(r"^\d+")
 
 
 def strip_reasoning(text: str) -> str:
@@ -26,9 +28,10 @@ def _first_line(text: str) -> str:
 def _letters_for_digits(line: str, question: Question) -> str:
     if question.canonical == question.labels:
         return line
-    for index, letter in enumerate(LETTERS[: len(question.options)], start=1):
-        line = re.sub(rf"^{index}", letter, line)
-    return line
+    found = LEADING_NUMBER.match(line)
+    if found is None or not 1 <= int(found[0]) <= len(question.options):
+        return line
+    return question.options[int(found[0]) - 1].token.strip() + line[found.end() :]
 
 
 def _strict(line: str, question: Question) -> str | None:
