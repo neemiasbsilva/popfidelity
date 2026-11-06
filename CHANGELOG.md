@@ -5,6 +5,15 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Fixed
+
+- Reading a CSV table or respondent file no longer raises `Pandas4Warning` on pandas
+  3.1, which deprecated `float_precision` and reads floats exactly by default; older
+  pandas still gets `float_precision="round_trip"`, without which about three in ten
+  values of a random sample read back inexactly.
+
 ## [0.1.2] - 2026-10-21
 
 ### Added

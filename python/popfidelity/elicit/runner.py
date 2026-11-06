@@ -13,6 +13,7 @@ from typing import Any, cast
 import pandas as pd
 
 from .. import _core
+from .._csv import read_csv_exact
 from ..questions import Mode, Question, read_questions
 from . import backends
 from .backends.base import Backend, TokenUsage
@@ -106,7 +107,7 @@ def _respondents(config: ElicitConfig) -> pd.DataFrame:
     suffix = config.respondents.suffix.lower()
     if suffix == ".parquet":
         return pd.read_parquet(config.respondents)
-    return pd.read_csv(config.respondents, float_precision="round_trip")
+    return read_csv_exact(config.respondents)
 
 
 def _probe(
