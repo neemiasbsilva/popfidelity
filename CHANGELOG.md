@@ -17,6 +17,10 @@ Python package and the R package.
   are read at the first answer token, after any closing `</think>` tag, whitespace
   and template tokens, for chat and completions transports; the manifest's backend
   block records the limit and `estimate()` counts it.
+- The elicitation guide describes how next-token probabilities from hosted models
+  behave: they can vary between identical requests at temperature 0, do not depend
+  on temperature on OpenAI, and on models that think amount to one sampled answer
+  per request.
 
 ### Changed
 

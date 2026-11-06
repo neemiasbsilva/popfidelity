@@ -19,6 +19,23 @@ Keys come from environment variables or a `.env` file in the working directory
 (`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, `HF_TOKEN` and others;
 see `.env.example`).
 
+## Next-token on hosted models
+
+Next-token elicitation asks each profile once, at temperature 0. On hosted
+endpoints that one answer is a draw, not a fixed value:
+
+- The returned probabilities can vary between identical requests, with the same
+  seed at temperature 0, by enough to matter beside the differences between
+  cells. Repeating the run as replicates, each under its own run name, and
+  averaging the passes reduces this, though passes are partly alike, so each adds
+  less than an independent draw would.
+- On OpenAI the returned log-probabilities do not depend on the request's
+  temperature: they are the model's unscaled probabilities, so a temperature
+  above 0 neither widens nor narrows them.
+- On a model that thinks before answering, the answer token after the thinking is
+  often nearly certain. Each request then amounts to one sampled answer, and a
+  distribution needs as many requests as full answers would.
+
 ## A configuration
 
 ```yaml
