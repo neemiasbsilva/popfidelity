@@ -88,6 +88,26 @@ them, `backend.concurrency` at a time. If their mean answer mass is under
 instead; otherwise the probe's answers are stored as those prompts' records, so the
 probe adds no requests, and a resumed run reads the probe from the stored records.
 
+An `openai_compatible` backend sends the model, the prompt, the sampling settings and
+`reasoning_effort`. `extra_body` adds fields to every request, for settings such as
+OpenRouter's provider routing and reasoning, and `drop` names parameters never to
+send (`temperature`, `seed`, `logprobs`, `top_logprobs` or `reasoning_effort`):
+
+```yaml
+backend:
+  kind: openai_compatible
+  preset: openrouter
+  model: vendor/model-name
+  extra_body:
+    reasoning: {enabled: false}
+    provider: {order: [provider-name], allow_fallbacks: false, require_parameters: true}
+  drop: [seed]
+```
+
+The backend also stops sending a parameter that an endpoint's error names, but a
+router that finds no provider for a parameter, as OpenRouter does with
+`require_parameters: true`, does not name it.
+
 ## Option letters
 
 Options are lettered A, B, C, … by default: the prompt lists `'A. Very happy'`, a

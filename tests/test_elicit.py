@@ -536,6 +536,41 @@ def test_an_answer_that_never_leaves_the_thinking_is_degenerate() -> None:
     assert backend.ntp("prompt", HAPPY, seed=1).degenerate
 
 
+def test_extra_body_and_drop_shape_every_request() -> None:
+    routing = {
+        "provider": {"order": ["provider-name"], "allow_fallbacks": False},
+        "reasoning": {"enabled": False},
+    }
+    client = fake_client()
+    backend = OpenAICompatibleBackend(
+        BackendConfig(
+            kind="openai_compatible",
+            model="m",
+            preset="openrouter",
+            options={"extra_body": routing, "drop": ["seed"]},
+        ),
+        client=client,
+    )
+    assert not backend.ntp("prompt", HAPPY, seed=1).degenerate
+    backend.full_answer("prompt", seed=2, temperature=0.7, max_tokens=8)
+    for sent in client.chat.completions.sent:
+        assert "seed" not in sent
+        assert sent["extra_body"] == routing
+    assert backend.capabilities().seed is False
+    assert backend.describe()["extra_body"] == routing
+    assert backend.describe()["drop"] == ["seed"]
+
+
+def test_drop_names_only_optional_parameters() -> None:
+    with pytest.raises(ValueError, match="messages"):
+        OpenAICompatibleBackend(
+            BackendConfig(
+                kind="openai_compatible", model="m", preset="openai", options={"drop": ["messages"]}
+            ),
+            client=fake_client(),
+        )
+
+
 def test_record_store_keeps_the_latest_record_per_prompt(tmp_path: Path) -> None:
     store = RecordStore(tmp_path, "run")
     store.append({"question": "q", "mode": "fa", "prompt_id": "p", "status": "failed"})

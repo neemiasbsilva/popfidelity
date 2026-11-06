@@ -25,6 +25,9 @@ Python package and the R package.
   letter of option 9, I, is also the first token of many refusals, which next-token
   elicitation then counts as option 9, and shows how to skip I with per-option
   `canonical` and `token`.
+- The `openai_compatible` backend options `extra_body`, fields added to every request
+  (OpenRouter's `provider` and `reasoning` settings), and `drop`, parameters never
+  sent. The manifest's backend block records both.
 
 ### Changed
 

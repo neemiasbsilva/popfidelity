@@ -132,7 +132,12 @@ class OpenAICompatibleBackend:
         )
         self.reasoning_effort = config.options.get("reasoning_effort")
         self.ntp_max_tokens = int(config.options.get("ntp_max_tokens", 1))
-        self.dropped: set[str] = set()
+        self.extra_body = dict(config.options.get("extra_body") or {})
+        self.drop = tuple(str(name) for name in config.options.get("drop") or ())
+        unknown = sorted(set(self.drop) - set(OPTIONAL))
+        if unknown:
+            raise ValueError(f"drop takes only {', '.join(OPTIONAL)}; not {', '.join(unknown)}")
+        self.dropped: set[str] = set(self.drop)
         self._usage = LastUsage()
         if client is None:
             from openai import OpenAI
@@ -168,6 +173,8 @@ class OpenAICompatibleBackend:
                 for key, value in arguments.items()
                 if key not in self.dropped and value is not None
             }
+            if self.extra_body:
+                sent["extra_body"] = {**self.extra_body, **(sent.get("extra_body") or {})}
             try:
                 response = endpoint.create(**sent)
             except Exception as error:
@@ -289,4 +296,6 @@ class OpenAICompatibleBackend:
             "limit_parameter": self.limit_parameter,
             "reasoning_effort": self.reasoning_effort,
             "ntp_max_tokens": self.ntp_max_tokens,
+            "extra_body": self.extra_body or None,
+            "drop": list(self.drop) or None,
         }
