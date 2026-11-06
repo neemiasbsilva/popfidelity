@@ -121,6 +121,9 @@ def config_from_mapping(raw: Mapping[str, Any], base: Path) -> ElicitConfig:
     fa = raw.get("fa") or {}
     probe = raw.get("probe") or {}
     ask = raw.get("ask")
+    options = {key: value for key, value in backend.items() if key not in known}
+    top_logprobs = int(ntp.get("top_logprobs", options.get("top_logprobs", 20)))
+    options["top_logprobs"] = top_logprobs
     return ElicitConfig(
         run=str(raw["run"]),
         backend=BackendConfig(
@@ -131,7 +134,7 @@ def config_from_mapping(raw: Mapping[str, Any], base: Path) -> ElicitConfig:
             api_key_env=backend.get("api_key_env") or None,
             transport=transport,
             concurrency=int(backend.get("concurrency", 4)),
-            options={key: value for key, value in backend.items() if key not in known},
+            options=options,
         ),
         questions=_path(base, raw["questions"]),
         ask=() if ask is None else tuple(str(name) for name in ask),
@@ -143,7 +146,7 @@ def config_from_mapping(raw: Mapping[str, Any], base: Path) -> ElicitConfig:
         modes=modes,
         seed=int(raw.get("seed", DEFAULT_SEED)),
         replicate=int(raw.get("replicate", 1)),
-        top_logprobs=int(ntp.get("top_logprobs", 20)),
+        top_logprobs=top_logprobs,
         fa_temperature=None
         if fa.get("temperature", 0.7) is None
         else float(fa.get("temperature", 0.7)),

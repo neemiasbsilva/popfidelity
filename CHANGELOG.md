@@ -7,6 +7,11 @@ Python package and the R package.
 
 ## [Unreleased]
 
+### Added
+
+- The elicitation guide documents the backend option `max_top_logprobs` for endpoints
+  that return fewer than 20 alternatives, and what such a cap leaves out.
+
 ### Fixed
 
 - Reading a CSV table or respondent file no longer raises `Pandas4Warning` on pandas
@@ -19,6 +24,9 @@ Python package and the R package.
   `param` field or by their whole name, a `top_logprobs` above the endpoint's stated
   maximum ("less than or equal to 5", "[0, 5]") is lowered to it, and a rejected
   `logprobs` raises a `RuntimeWarning`.
+- `ntp: {top_logprobs: N}` in an elicitation config sets the number of alternatives
+  that next-token requests ask for; the backends read `top_logprobs` only from the
+  backend options, so the configured value reached the manifest but not the request.
 
 ## [0.1.2] - 2026-10-21
 

@@ -45,6 +45,15 @@ and output tokens of the pending prompts first, and the tokens billed after the 
 Anthropic counts the input tokens exactly; for OpenAI-compatible endpoints
 `tiktoken` estimates them.
 
+`ntp.top_logprobs` is the number of alternatives a next-token request asks for. An
+endpoint that returns fewer refuses larger requests: set the backend option
+`max_top_logprobs` to its limit. The `hf-router` and `tgi` presets set 5, and some
+OpenAI models and providers behind OpenRouter also allow 5. With a cap, options
+outside the returned tokens get no probability, so the renormalised shares leave
+out the tail of the distribution; some endpoints also omit tokens of very low
+probability and return fewer alternatives than asked for. The manifest records the
+cap as `capabilities.max_top_logprobs`.
+
 ## Records and manifests
 
 Every record holds the prompt and its SHA-256, the seed, the parsed answer or the

@@ -25,7 +25,7 @@ from popfidelity.elicit import (
     stable_seed,
     strip_reasoning,
 )
-from popfidelity.elicit.backends import option_shares
+from popfidelity.elicit.backends import create, option_shares
 from popfidelity.elicit.backends.anthropic import AnthropicBackend
 from popfidelity.elicit.backends.base import Capabilities, NtpResult, TokenUsage
 from popfidelity.elicit.backends.openai_compatible import OpenAICompatibleBackend
@@ -382,6 +382,16 @@ def test_a_rejected_top_logprobs_is_dropped_without_logprobs() -> None:
     assert backend.capabilities().dropped == ("top_logprobs",)
     assert backend.capabilities().logprobs is True
     assert client.chat.completions.sent[-1]["logprobs"] is True
+
+
+def test_the_configured_top_logprobs_reach_the_request(tmp_path: Path) -> None:
+    path = write_config(tmp_path)
+    path.write_text(path.read_text(encoding="utf-8") + "ntp: {top_logprobs: 7}\n", encoding="utf-8")
+    config = read_config(path)
+    client = fake_client()
+    create(config.backend, client=client).ntp("prompt", HAPPY, seed=1)
+    assert config.top_logprobs == 7
+    assert client.chat.completions.sent[-1]["top_logprobs"] == 7
 
 
 def test_record_store_keeps_the_latest_record_per_prompt(tmp_path: Path) -> None:
