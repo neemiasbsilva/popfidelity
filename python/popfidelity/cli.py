@@ -245,9 +245,13 @@ def _print_actual_usage(config: ElicitConfig, questions: Sequence[str]) -> None:
         if usage is None:
             print(f"actual {name}: no usage reported by the backend")
         else:
+            reasoning = usage.get("reasoning_tokens") or 0
+            cost = usage.get("cost")
             print(
                 f"actual {name}: input {usage['input_tokens']} tokens, "
                 f"output {usage['output_tokens']} tokens"
+                + (f" ({reasoning} reasoning)" if reasoning else "")
+                + ("" if cost is None else f", cost ${cost:.4f} as reported")
             )
 
 

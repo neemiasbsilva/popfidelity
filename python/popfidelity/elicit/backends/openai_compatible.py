@@ -101,6 +101,18 @@ def _answer_position(tokens: Sequence[str]) -> int | None:
     return None
 
 
+def _detail(usage: Any, group: str, name: str) -> int:
+    details = getattr(usage, group, None)
+    if isinstance(details, dict):
+        return int(details.get(name) or 0)
+    return int(getattr(details, name, 0) or 0)
+
+
+def _cost(usage: Any) -> float | None:
+    cost = getattr(usage, "cost", None)
+    return None if cost is None else float(cost)
+
+
 def _unsupported(error: Exception, parameter: str) -> bool:
     return _names(error, parameter) and bool(UNSUPPORTED.search(str(error)))
 
@@ -202,6 +214,13 @@ class OpenAICompatibleBackend:
                 else TokenUsage(
                     input_tokens=int(getattr(usage, "prompt_tokens", 0) or 0),
                     output_tokens=int(getattr(usage, "completion_tokens", 0) or 0),
+                    cache_read_input_tokens=_detail(
+                        usage, "prompt_tokens_details", "cached_tokens"
+                    ),
+                    reasoning_tokens=_detail(
+                        usage, "completion_tokens_details", "reasoning_tokens"
+                    ),
+                    cost=_cost(usage),
                 )
             )
             return response

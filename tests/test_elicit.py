@@ -594,6 +594,57 @@ def test_openai_backend_reports_usage_from_the_response(monkeypatch: pytest.Monk
     assert backend.last_usage() == TokenUsage(input_tokens=11, output_tokens=3)
 
 
+def test_openai_backend_reports_reasoning_and_cached_tokens_and_cost() -> None:
+    client = fake_client()
+    client.chat.completions.usage = SimpleNamespace(
+        prompt_tokens=100,
+        completion_tokens=40,
+        prompt_tokens_details=SimpleNamespace(cached_tokens=64),
+        completion_tokens_details={"reasoning_tokens": 30},
+        cost=0.0012,
+    )
+    backend = OpenAICompatibleBackend(
+        BackendConfig(kind="openai_compatible", model="m", preset="openrouter"), client=client
+    )
+    backend.full_answer("prompt", seed=1, temperature=0.7, max_tokens=8)
+    assert backend.last_usage() == TokenUsage(
+        input_tokens=100,
+        output_tokens=40,
+        cache_read_input_tokens=64,
+        reasoning_tokens=30,
+        cost=0.0012,
+    )
+
+
+class BilledBackend(FakeBackend):
+    def last_usage(self) -> TokenUsage:
+        return TokenUsage(10, 5, reasoning_tokens=3, cost=0.25)
+
+
+def test_records_and_manifests_sum_reasoning_tokens_and_cost(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    from popfidelity.cli import _print_actual_usage
+
+    config = read_config(write_config(tmp_path, modes="[ntp]"))
+    run(config, backend=BilledBackend())
+    folder = tmp_path / "records" / "fake-run" / "happy"
+    record = json.loads((folder / "ntp.jsonl").read_text(encoding="utf-8").splitlines()[0])
+    assert record["usage"]["reasoning_tokens"] == 3
+    assert record["usage"]["cost"] == 0.25
+    manifest = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
+    assert manifest["usage"] == {
+        "input_tokens": 20,
+        "output_tokens": 10,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "reasoning_tokens": 6,
+        "cost": 0.5,
+    }
+    _print_actual_usage(config, ["happy"])
+    assert "output 10 tokens (6 reasoning), cost $0.5000 as reported" in capsys.readouterr().out
+
+
 def test_each_worker_thread_reads_the_usage_of_its_own_call() -> None:
     client = fake_client()
     backend = OpenAICompatibleBackend(

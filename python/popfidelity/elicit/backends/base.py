@@ -23,12 +23,16 @@ class Capabilities:
 
 @dataclass(frozen=True, slots=True)
 class TokenUsage:
-    """Tokens billed for one API call, as the provider reports them."""
+    """Tokens billed for one API call, as the provider reports them; `reasoning_tokens` are part of
+    `output_tokens`, and `cost` is the provider's own figure in dollars where it reports one.
+    """
 
     input_tokens: int
     output_tokens: int
     cache_creation_input_tokens: int = 0
     cache_read_input_tokens: int = 0
+    reasoning_tokens: int = 0
+    cost: float | None = None
 
 
 class LastUsage(threading.local):

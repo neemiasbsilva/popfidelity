@@ -28,6 +28,11 @@ Python package and the R package.
 - The `openai_compatible` backend options `extra_body`, fields added to every request
   (OpenRouter's `provider` and `reasoning` settings), and `drop`, parameters never
   sent. The manifest's backend block records both.
+- Token usage in records and manifests includes reasoning tokens
+  (`completion_tokens_details.reasoning_tokens`, part of the output tokens), cached
+  input tokens from OpenAI-compatible endpoints (`prompt_tokens_details.cached_tokens`)
+  and the provider's reported cost where it gives one (OpenRouter's `usage.cost`).
+  `--token-count` prints the reasoning tokens and the reported cost after a run.
 
 ### Changed
 
