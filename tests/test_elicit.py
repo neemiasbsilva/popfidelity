@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import dataclasses
 import json
 import math
 import threading
@@ -338,6 +339,17 @@ def test_a_token_budget_needs_a_backend_that_reports_usage(tmp_path: Path) -> No
 def test_a_token_budget_must_be_positive(tmp_path: Path) -> None:
     with pytest.raises(SpecError, match="positive"):
         budget_config(tmp_path, 0)
+
+
+def test_a_second_replicate_needs_its_own_run_name(tmp_path: Path) -> None:
+    config = read_config(write_config(tmp_path))
+    run(config, backend=FakeBackend())
+    second = dataclasses.replace(config, replicate=2)
+    backend = FakeBackend()
+    with pytest.raises(SpecError, match="holds replicate 1"):
+        run(second, backend=backend)
+    assert backend.calls == []
+    assert run(dataclasses.replace(second, run="fake-run-2"), backend=backend)
 
 
 def test_a_dry_run_counts_prompts_without_a_backend(tmp_path: Path) -> None:

@@ -165,6 +165,16 @@ def _respondents(config: ElicitConfig) -> pd.DataFrame:
     return read_csv_exact(config.respondents)
 
 
+def _check_replicate(store: RecordStore, question: str, mode: Mode, replicate: int) -> None:
+    first = next(store.records(question, mode), None)
+    stored = None if first is None else first.get("replicate", 1)
+    if stored is not None and stored != replicate:
+        raise SpecError(
+            f"{store.path(question, mode)} holds replicate {stored}; records are kept per "
+            f"prompt, so replicate {replicate} needs a run name of its own"
+        )
+
+
 def _probe(
     backend: Backend,
     records: Sequence[PromptRecord],
@@ -345,6 +355,8 @@ def run(
     summaries: list[RunSummary] = []
     for name in names:
         question = questions[name]
+        for mode in chosen:
+            _check_replicate(store, name, mode, config.replicate)
         plan = {
             mode: prompt_records(
                 people, config.context, question, mode, respondent=config.respondent

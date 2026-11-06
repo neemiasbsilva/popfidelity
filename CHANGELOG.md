@@ -64,6 +64,11 @@ Python package and the R package.
   option's letter taken from its `token`, so options lettered other than A, B, C, …
   map correctly, and numbers of two digits map to their option ("10. …" was read as
   "A0. …" and failed to parse).
+- A run whose folder holds records of another replicate stops with a `SpecError`.
+  Records are kept per prompt whatever the replicate, so a second replicate under
+  the same run name found every prompt done, asked nothing and rewrote the
+  manifests as if it had run. The elicitation guide says to give each replicate its
+  own run name.
 
 ## [0.1.2] - 2026-10-21
 
