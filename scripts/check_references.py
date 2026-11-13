@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT / "docs"))
 
 from bibliography import entries  # noqa: E402
 
-AGENT = "popfidelity-reference-check (https://github.com/neemiasbsilva/popfidelity)"
+AGENT = "popfidelity-reference-check (https://github.com/anonymous/popfidelity)"
 ATOM = "{http://www.w3.org/2005/Atom}"
 TITLE_AGREEMENT = 0.85
 

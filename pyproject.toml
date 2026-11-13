@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
-authors = [{ name = "Neemias B. da Silva", email = "neemiasbsilva@gmail.com" }]
+authors = [{ name = "Anonymous" }]
 keywords = ["llm", "survey", "silicon sampling", "population fidelity", "evaluation"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -43,10 +43,9 @@ parquet = ["pyarrow>=17"]
 plot = ["matplotlib>=3.8,<4"]
 
 [project.urls]
-Homepage = "https://neemiasbsilva.github.io/popfidelity/"
-Repository = "https://github.com/neemiasbsilva/popfidelity"
-Issues = "https://github.com/neemiasbsilva/popfidelity/issues"
-Paper = "https://arxiv.org/abs/2609.36253"
+Homepage = "https://anonymous.github.io/popfidelity/"
+Repository = "https://github.com/anonymous/popfidelity"
+Issues = "https://github.com/anonymous/popfidelity/issues"
 
 [project.scripts]
 popfidelity = "popfidelity.cli:main"

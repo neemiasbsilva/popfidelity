@@ -1,7 +1,7 @@
 [package]
 name = "popfidelityr"
 version = "0.1.2"
-authors = ["Neemias B. da Silva <neemiasbsilva@gmail.com>"]
+authors = ["Anonymous"]
 edition = "2024"
 rust-version = "1.85"
 license = "Apache-2.0"

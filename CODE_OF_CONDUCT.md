@@ -9,6 +9,6 @@ We want a community where anyone can take part without harassment, whatever thei
 background or experience. Be respectful, assume good faith, and accept
 constructive criticism.
 
-Report unacceptable behaviour to the maintainer, Neemias B. da Silva, at
-neemiasbsilva@gmail.com. Reports are handled confidentially, and the maintainer
+Report unacceptable behaviour to the maintainer, whose contact details are withheld
+during double-blind review. Reports are handled confidentially, and the maintainer
 will act as the Covenant's enforcement guidelines describe.

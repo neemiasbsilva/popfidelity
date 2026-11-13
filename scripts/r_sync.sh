@@ -38,7 +38,7 @@ build_core() {
 [package]
 name = "popfidelity"
 version = "$version"
-authors = ["Neemias B. da Silva <neemiasbsilva@gmail.com>"]
+authors = ["Anonymous"]
 edition = "2024"
 rust-version = "1.85"
 license = "Apache-2.0"

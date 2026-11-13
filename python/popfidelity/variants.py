@@ -18,8 +18,8 @@ VariantSpec = tuple[str, str, str, str, bool, str, bool, int | None]
 
 @dataclass(frozen=True, slots=True)
 class Variant:
-    """One specification of the score; the default is the Population Fidelity Score of da Silva et
-    al. (2026).
+    """One specification of the score; the default is the Population Fidelity Score of Anonymous
+    (2026).
     """
 
     name: str = "default"

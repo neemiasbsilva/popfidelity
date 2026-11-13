@@ -8,7 +8,6 @@
 ![mypy](https://img.shields.io/badge/mypy-strict-2A6DB2)
 ![tests](https://img.shields.io/badge/tests-180-4c1)
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue)
-[![arXiv](https://img.shields.io/badge/arXiv-2609.36253-B31B1B)](https://arxiv.org/abs/2609.36253)
 
 A language model that answers survey questions can match the average answer of a
 population and still erase the differences between the people in it.
@@ -18,7 +17,7 @@ line the same numbers.
 
 ## What it measures
 
-The **Population Fidelity Score** (PFS; da Silva et al., 2026) compares the survey
+The **Population Fidelity Score** (PFS; Anonymous, 2026) compares the survey
 and the model on cells, the subpopulations a survey reports, and checks three
 conditions:
 
@@ -46,8 +45,8 @@ models; 66 ship in this release:
 | Reliability | 7 | ICC, Krippendorff's alpha, Fleiss' kappa, Cronbach's alpha, Spearman-Brown, noise-to-signal |
 | Structure, inference, artefacts | 7 | Mantel test, quality bands, cell bootstrap, permutation nulls, pooled t intervals, mismatch rate |
 
-The [measure catalogue](https://neemiasbsilva.github.io/popfidelity/measures/)
-lists all 126, including those planned for later releases, and 17 benchmarks.
+The documentation's measure catalogue, also printed by `popfidelity registry`, lists
+all 126, including those planned for later releases, and 17 benchmarks.
 
 ## Install
 
@@ -56,7 +55,7 @@ pip install popfidelity
 ```
 
 ```r
-remotes::install_github("neemiasbsilva/popfidelity", subdir = "r")
+remotes::install_github("anonymous/popfidelity", subdir = "r")
 ```
 
 ```bash
@@ -134,7 +133,7 @@ The CES example has a configuration for each backend. It reads the respondents a
 questions kept in the repository, so it runs from a clone:
 
 ```bash
-git clone https://github.com/neemiasbsilva/popfidelity
+git clone https://github.com/anonymous/popfidelity
 cd popfidelity
 popfidelity elicit --config examples/ces/elicit/ollama.yaml --limit 8
 popfidelity aggregate records --config examples/ces/elicit/ollama.yaml --out model_cells.csv
@@ -157,11 +156,11 @@ with the packages, so the rest runs from a clone, with commands given from its r
 
 | Example | Survey | Model answers |
 | --- | --- | --- |
-| [toy](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/toy) | the paper's toy cells | models M1 to M3 |
-| [ces](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/ces) | Cooperative Election Study 2024, 96 cells | qwen3-vl:2b on Ollama, and configurations for six other backends |
-| [twin2k](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/twin2k) | Twin-2K-500 wave 4, 24 cells | GPT-4.1-mini digital twins and a human retest ceiling |
-| [globalopinionqa](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/globalopinionqa) | GlobalOpinionQA, 90 countries, fetched at run time | qwen3-vl:2b on Ollama, one country per interview |
-| [machine-bias](https://github.com/neemiasbsilva/popfidelity/tree/main/examples/machine-bias) | World Values Survey cells | the paper's archived and fine-tuned models |
+| [toy](examples/toy) | the paper's toy cells | models M1 to M3 |
+| [ces](examples/ces) | Cooperative Election Study 2024, 96 cells | qwen3-vl:2b on Ollama, and configurations for six other backends |
+| [twin2k](examples/twin2k) | Twin-2K-500 wave 4, 24 cells | GPT-4.1-mini digital twins and a human retest ceiling |
+| [globalopinionqa](examples/globalopinionqa) | GlobalOpinionQA, 90 countries, fetched at run time | qwen3-vl:2b on Ollama, one country per interview |
+| [machine-bias](examples/machine-bias) | World Values Survey cells | the paper's archived and fine-tuned models |
 
 On the CES, the local model is close to every cell on average but does not order
 the cells as the survey does, so structure binds and PFS stays at 0.30 or below.
@@ -189,31 +188,15 @@ uv sync --locked --group dev --extra api --extra parquet
 ./run.sh parity   # Python against R
 ```
 
-See [CONTRIBUTING.md](https://github.com/neemiasbsilva/popfidelity/blob/main/CONTRIBUTING.md)
-for the conventions.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the conventions.
 
 ## Citation
 
-```bibtex
-TODO - Demo Paper
-
-@misc{dasilva2026population,
-  author = {da Silva, Neemias B. and Lukk, Martin and Sutani, Ali and Moturu, Abhishek and
-            Yang, Harris and Silver, Daniel and Ratto, Matt and Silva, Thiago H.},
-  title = {Population Fidelity: Evaluating Population Representativeness in {LLMs}},
-  year = {2026},
-  eprint = {2609.36253},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.CL}
-}
-```
-
-Please also cite the works behind the other measures you report; the registry
-names them. The software citation is in
-[CITATION.cff](https://github.com/neemiasbsilva/popfidelity/blob/main/CITATION.cff).
+The citation of the paper that defines the Population Fidelity Score is withheld
+during double-blind review. Please also cite the works behind the other measures
+you report; the registry names them. The software citation is in
+[CITATION.cff](CITATION.cff).
 
 ## Licence
 
-Apache License 2.0; see
-[LICENSE](https://github.com/neemiasbsilva/popfidelity/blob/main/LICENSE) and
-[NOTICE](https://github.com/neemiasbsilva/popfidelity/blob/main/NOTICE).
+Apache License 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).

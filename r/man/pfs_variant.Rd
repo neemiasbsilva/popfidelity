@@ -2,7 +2,7 @@
 % Please edit documentation in R/pfs.R
 \name{pfs_variant}
 \alias{pfs_variant}
-\title{One specification of the score; the default is the Population Fidelity Score of da Silva et al. (2026)}
+\title{One specification of the score; the default is the Population Fidelity Score of Anonymous (2026)}
 \usage{
 pfs_variant(
   name = "default",
@@ -39,7 +39,7 @@ pfs_variant(
 A \code{popfidelity_variant} object.
 }
 \description{
-One specification of the score; the default is the Population Fidelity Score of da Silva et al. (2026)
+One specification of the score; the default is the Population Fidelity Score of Anonymous (2026)
 }
 \examples{
 pfs_variant()

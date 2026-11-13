@@ -18,7 +18,7 @@
 === "R"
 
     ```r
-    remotes::install_github("neemiasbsilva/popfidelity", subdir = "r")
+    remotes::install_github("anonymous/popfidelity", subdir = "r")
     ```
 
     The package compiles its Rust core, so it needs Cargo and rustc 1.85 or newer,
@@ -35,7 +35,7 @@
 === "From a clone"
 
     ```bash
-    git clone https://github.com/neemiasbsilva/popfidelity
+    git clone https://github.com/anonymous/popfidelity
     cd popfidelity
     uv sync --locked --group dev --extra api --extra parquet
     ./run.sh test
@@ -122,7 +122,7 @@ with their fetch scripts, elicitation configurations and scored tables, live in 
 repository, so they run from a clone:
 
 ```bash
-git clone https://github.com/neemiasbsilva/popfidelity
+git clone https://github.com/anonymous/popfidelity
 cd popfidelity
 ```
 

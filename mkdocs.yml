@@ -1,10 +1,10 @@
 site_name: popfidelity
 site_description: Population fidelity of language-model survey responses, in Python, R and Rust
-site_url: https://neemiasbsilva.github.io/popfidelity/
-repo_url: https://github.com/neemiasbsilva/popfidelity
-repo_name: neemiasbsilva/popfidelity
+site_url: https://anonymous.github.io/popfidelity/
+repo_url: https://github.com/anonymous/popfidelity
+repo_name: anonymous/popfidelity
 edit_uri: edit/main/docs/
-copyright: Copyright 2026 Neemias B. da Silva, Apache License 2.0
+copyright: Copyright 2026 Anonymous Authors, Apache License 2.0
 
 theme:
   name: material

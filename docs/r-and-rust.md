@@ -4,10 +4,10 @@
 
 The R package lives in `r/` of the repository and calls the same Rust core through
 [extendr](https://extendr.github.io/). Its reference pages are at
-[neemiasbsilva.github.io/popfidelity/r](https://neemiasbsilva.github.io/popfidelity/r/).
+[anonymous.github.io/popfidelity/r](https://anonymous.github.io/popfidelity/r/).
 
 ```r
-remotes::install_github("neemiasbsilva/popfidelity", subdir = "r")
+remotes::install_github("anonymous/popfidelity", subdir = "r")
 library(popfidelity)
 survey <- read_cells(example_path("toy", "survey_cells.csv"))
 ```
@@ -19,7 +19,7 @@ Cells are `popfidelity_cells` objects built with `cells_from_matrix()`,
 
 The core crate, `popfidelity` in `crates/popfidelity`, has no dependencies and no
 unsafe code; `cargo add popfidelity` adds it from crates.io. Its documentation is at
-[neemiasbsilva.github.io/popfidelity/rust](https://neemiasbsilva.github.io/popfidelity/rust/popfidelity/).
+[anonymous.github.io/popfidelity/rust](https://anonymous.github.io/popfidelity/rust/popfidelity/).
 
 ```rust
 use popfidelity::{Panel, Variant, evaluate};
