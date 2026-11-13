@@ -192,10 +192,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the conventions.
 
 ## Citation
 
-The citation of the paper that defines the Population Fidelity Score is withheld
-during double-blind review. Please also cite the works behind the other measures
-you report; the registry names them. The software citation is in
-[CITATION.cff](CITATION.cff).
+```bibtex
+Soon
+
+
+```
+
+[comment]: <> (Please also cite the works behind the other measures you report; the registry)
+[comment]: <> (names them. The software citation is in)
+
 
 ## Licence
 
