@@ -201,8 +201,8 @@ Soon
 ```
 
 [comment]: <> (Please also cite the works behind the other measures you report; the registry)
-%names them. The software citation is in
-%[CITATION.cff](https://github.com/neemiasbsilva/popfidelity/blob/main/CITATION.cff).
+[comment]: <> (names them. The software citation is in)
+[comment]: <> ([CITATION.cff](https://github.com/neemiasbsilva/popfidelity/blob/main/CITATION.cff).)
 
 ## Licence
 
