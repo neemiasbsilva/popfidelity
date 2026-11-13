@@ -195,22 +195,14 @@ for the conventions.
 ## Citation
 
 ```bibtex
-TODO - Demo Paper
+Soon
 
-@misc{dasilva2026population,
-  author = {da Silva, Neemias B. and Lukk, Martin and Sutani, Ali and Moturu, Abhishek and
-            Yang, Harris and Silver, Daniel and Ratto, Matt and Silva, Thiago H.},
-  title = {Population Fidelity: Evaluating Population Representativeness in {LLMs}},
-  year = {2026},
-  eprint = {2609.36253},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.CL}
-}
+
 ```
 
-Please also cite the works behind the other measures you report; the registry
-names them. The software citation is in
-[CITATION.cff](https://github.com/neemiasbsilva/popfidelity/blob/main/CITATION.cff).
+[comment]: <> (Please also cite the works behind the other measures you report; the registry)
+%names them. The software citation is in
+%[CITATION.cff](https://github.com/neemiasbsilva/popfidelity/blob/main/CITATION.cff).
 
 ## Licence
 
