@@ -35,7 +35,7 @@ def markdown(groups: pd.DataFrame, *, title: str = "Population fidelity", worst:
     parts += [
         "",
         "PFS is the geometric mean of accuracy, adaptability and structure "
-        "(da Silva et al., 2026); centre alignment is reported beside it, not inside it.",
+        "(Anonymous, 2026); centre alignment is reported beside it, not inside it.",
         "",
     ]
     return "\n".join(parts)

@@ -101,7 +101,7 @@ Python package and the R package.
 ### Fixed
 
 - The registry credits centre alignment to Boelaert et al. (2025), who introduced
-  it, instead of da Silva et al. (2026).
+  it, instead of Anonymous (2026).
 - The getting-started guide scores subgroups on the CES cells; it applied the CES
   facets to the toy cells, whose labels do not match their pattern.
 - The README and the documentation say that the examples run end to end from a

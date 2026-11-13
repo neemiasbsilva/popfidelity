@@ -8,9 +8,9 @@ version = "0.1.2"
 edition = "2024"
 rust-version = "1.85"
 license = "Apache-2.0"
-repository = "https://github.com/neemiasbsilva/popfidelity"
-homepage = "https://neemiasbsilva.github.io/popfidelity/"
-authors = ["Neemias B. da Silva <neemiasbsilva@gmail.com>"]
+repository = "https://github.com/anonymous/popfidelity"
+homepage = "https://anonymous.github.io/popfidelity/"
+authors = ["Anonymous"]
 
 [workspace.dependencies]
 popfidelity = { path = "crates/popfidelity", version = "0.1.2" }

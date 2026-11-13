@@ -1,39 +1,22 @@
 bibentry(
   bibtype = "Misc",
   header = "To cite the Population Fidelity Score, please use:",
-  title = "Population Fidelity: Evaluating Population Representativeness in {LLMs}",
-  author = c(
-    person("Neemias B.", "da Silva"),
-    person("Martin", "Lukk"),
-    person("Ali", "Sutani"),
-    person("Abhishek", "Moturu"),
-    person("Harris", "Yang"),
-    person("Daniel", "Silver"),
-    person("Matt", "Ratto"),
-    person("Thiago H.", "Silva")
-  ),
+  title = "Withheld for double-blind review",
+  author = person("Anonymous"),
   year = "2026",
-  eprint = "2609.36253",
-  archivePrefix = "arXiv",
-  primaryClass = "cs.CL",
-  doi = "10.48550/arXiv.2609.36253",
-  textVersion = paste(
-    "da Silva, N. B., Lukk, M., Sutani, A., Moturu, A., Yang, H., Silver, D., Ratto, M. and",
-    "Silva, T. H. (2026). Population Fidelity: Evaluating Population Representativeness in",
-    "LLMs. arXiv:2609.36253."
-  )
+  textVersion = "Anonymous (2026). Withheld for double-blind review."
 )
 
 bibentry(
   bibtype = "Manual",
   header = "To cite the software, please use:",
   title = "popfidelity: Population Fidelity of Language-Model Survey Responses",
-  author = person("Neemias B.", "da Silva"),
+  author = person("Anonymous"),
   year = "2026",
   note = paste("R package version", meta$Version),
-  url = "https://github.com/neemiasbsilva/popfidelity",
+  url = "https://github.com/anonymous/popfidelity",
   textVersion = paste0(
-    "da Silva, N. B. (2026). popfidelity: Population Fidelity of Language-Model Survey ",
-    "Responses. R package version ", meta$Version, ". https://github.com/neemiasbsilva/popfidelity"
+    "Anonymous (2026). popfidelity: Population Fidelity of Language-Model Survey ",
+    "Responses. R package version ", meta$Version, ". https://github.com/anonymous/popfidelity"
   )
 )

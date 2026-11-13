@@ -38,7 +38,7 @@ pfs_variants <- function() {
   )
 }
 
-#' One specification of the score; the default is the Population Fidelity Score of da Silva et al. (2026)
+#' One specification of the score; the default is the Population Fidelity Score of Anonymous (2026)
 #'
 #' @param name A variant name from [pfs_variants()], or the name of a new variant built on `based_on`.
 #' @param dispersion `"median"` or `"mean"` between-cell distance.

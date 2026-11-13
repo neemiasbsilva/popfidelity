@@ -13,7 +13,7 @@ knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
 
 A language model that answers survey questions can match the average answer of
 a population and still erase the differences between the people in it. The
-Population Fidelity Score (PFS) of da Silva et al. (2026) checks three
+Population Fidelity Score (PFS) of Anonymous (2026) checks three
 conditions on cells, the subpopulations a survey reports, each with a
 distribution over the answer options:
 

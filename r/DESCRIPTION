@@ -2,21 +2,20 @@ Package: popfidelity
 Title: Population Fidelity of Language-Model Survey Responses
 Version: 0.1.2
 Authors@R:
-    person("Neemias B.", "da Silva", , "neemiasbsilva@gmail.com", role = c("aut", "cre", "cph"))
+    person("Anonymous", email = "anonymous@example.org", role = c("aut", "cre", "cph"))
 Description: Scores how well the answers of a language model to closed survey
     questions represent a human population. The Population Fidelity Score
-    combines accuracy, adaptability and structure (da Silva et al., 2026)
-    <doi:10.48550/arXiv.2609.36253> and is reported for the pooled population,
-    for every demographic subgroup and for paired comparisons of a tuned and a
-    base model. The package also computes the distances, alignment scores,
-    dispersion, structure, reliability and uncertainty measures used to compare
-    synthetic and human survey samples, each catalogued with its origin and its
-    application. A 'Rust' core shared with the 'Python' package gives both
-    languages the same numbers.
+    combines accuracy, adaptability and structure (Anonymous, 2026) and is
+    reported for the pooled population, for every demographic subgroup and for
+    paired comparisons of a tuned and a base model. The package also computes
+    the distances, alignment scores, dispersion, structure, reliability and
+    uncertainty measures used to compare synthetic and human survey samples,
+    each catalogued with its origin and its application. A 'Rust' core shared
+    with the 'Python' package gives both languages the same numbers.
 License: Apache License (>= 2)
-URL: https://github.com/neemiasbsilva/popfidelity,
-    https://neemiasbsilva.github.io/popfidelity/
-BugReports: https://github.com/neemiasbsilva/popfidelity/issues
+URL: https://github.com/anonymous/popfidelity,
+    https://anonymous.github.io/popfidelity/
+BugReports: https://github.com/anonymous/popfidelity/issues
 Depends:
     R (>= 4.2)
 Imports:

@@ -341,9 +341,7 @@ def command_version(arguments: argparse.Namespace) -> int:
 def parser() -> argparse.ArgumentParser:
     root = argparse.ArgumentParser(
         prog="popfidelity",
-        description=(
-            "Population fidelity of LLM-simulated survey responses (da Silva et al., 2026)."
-        ),
+        description="Population fidelity of LLM-simulated survey responses (Anonymous, 2026).",
     )
     commands = root.add_subparsers(dest="command", required=True)
 

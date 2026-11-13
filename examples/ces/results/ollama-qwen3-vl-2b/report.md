@@ -21,4 +21,4 @@
 | ideo5 | ollama-qwen3-vl-2b | ntp | gender | Female | 48 | 0.901 | 0.392 | 0.000 | 0.000 | 0.931 |
 | ideo5 | ollama-qwen3-vl-2b | ntp | gender | Male | 48 | 0.901 | 0.368 | 0.000 | 0.000 | 0.939 |
 
-PFS is the geometric mean of accuracy, adaptability and structure (da Silva et al., 2026); centre alignment is reported beside it, not inside it.
+PFS is the geometric mean of accuracy, adaptability and structure (Anonymous, 2026); centre alignment is reported beside it, not inside it.

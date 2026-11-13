@@ -1,14 +1,15 @@
 cff-version: 1.2.0
 message: >-
-  If you use popfidelity, please cite the software and the paper that defines the
-  Population Fidelity Score. The measure registry names the work behind every
-  other measure; cite those works when you report their measures.
+  If you use popfidelity, please cite the software. The citation of the paper that
+  defines the Population Fidelity Score is withheld during double-blind review. The
+  measure registry names the work behind every other measure; cite those works when
+  you report their measures.
 title: "popfidelity: Population Fidelity of Language-Model Survey Responses"
 type: software
 version: "0.1.2"
 license: Apache-2.0
-repository-code: "https://github.com/neemiasbsilva/popfidelity"
-url: "https://neemiasbsilva.github.io/popfidelity/"
+repository-code: "https://github.com/anonymous/popfidelity"
+url: "https://anonymous.github.io/popfidelity/"
 abstract: >-
   popfidelity scores how well the answers of a language model to closed survey
   questions represent a human population. It computes the Population Fidelity
@@ -25,32 +26,7 @@ keywords:
   - population fidelity
   - distributional alignment
 authors:
-  - family-names: "da Silva"
-    given-names: "Neemias B."
-preferred-citation:
-  type: article
-  title: "Population Fidelity: Evaluating Population Representativeness in LLMs"
-  journal: "arXiv preprint arXiv:2609.36253"
-  year: 2026
-  doi: "10.48550/arXiv.2609.36253"
-  url: "https://arxiv.org/abs/2609.36253"
-  authors:
-    - family-names: "da Silva"
-      given-names: "Neemias B."
-    - family-names: "Lukk"
-      given-names: "Martin"
-    - family-names: "Sutani"
-      given-names: "Ali"
-    - family-names: "Moturu"
-      given-names: "Abhishek"
-    - family-names: "Yang"
-      given-names: "Harris"
-    - family-names: "Silver"
-      given-names: "Daniel"
-    - family-names: "Ratto"
-      given-names: "Matt"
-    - family-names: "Silva"
-      given-names: "Thiago H."
+  - name: "Anonymous"
 references:
   - type: article
     title: "Machine Bias. How Do Generative Language Models Answer Opinion Polls?"
