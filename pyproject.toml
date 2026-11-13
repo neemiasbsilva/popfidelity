@@ -42,10 +42,7 @@ local = [
 parquet = ["pyarrow>=17"]
 plot = ["matplotlib>=3.8,<4"]
 
-[project.urls]
-Homepage = "https://anonymous.github.io/popfidelity/"
-Repository = "https://github.com/anonymous/popfidelity"
-Issues = "https://github.com/anonymous/popfidelity/issues"
+
 
 [project.scripts]
 popfidelity = "popfidelity.cli:main"
