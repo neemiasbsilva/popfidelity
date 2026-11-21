@@ -53,8 +53,8 @@ def structure_test(
     seed: int = 0,
     threads: int | None = None,
 ) -> dict[str, float]:
-    """The PFS structure correlation with a Mantel permutation p-value instead of the naive t
-    test.
+    """The pairwise-distance correlation of PFS structure with a Mantel permutation p-value
+    instead of the naive t test.
     """
     survey, model = align(survey, model)
     return mantel(

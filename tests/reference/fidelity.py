@@ -77,6 +77,31 @@ def one_sided_score(ratio: float) -> float:
     return float(min(ratio, 1.0))
 
 
+def mean_answers(distributions: FloatArray) -> FloatArray:
+    lowest = np.zeros(distributions.shape[1], dtype=np.float64)
+    lowest[0] = 1.0
+    return np.atleast_1d(nemd(distributions, lowest))
+
+
+def orientation_credit(orientation: float, survey_ordered: bool) -> float:
+    if not survey_ordered:
+        return 1.0
+    return float(np.clip(orientation, 0.0, 1.0)) if np.isfinite(orientation) else 0.0
+
+
+def clipped_structure(coefficient: float, orientation: float, survey_ordered: bool) -> float:
+    pairwise = float(np.clip(coefficient, 0.0, 1.0))
+    if np.isnan(pairwise):
+        return pairwise
+    return min(pairwise, orientation_credit(orientation, survey_ordered))
+
+
+def signed_structure(coefficient: float, orientation: float, survey_ordered: bool) -> float:
+    if np.isnan(coefficient) or not survey_ordered:
+        return coefficient
+    return min(coefficient, orientation if np.isfinite(orientation) else 0.0)
+
+
 def binding(accuracy: float, adaptability: float, structure: float) -> str | None:
     values = np.array([accuracy, adaptability, structure])
     if np.isnan(values).all():
@@ -92,6 +117,9 @@ def readings(wvs: FloatArray, llm: FloatArray, weights: FloatArray | None) -> di
     model = pairwise_nemd(llm) if paired else np.empty(0)
     flat = bool(model.size > 0 and float(np.ptp(model)) == 0.0)
     defined = count >= 3 and not flat and float(np.ptp(survey)) != 0.0
+    survey_means, model_means = mean_answers(wvs), mean_answers(llm)
+    survey_ordered = float(np.ptp(survey_means)) > 0.0
+    ordered = count >= 3 and survey_ordered and float(np.ptp(model_means)) != 0.0
     row: dict[str, Any] = {
         "n_cells": count,
         "n_pairs": int(survey.size),
@@ -107,6 +135,16 @@ def readings(wvs: FloatArray, llm: FloatArray, weights: FloatArray | None) -> di
         "r_pearson": float(pearsonr(survey, model).statistic) if defined else float("nan"),
         "r_pearson_p_value": float(pearsonr(survey, model).pvalue) if defined else float("nan"),
         "tau_kendall": float(kendalltau(survey, model).statistic) if defined else float("nan"),
+        "survey_ordered": survey_ordered,
+        "rho_spearman_orientation": (
+            float(spearmanr(survey_means, model_means).statistic) if ordered else float("nan")
+        ),
+        "r_pearson_orientation": (
+            float(pearsonr(survey_means, model_means).statistic) if ordered else float("nan")
+        ),
+        "tau_kendall_orientation": (
+            float(kendalltau(survey_means, model_means).statistic) if ordered else float("nan")
+        ),
         "c_center_nemd": float(nemd(wvs.mean(axis=0), llm.mean(axis=0))),
     }
     if weights is not None:
@@ -127,6 +165,7 @@ def variant_scores(reading: dict[str, Any], spec: dict[str, Any]) -> dict[str, A
     d_model = reading[f"d_model_{spec['dispersion']}"]
     ratio = d_model / d_survey if d_survey > 0.0 else float("nan")
     coefficient = reading[COEFFICIENTS[spec["structure"]]]
+    orientation = reading[f"{COEFFICIENTS[spec['structure']]}_orientation"]
     suffix = "_weighted" if spec["weighted"] else ""
     error = reading[f"e_mean_nemd{suffix}"]
     centre = reading[f"c_center_nemd{suffix}"]
@@ -139,9 +178,9 @@ def variant_scores(reading: dict[str, Any], spec: dict[str, Any]) -> dict[str, A
     if reading["model_flat"]:
         structure = 0.0
     elif spec["clipped"]:
-        structure = float(np.clip(coefficient, 0.0, 1.0))
+        structure = clipped_structure(coefficient, orientation, reading["survey_ordered"])
     else:
-        structure = coefficient
+        structure = signed_structure(coefficient, orientation, reading["survey_ordered"])
     parts = [accuracy, adaptability, structure]
     if spec["aggregate"] == "arithmetic":
         pfs = arithmetic_mean(parts)
@@ -160,6 +199,7 @@ def variant_scores(reading: dict[str, Any], spec: dict[str, Any]) -> dict[str, A
         "adaptability_ratio": ratio,
         "rho_structure": coefficient,
         "rho_structure_p_value": reading.get(P_VALUES.get(spec["structure"], ""), float("nan")),
+        "rho_orientation": orientation,
         "score_accuracy": accuracy,
         "score_adaptability": adaptability,
         "score_structure": structure,

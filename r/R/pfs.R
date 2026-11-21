@@ -5,12 +5,13 @@ SCORE_COLUMNS <- c(
 GROUP_COLUMNS <- c(
   "n_cells", "n_pairs", "n_respondents", "e_mean_nemd", "e_q10_nemd", "e_q25_nemd",
   "e_median_nemd", "e_q75_nemd", "e_q90_nemd", "d_survey", "d_model", "adaptability_ratio",
-  "rho_structure", "rho_structure_p_value", "model_flat", "c_center_nemd", SCORE_COLUMNS,
-  "binding_component"
+  "rho_structure", "rho_structure_p_value", "rho_orientation", "model_flat", "c_center_nemd",
+  SCORE_COLUMNS, "binding_component"
 )
 
 PAIRED_METRICS <- c(
-  "e_mean_nemd", "d_model", "adaptability_ratio", "rho_structure", "c_center_nemd", SCORE_COLUMNS
+  "e_mean_nemd", "d_model", "adaptability_ratio", "rho_structure", "rho_orientation",
+  "c_center_nemd", SCORE_COLUMNS
 )
 
 COMPONENTS <- c(
@@ -44,10 +45,10 @@ pfs_variants <- function() {
 #' @param dispersion `"median"` or `"mean"` between-cell distance.
 #' @param adaptability `"symmetric"` or `"one_sided"` ratio score.
 #' @param structure `"spearman"`, `"pearson"` or `"kendall"`.
-#' @param clipped Clip the structure correlation at zero.
+#' @param clipped Clip the structure correlations at zero.
 #' @param aggregate `"geometric"` or `"arithmetic"` mean of the components.
 #' @param weighted Weight cell errors by respondent counts.
-#' @param round_pairs Decimals the pairwise distances are rounded to before ranking, or `NULL`.
+#' @param round_pairs Decimals the pairwise distances and cell means are rounded to before ranking, or `NULL`.
 #' @param based_on A variant name whose settings a newly named variant starts from, or `NULL`.
 #' @return A `popfidelity_variant` object.
 #' @export

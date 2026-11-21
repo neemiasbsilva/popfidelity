@@ -6,7 +6,7 @@ use popfidelity::reliability::{IccModel, Level};
 use popfidelity::structure::Alternative;
 use popfidelity::{Metric, MetricSettings, Panel};
 
-const NUMERIC_COLUMNS: [&str; 22] = [
+const NUMERIC_COLUMNS: [&str; 23] = [
     "n_cells",
     "n_pairs",
     "n_respondents",
@@ -21,6 +21,7 @@ const NUMERIC_COLUMNS: [&str; 22] = [
     "adaptability_ratio",
     "rho_structure",
     "rho_structure_p_value",
+    "rho_orientation",
     "model_flat",
     "c_center_nemd",
     "score_accuracy",
@@ -49,7 +50,7 @@ fn row_major(data: &[f64], rows: usize, columns: usize) -> Vec<f64> {
     values
 }
 
-fn evaluation_values(evaluation: &Evaluation) -> [f64; 22] {
+fn evaluation_values(evaluation: &Evaluation) -> [f64; 23] {
     let readings = &evaluation.readings;
     let scores = &evaluation.scores;
     let quantiles = readings.e_quantiles;
@@ -68,6 +69,7 @@ fn evaluation_values(evaluation: &Evaluation) -> [f64; 22] {
         scores.adaptability_ratio,
         scores.structure_coefficient,
         scores.structure_p_value,
+        scores.orientation_coefficient,
         if readings.model_flat { 1.0 } else { 0.0 },
         scores.c_center,
         scores.accuracy,
@@ -756,6 +758,7 @@ fn rs_resampled_scores(
         "e_mean_nemd",
         "adaptability_ratio",
         "rho_structure",
+        "rho_orientation",
         "c_center_nemd",
         "score_accuracy",
         "score_adaptability",
@@ -771,6 +774,7 @@ fn rs_resampled_scores(
                 scores.e_mean,
                 scores.adaptability_ratio,
                 scores.structure_coefficient,
+                scores.orientation_coefficient,
                 scores.c_center,
                 scores.accuracy,
                 scores.adaptability,

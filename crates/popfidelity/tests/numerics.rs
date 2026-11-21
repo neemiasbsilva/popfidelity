@@ -1,9 +1,11 @@
+use popfidelity::Panel;
+use popfidelity::pfs::mean_answers;
 use popfidelity::rank::{average_ranks, kendall_tau_b, pearson, spearman};
 use popfidelity::special::{
     chi_square_sf, correlation_p_value, incomplete_beta, ln_beta, ln_gamma, student_t_ppf,
     student_t_sf,
 };
-use popfidelity::stats::{median, quantiles};
+use popfidelity::stats::{median, pairwise_sum, quantiles};
 
 fn relative(found: f64, expected: f64, tolerance: f64) {
     let scale = expected.abs().max(f64::MIN_POSITIVE);
@@ -94,4 +96,29 @@ fn quantiles_interpolate_like_numpy() {
         relative(*value, expected, 1e-14);
     }
     assert_eq!(median(&[4.0, 1.0, 3.0, 2.0]), 2.5);
+}
+
+#[test]
+fn sums_associate_like_numpy() {
+    let cases = [
+        (7, 1.328968253968254),
+        (10, 1.6032106782106779),
+        (101, 3.7167911671713347),
+        (300, 4.789297397713862),
+    ];
+    for (count, expected) in cases {
+        let values: Vec<f64> = (0..count).map(|index| 1.0 / (index as f64 + 3.0)).collect();
+        assert_eq!(pairwise_sum(&values), expected, "{count} values");
+    }
+}
+
+#[test]
+fn equal_mean_answers_differ_in_the_last_bit_as_numpy_has_them() {
+    let counts = [
+        [0.0, 2.0, 0.0, 0.0, 0.0, 2.0, 1.0, 0.0, 0.0, 1.0],
+        [0.0, 0.0, 1.0, 2.0, 0.0, 1.0, 1.0, 0.0, 1.0, 0.0],
+    ];
+    let shares: Vec<f64> = counts.iter().flatten().map(|count| count / 6.0).collect();
+    let cells = Panel::new(shares, 2, 10).expect("two cells over ten options");
+    assert_eq!(mean_answers(&cells), vec![0.5000000000000001, 0.5]);
 }

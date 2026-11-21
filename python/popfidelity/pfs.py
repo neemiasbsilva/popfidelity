@@ -45,6 +45,7 @@ GROUP_COLUMNS: tuple[str, ...] = (
     "adaptability_ratio",
     "rho_structure",
     "rho_structure_p_value",
+    "rho_orientation",
     "model_flat",
     "c_center_nemd",
     *SCORE_COLUMNS,
@@ -56,6 +57,7 @@ PAIRED_METRICS: tuple[str, ...] = (
     "d_model",
     "adaptability_ratio",
     "rho_structure",
+    "rho_orientation",
     "c_center_nemd",
     *SCORE_COLUMNS,
 )

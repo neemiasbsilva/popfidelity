@@ -2,7 +2,7 @@
 % Please edit documentation in R/structure.R
 \name{structure_test}
 \alias{structure_test}
-\title{The PFS structure correlation with a Mantel permutation p-value instead of the naive t test}
+\title{The pairwise-distance correlation of PFS structure with a Mantel permutation p-value instead of the naive t test}
 \usage{
 structure_test(
   survey,
@@ -31,5 +31,5 @@ structure_test(
 A list as \code{\link[=structure_mantel]{structure_mantel()}} returns.
 }
 \description{
-The PFS structure correlation with a Mantel permutation p-value instead of the naive t test
+The pairwise-distance correlation of PFS structure with a Mantel permutation p-value instead of the naive t test
 }

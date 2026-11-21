@@ -14,7 +14,7 @@ and checks three conditions:
 | --- | --- | --- |
 | Accuracy | Is each cell's model distribution close to the survey's? | one minus the mean normalised earth mover's distance |
 | Adaptability | Do the model's cells differ from one another as much as the survey's? | `min(A, 1/A)` of the ratio of median pairwise distances |
-| Structure | Do the cells that differ in the survey also differ in the model? | Spearman correlation of the two pairwise-distance vectors, clipped at zero |
+| Structure | Do the cells that differ in the survey also differ in the model, in the same order? | the smaller of two Spearman correlations, of the pairwise distances and of the cell means, clipped at zero |
 
 PFS is their geometric mean, so a model fails as soon as one condition fails. The
 package reports it for the pooled population, every demographic subgroup, paired

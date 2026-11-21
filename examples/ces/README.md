@@ -51,14 +51,17 @@ popfidelity score --survey examples/ces/data/survey_cells.csv \
 | --- | --- | --- | --- | --- | --- | --- |
 | ideo5 | ntp | 0.901 | 0.436 | 0.000 | 0.000 | structure |
 | relig_church | ntp | 0.900 | 0.387 | 0.084 | 0.307 | structure |
-| economy_retro | ntp | 0.744 | 0.151 | 0.145 | 0.254 | structure |
+| economy_retro | ntp | 0.744 | 0.151 | 0.000 | 0.000 | structure |
 | ideo5 | fa | 0.879 | 0.818 | 0.000 | 0.000 | structure |
 | relig_church | fa | 0.865 | 0.938 | 0.032 | 0.296 | structure |
-| economy_retro | fa | 0.713 | 0.629 | 0.022 | 0.214 | structure |
+| economy_retro | fa | 0.713 | 0.629 | 0.000 | 0.000 | structure |
 
 The model is close to every cell on average, accuracy 0.71 to 0.90, but it does
 not order the cells as the survey does: structure is near zero for every
-question, so it binds the score. Next-token answers also vary too little between
+question, so it binds the score. On `economy_retro` the pairwise distances
+correlate weakly with the survey's (0.15 and 0.02), but the cell means run
+against the survey's order (orientation correlations of -0.32 and -0.17), so
+structure is zero. Next-token answers also vary too little between
 cells (adaptability ratios 0.15 to 0.44). Full answers look more varied, but part
 of that spread is sampling noise from 25 answers per cell, which also widens their
 bootstrap intervals. `groups.csv` has every subgroup, `bootstrap.csv` the

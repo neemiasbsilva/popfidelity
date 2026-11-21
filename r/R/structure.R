@@ -25,7 +25,7 @@ structure_mantel <- function(first, second, method = "spearman", permutations = 
   )
 }
 
-#' The PFS structure correlation with a Mantel permutation p-value instead of the naive t test
+#' The pairwise-distance correlation of PFS structure with a Mantel permutation p-value instead of the naive t test
 #'
 #' @inheritParams structure_mantel
 #' @param survey,model Cells of the survey and of the model.

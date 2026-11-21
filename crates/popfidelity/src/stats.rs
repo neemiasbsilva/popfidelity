@@ -14,6 +14,39 @@ pub fn sum(values: &[f64]) -> f64 {
     total + compensation
 }
 
+/// Sum in NumPy's order: one pass below eight values, eight running totals per block of up to 128, halves beyond. Sums that are ranked then break ties as the paper's NumPy code does.
+pub fn pairwise_sum(values: &[f64]) -> f64 {
+    const TOTALS: usize = 8;
+    const BLOCK: usize = 128;
+    let count = values.len();
+    if count < TOTALS {
+        let mut total = 0.0;
+        for &value in values {
+            total += value;
+        }
+        return total;
+    }
+    if count > BLOCK {
+        let half = count / 2;
+        let split = half - half % TOTALS;
+        return pairwise_sum(&values[..split]) + pairwise_sum(&values[split..]);
+    }
+    let mut totals = [0.0; TOTALS];
+    totals.copy_from_slice(&values[..TOTALS]);
+    let whole = count - count % TOTALS;
+    for block in values[TOTALS..whole].chunks_exact(TOTALS) {
+        for (total, value) in totals.iter_mut().zip(block) {
+            *total += value;
+        }
+    }
+    let mut total = ((totals[0] + totals[1]) + (totals[2] + totals[3]))
+        + ((totals[4] + totals[5]) + (totals[6] + totals[7]));
+    for &value in &values[whole..] {
+        total += value;
+    }
+    total
+}
+
 /// Arithmetic mean; NaN for an empty slice or any NaN value.
 pub fn mean(values: &[f64]) -> f64 {
     if values.is_empty() {

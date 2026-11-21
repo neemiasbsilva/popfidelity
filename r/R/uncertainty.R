@@ -1,8 +1,8 @@
 TIE_TOLERANCE <- 1e-12
 
 RESAMPLED_METRICS <- c(
-  "e_mean_nemd", "adaptability_ratio", "rho_structure", "c_center_nemd", "score_accuracy",
-  "score_adaptability", "score_structure", "score_center", "pfs"
+  "e_mean_nemd", "adaptability_ratio", "rho_structure", "rho_orientation", "c_center_nemd",
+  "score_accuracy", "score_adaptability", "score_structure", "score_center", "pfs"
 )
 
 resampled <- function(kind, survey, model, variant, draws, seed, threads) {

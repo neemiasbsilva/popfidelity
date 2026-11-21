@@ -25,13 +25,13 @@ pfs_variant(
 
 \item{structure}{\code{"spearman"}, \code{"pearson"} or \code{"kendall"}.}
 
-\item{clipped}{Clip the structure correlation at zero.}
+\item{clipped}{Clip the structure correlations at zero.}
 
 \item{aggregate}{\code{"geometric"} or \code{"arithmetic"} mean of the components.}
 
 \item{weighted}{Weight cell errors by respondent counts.}
 
-\item{round_pairs}{Decimals the pairwise distances are rounded to before ranking, or \code{NULL}.}
+\item{round_pairs}{Decimals the pairwise distances and cell means are rounded to before ranking, or \code{NULL}.}
 
 \item{based_on}{A variant name whose settings a newly named variant starts from, or \code{NULL}.}
 }

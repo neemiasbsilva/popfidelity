@@ -17,6 +17,7 @@ METRICS: tuple[str, ...] = (
     "e_mean_nemd",
     "adaptability_ratio",
     "rho_structure",
+    "rho_orientation",
     "c_center_nemd",
     "score_accuracy",
     "score_adaptability",

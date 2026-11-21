@@ -32,9 +32,15 @@ With survey distributions `s_i` and model distributions `m_i` over `K` options:
 - **Adaptability** compares the median pairwise nEMD between cells: `A = D_model /
   D_survey`, scored `min(A, 1/A)`. Below one, the model compresses the differences
   between cells; above one, it exaggerates them.
-- **Structure** is the Spearman correlation between the survey's and the model's
-  pairwise distances, clipped at zero. A model that gives every cell the same answer
-  scores zero.
+- **Structure** credits the weaker of two Spearman correlations, clipped at zero:
+  `max(0, min(rho, rho_orient))`. `rho` correlates the survey's and the model's
+  pairwise distances, so it is high when the cells that differ in the survey also
+  differ in the model. Distances carry no direction: a model that reverses the
+  order of the cells keeps every distance and `rho = 1`. `rho_orient` correlates
+  the cells' mean answers, `mu(p) = nEMD(p, (1, 0, ..., 0))`, the mean option on a
+  scale from 0 to 1, and is negative for such a model. A survey whose cells share
+  one mean answer sets no order to recover, and structure is then `max(0, rho)`. A
+  model that gives every cell the same answer scores zero.
 - **PFS** is the geometric mean of the three. The smallest component is the
   **binding** one.
 - **Centre alignment**, `1 - nEMD(mean s, mean m)`, is reported beside PFS, not
@@ -42,15 +48,22 @@ With survey distributions `s_i` and model distributions `m_i` over `K` options:
 
 Adaptability needs two cells and structure three. Scores of a subgroup use only the
 cells in it; paired comparisons use only the cells the tuned, base and survey
-tables share.
+tables share. The scored tables report `rho` as `rho_structure` and `rho_orient`
+as `rho_orientation`, beside the component `score_structure`.
 
 ## Variants
 
 The paper's sensitivity analysis varies every choice: mean instead of median
-dispersion, a one-sided adaptability score, Pearson or Kendall structure, signed
-structure, an arithmetic mean, and respondent-weighted errors. `pf.VARIANTS` in
+dispersion, a one-sided adaptability score, Pearson or Kendall in place of Spearman
+for both structure correlations, signed structure `min(rho, rho_orient)` without
+the clip, an arithmetic mean, and respondent-weighted errors. `pf.VARIANTS` in
 Python and `pfs_variants()` in R list them; pass several to `score_groups` to get
 one row per variant.
+
+Two cells whose pairwise distances or mean answers are equal in arithmetic can
+differ in the last binary digit, and the ranks then order them. `round_pairs`
+rounds both to the given number of decimals before ranking, which restores the
+ties.
 
 ## Elicitation modes
 

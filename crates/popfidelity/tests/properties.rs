@@ -103,6 +103,62 @@ fn a_model_that_answers_every_cell_alike_has_no_structure() -> Result<()> {
     Ok(())
 }
 
+fn reversed(survey: &Panel) -> Panel {
+    let data: Vec<f64> = (0..survey.rows())
+        .flat_map(|row| survey.row(row).iter().rev().copied().collect::<Vec<f64>>())
+        .collect();
+    Panel::new(data, survey.rows(), survey.options()).expect("reversed distributions")
+}
+
+fn one_mean_answer() -> Panel {
+    let data = vec![
+        0.5, 0.0, 0.5, 0.0, 1.0, 0.0, 0.25, 0.5, 0.25, 0.125, 0.75, 0.125,
+    ];
+    Panel::new(data, 4, 3).expect("distributions with one mean answer")
+}
+
+#[test]
+fn reversing_the_answer_scale_keeps_every_distance_but_loses_structure() -> Result<()> {
+    let survey = panel(9, 25, 5);
+    let model = reversed(&survey);
+    let (_, scores) = evaluate(&survey, &model, None, &Variant::default())?;
+    assert!((scores.adaptability_ratio - 1.0).abs() < 1e-12);
+    assert!((scores.structure_coefficient - 1.0).abs() < 1e-12);
+    assert!((scores.orientation_coefficient + 1.0).abs() < 1e-12);
+    assert_eq!(scores.structure, 0.0);
+    assert_eq!(scores.pfs, 0.0);
+    let unclipped = Variant::named("unclipped_structure")?;
+    let (_, signed) = evaluate(&survey, &model, None, &unclipped)?;
+    assert!((signed.structure + 1.0).abs() < 1e-12);
+    assert!(signed.pfs < 0.0);
+    Ok(())
+}
+
+#[test]
+fn a_survey_whose_cells_share_one_mean_answer_asks_for_no_ordering() -> Result<()> {
+    let survey = one_mean_answer();
+    let (readings, scores) = evaluate(&survey, &survey, None, &Variant::default())?;
+    assert!(!readings.survey_ordered);
+    assert!(scores.orientation_coefficient.is_nan());
+    assert!((scores.structure - 1.0).abs() < 1e-12);
+    assert!((scores.pfs - 1.0).abs() < 1e-12);
+    Ok(())
+}
+
+#[test]
+fn a_model_whose_cells_share_one_mean_answer_earns_no_structure() -> Result<()> {
+    let survey = panel(10, 4, 3);
+    let model = one_mean_answer();
+    let (readings, scores) = evaluate(&survey, &model, None, &Variant::default())?;
+    assert!(readings.survey_ordered);
+    assert!(!readings.model_flat);
+    assert!(scores.structure_coefficient.is_finite());
+    assert!(scores.orientation_coefficient.is_nan());
+    assert_eq!(scores.structure, 0.0);
+    assert_eq!(scores.pfs, 0.0);
+    Ok(())
+}
+
 #[test]
 fn reordering_the_cells_of_both_sides_leaves_every_score_unchanged() -> Result<()> {
     let survey = panel(6, 20, 4);

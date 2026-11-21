@@ -40,7 +40,13 @@ test_that("the bundled example files reproduce the stored scores", {
       expect_equal(found[[column]], expected[[column]][[row]], tolerance = 1e-12)
     }
     expect_identical(found$binding_component, expected$binding_component[[row]])
-    expect_identical(is.na(found$rho_structure), is.na(expected$rho_structure[[row]]))
+    for (column in c("rho_structure", "rho_orientation")) {
+      if (is.na(expected[[column]][[row]])) {
+        expect_true(is.na(found[[column]]))
+      } else {
+        expect_equal(found[[column]], expected[[column]][[row]], tolerance = 1e-12)
+      }
+    }
   }
 })
 

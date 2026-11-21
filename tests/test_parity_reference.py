@@ -13,7 +13,7 @@ from popfidelity import _core
 
 from .reference import distances, fidelity
 
-KINDS = ("dirichlet", "ties", "flat", "binary", "sparse")
+KINDS = ("dirichlet", "ties", "flat", "binary", "sparse", "counts")
 
 
 def panel(rng: np.random.Generator, cells: int, options: int, kind: str) -> np.ndarray:
@@ -28,6 +28,12 @@ def panel(rng: np.random.Generator, cells: int, options: int, kind: str) -> np.n
         grid[:, 0] = share
         grid[:, -1] = 1 - share
         return grid
+    if kind == "counts":
+        answers = rng.integers(2, 9, size=cells)
+        grid = np.vstack(
+            [rng.multinomial(count, np.full(options, 1 / options)) for count in answers]
+        )
+        return np.asarray(grid / answers[:, None], dtype=np.float64)
     if kind == "sparse":
         grid = rng.dirichlet(np.full(options, 0.3), size=cells)
         grid[grid < 0.05] = 0.0
@@ -41,13 +47,15 @@ def cells(shares: np.ndarray, counts: np.ndarray | None = None) -> pf.Cells:
     return pf.Cells(labels=labels, options=options, shares=shares, counts=counts)
 
 
-def assert_close(found: Any, expected: Any, column: str, coefficient: float = 0.0) -> None:
+def assert_close(
+    found: Any, expected: Any, column: str, coefficient: float = 0.0, weakest: float = 0.0
+) -> None:
     if isinstance(expected, str) or expected is None or isinstance(expected, bool):
         assert found == expected, column
         return
     if column.endswith("p_value") and abs(coefficient) > 1 - 1e-9:
         return
-    if column.split(":")[-1] in {"pfs", "pfs_with_center"} and abs(coefficient) < 1e-9:
+    if column.split(":")[-1] in {"pfs", "pfs_with_center"} and weakest < 1e-9:
         return
     if column.endswith("p_value"):
         if math.isnan(expected):
@@ -97,9 +105,15 @@ def test_every_variant_matches_the_numpy_reference(
         assert found["model_flat"] == reading["model_flat"]
         for name, _ in fidelity.QUANTILES:
             assert_close(found[name], reading[name], name)
+        correlations = [expected["rho_structure"], expected["rho_orientation"]]
+        weakest = min((abs(value) for value in correlations if not math.isnan(value)), default=0.0)
         for column, value in expected.items():
             assert_close(
-                found[column], value, f"{variant.name}:{column}", expected["rho_structure"]
+                found[column],
+                value,
+                f"{variant.name}:{column}",
+                expected["rho_structure"],
+                weakest,
             )
 
 

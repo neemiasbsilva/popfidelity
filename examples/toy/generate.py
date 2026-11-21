@@ -90,6 +90,7 @@ def main() -> None:
     models += scale_rows([pooled, pooled, pooled], "M1 collapsed")
     models += scale_rows(sharpened(pooled, 0.4), "M2 exaggerated")
     models += scale_rows([groups[0], groups[2], groups[1]], "M3 swapped")
+    models += scale_rows([groups[2], groups[1], groups[0]], "M4 reversed")
     data = HERE / "data"
     data.mkdir(exist_ok=True)
     pd.DataFrame(survey).to_csv(data / "survey_cells.csv", index=False, float_format="%.17g")

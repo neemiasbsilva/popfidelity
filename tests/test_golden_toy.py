@@ -62,5 +62,8 @@ def test_the_example_files_reproduce_the_stored_scores(repo_root: Path) -> None:
         ):
             assert found[column] == pytest.approx(getattr(row, column), abs=1e-12), column
         assert found["binding_component"] == row.binding_component
-        if bool(pd.isna(row.rho_structure)):
-            assert np.isnan(found["rho_structure"])
+        for column in ("rho_structure", "rho_orientation"):
+            if bool(pd.isna(getattr(row, column))):
+                assert np.isnan(found[column]), column
+            else:
+                assert found[column] == pytest.approx(getattr(row, column), abs=1e-12), column

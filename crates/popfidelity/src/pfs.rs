@@ -4,7 +4,8 @@ use crate::panel::Panel;
 use crate::rank::{kendall_tau_b, pearson, spearman};
 use crate::special::correlation_p_value;
 use crate::stats::{
-    arithmetic_mean, clip, geometric_mean, mean, median, ptp, quantiles, signed_geometric_mean,
+    arithmetic_mean, clip, geometric_mean, mean, median, pairwise_sum, ptp, quantiles,
+    signed_geometric_mean,
 };
 
 /// Fewest cells for which between-group dispersion is defined.
@@ -226,6 +227,10 @@ pub struct Readings {
     pub r_pearson: f64,
     pub r_pearson_p_value: f64,
     pub tau_kendall: f64,
+    pub orientation_spearman: f64,
+    pub orientation_pearson: f64,
+    pub orientation_kendall: f64,
+    pub survey_ordered: bool,
     pub c_center: f64,
     pub c_center_weighted: f64,
 }
@@ -240,6 +245,7 @@ pub struct Scores {
     pub adaptability_ratio: f64,
     pub structure_coefficient: f64,
     pub structure_p_value: f64,
+    pub orientation_coefficient: f64,
     pub accuracy: f64,
     pub adaptability: f64,
     pub structure: f64,
@@ -255,6 +261,26 @@ pub fn cell_errors(survey: &Panel, model: &Panel) -> Result<Vec<f64>> {
     Ok((0..survey.rows())
         .map(|row| nemd(survey.row(row), model.row(row)))
         .collect())
+}
+
+/// Each cell's normalised mean answer: its nEMD to a distribution with every answer on the first option, summed in NumPy's order.
+pub fn mean_answers(panel: &Panel) -> Vec<f64> {
+    let scale = panel.options() as f64 - 1.0;
+    (0..panel.rows())
+        .map(|row| {
+            let mut cumulative = 0.0;
+            let gaps: Vec<f64> = panel
+                .row(row)
+                .iter()
+                .enumerate()
+                .map(|(option, share)| {
+                    cumulative += share - if option == 0 { 1.0 } else { 0.0 };
+                    f64::abs(cumulative)
+                })
+                .collect();
+            pairwise_sum(&gaps) / scale
+        })
+        .collect()
 }
 
 fn rounded(values: Vec<f64>, decimals: Option<u32>) -> Vec<f64> {
@@ -289,7 +315,7 @@ fn check_weights(weights: &[f64], count: usize) -> Result<()> {
     Ok(())
 }
 
-/// Reads one set of cells: per-cell error, both pairwise-distance summaries, the correlations and the centres.
+/// Reads one set of cells: per-cell error, both pairwise-distance summaries, the correlations over distances and over cell means, and the centres.
 pub fn read(
     survey: &Panel,
     model: &Panel,
@@ -330,6 +356,25 @@ pub fn read(
     };
     let tau = if defined && needs.kendall {
         kendall_tau_b(&survey_pairs, &model_pairs)
+    } else {
+        f64::NAN
+    };
+    let survey_means = rounded(mean_answers(survey), round_pairs);
+    let model_means = rounded(mean_answers(model), round_pairs);
+    let survey_ordered = ptp(&survey_means) > 0.0;
+    let ordered = count >= MIN_CELLS_FOR_STRUCTURE && survey_ordered && ptp(&model_means) != 0.0;
+    let orientation_spearman = if ordered && needs.spearman {
+        spearman(&survey_means, &model_means)
+    } else {
+        f64::NAN
+    };
+    let orientation_pearson = if ordered && needs.pearson {
+        pearson(&survey_means, &model_means)
+    } else {
+        f64::NAN
+    };
+    let orientation_kendall = if ordered && needs.kendall {
+        kendall_tau_b(&survey_means, &model_means)
     } else {
         f64::NAN
     };
@@ -379,6 +424,10 @@ pub fn read(
         r_pearson: r,
         r_pearson_p_value: correlation_p_value(r, pairs),
         tau_kendall: tau,
+        orientation_spearman,
+        orientation_pearson,
+        orientation_kendall,
+        survey_ordered,
         c_center: nemd(&survey.mean_row(), &model.mean_row()),
         c_center_weighted,
     })
@@ -409,6 +458,39 @@ pub fn one_sided_score(ratio: f64) -> f64 {
         return 0.0;
     }
     ratio.min(1.0)
+}
+
+/// Credit for keeping the survey's ordering of cell means: 1 when the survey has none, else the correlation clipped to `[0, 1]`, zero when undefined.
+pub fn orientation_credit(orientation: f64, survey_ordered: bool) -> f64 {
+    if !survey_ordered {
+        return 1.0;
+    }
+    if orientation.is_finite() {
+        clip(orientation, 0.0, 1.0)
+    } else {
+        0.0
+    }
+}
+
+/// Clipped structure: the smaller of the pairwise-distance correlation and the orientation credit.
+pub fn oriented_structure(coefficient: f64, orientation: f64, survey_ordered: bool) -> f64 {
+    let pairwise = clip(coefficient, 0.0, 1.0);
+    if pairwise.is_nan() {
+        return pairwise;
+    }
+    pairwise.min(orientation_credit(orientation, survey_ordered))
+}
+
+/// Unclipped structure: the smaller of the two correlations, keeping its sign.
+pub fn signed_structure(coefficient: f64, orientation: f64, survey_ordered: bool) -> f64 {
+    if coefficient.is_nan() || !survey_ordered {
+        return coefficient;
+    }
+    coefficient.min(if orientation.is_finite() {
+        orientation
+    } else {
+        0.0
+    })
 }
 
 /// The smallest of the three components, skipping undefined ones; the first wins ties.
@@ -444,10 +526,18 @@ pub fn score(readings: &Readings, variant: &Variant) -> Result<Scores> {
     } else {
         f64::NAN
     };
-    let (coefficient, p_value) = match variant.structure {
-        Structure::Spearman => (readings.rho_spearman, readings.rho_spearman_p_value),
-        Structure::Pearson => (readings.r_pearson, readings.r_pearson_p_value),
-        Structure::Kendall => (readings.tau_kendall, f64::NAN),
+    let (coefficient, p_value, orientation) = match variant.structure {
+        Structure::Spearman => (
+            readings.rho_spearman,
+            readings.rho_spearman_p_value,
+            readings.orientation_spearman,
+        ),
+        Structure::Pearson => (
+            readings.r_pearson,
+            readings.r_pearson_p_value,
+            readings.orientation_pearson,
+        ),
+        Structure::Kendall => (readings.tau_kendall, f64::NAN, readings.orientation_kendall),
     };
     let (e_mean, c_center) = if variant.weighted {
         (readings.e_mean_weighted, readings.c_center_weighted)
@@ -463,9 +553,9 @@ pub fn score(readings: &Readings, variant: &Variant) -> Result<Scores> {
     let structure = if readings.model_flat {
         0.0
     } else if variant.clipped {
-        clip(coefficient, 0.0, 1.0)
+        oriented_structure(coefficient, orientation, readings.survey_ordered)
     } else {
-        coefficient
+        signed_structure(coefficient, orientation, readings.survey_ordered)
     };
     let (pfs, pfs_with_center) = match (variant.aggregate, variant.clipped) {
         (Aggregate::Arithmetic, _) => (
@@ -489,6 +579,7 @@ pub fn score(readings: &Readings, variant: &Variant) -> Result<Scores> {
         adaptability_ratio: ratio,
         structure_coefficient: coefficient,
         structure_p_value: p_value,
+        orientation_coefficient: orientation,
         accuracy,
         adaptability,
         structure,

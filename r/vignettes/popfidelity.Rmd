@@ -23,8 +23,8 @@ distribution over the answer options:
   survey's do, the ratio of the median pairwise nEMD of the two sides, scored as
   `min(A, 1/A)`;
 - **structure**: the cells that differ in the survey are the ones that differ in
-  the model, the Spearman correlation of the two pairwise-distance vectors,
-  clipped at zero.
+  the model, in the same order: the smaller of two Spearman correlations, of the
+  two pairwise-distance vectors and of the cells' mean answers, clipped at zero.
 
 PFS is their geometric mean, so a model fails as soon as one condition fails.
 

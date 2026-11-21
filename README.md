@@ -25,7 +25,7 @@ conditions:
 | --- | --- | --- |
 | Accuracy | Is each cell's answer distribution close to the survey's? | one minus the mean normalised earth mover's distance |
 | Adaptability | Do the model's cells differ from one another as much as the survey's do? | `min(A, 1/A)` of the ratio of median pairwise distances |
-| Structure | Do the cells that differ in the survey also differ in the model? | Spearman correlation of the pairwise distances, clipped at zero |
+| Structure | Do the cells that differ in the survey also differ in the model, in the same order? | the smaller of two Spearman correlations, of the pairwise distances and of the cell means, clipped at zero |
 
 PFS is their geometric mean, so a model fails as soon as one condition fails. It
 is reported for the pooled population and every demographic subgroup, for paired
@@ -156,14 +156,15 @@ with the packages, so the rest runs from a clone, with commands given from its r
 
 | Example | Survey | Model answers |
 | --- | --- | --- |
-| [toy](examples/toy) | the paper's toy cells | models M1 to M3 |
+| [toy](examples/toy) | the paper's toy cells | models M1 to M4 |
 | [ces](examples/ces) | Cooperative Election Study 2024, 96 cells | qwen3-vl:2b on Ollama, and configurations for six other backends |
 | [twin2k](examples/twin2k) | Twin-2K-500 wave 4, 24 cells | GPT-4.1-mini digital twins and a human retest ceiling |
 | [globalopinionqa](examples/globalopinionqa) | GlobalOpinionQA, 90 countries, fetched at run time | qwen3-vl:2b on Ollama, one country per interview |
 | [machine-bias](examples/machine-bias) | World Values Survey cells | the paper's archived and fine-tuned models |
 
 On the CES, the local model is close to every cell on average but does not order
-the cells as the survey does, so structure binds and PFS stays at 0.30 or below.
+the cells as the survey does, so structure binds: PFS is zero for four of the six
+question and mode pairs and 0.31 at most.
 On Twin-2K-500, people answering the same items again reach PFS 0.95 and the
 digital twins 0.58 to 0.66.
 

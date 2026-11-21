@@ -9,6 +9,12 @@ Python package and the R package.
 
 ### Added
 
+- The scored tables carry `rho_orientation`, the Spearman correlation between the
+  survey's and the model's cell means, beside `rho_structure`. `compare` adds
+  `base_rho_orientation` and its change, and the cell bootstrap and the permutation
+  null report it.
+- The toy example gains model M4, which exchanges the first and the last group: it
+  keeps every pairwise distance and reverses the order of the group means.
 - The elicitation guide documents the backend option `max_top_logprobs` for endpoints
   that return fewer than 20 alternatives, and what such a cap leaves out.
 - The `openai_compatible` backend option `ntp_max_tokens` lets a next-token request
@@ -40,6 +46,17 @@ Python package and the R package.
 
 ### Changed
 
+- Structure includes the orientation term of the revised Population Fidelity paper:
+  `S_struct = max(0, min(rho, rho_orient))`, where `rho_orient` correlates the
+  cells' mean answers `nEMD(p, (1, 0, ..., 0))`. A model that reverses the order of
+  the cells no longer earns structure from its pairwise distances, and a survey
+  whose cells share one mean answer is scored as before. The Pearson and Kendall
+  variants use their statistic for both correlations, the unclipped variant takes
+  the signed minimum, and `round_pairs` rounds the cell means with the pairwise
+  distances. The cell means are summed in NumPy's order, so cells whose means tie
+  in arithmetic rank as they do in the paper's code. `score_structure`, `pfs`,
+  `pfs_with_center` and `binding_component` change wherever `rho_orient` is below
+  `rho`; in the CES example both `economy_retro` rows fall to a PFS of zero.
 - The next-token probe asks its prompts concurrently, up to `backend.concurrency`,
   and its answers become the records of those prompts instead of being asked again
   with the same seed; prompts with stored answers are not asked again for the probe

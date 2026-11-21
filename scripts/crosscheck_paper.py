@@ -43,6 +43,7 @@ COMPARED = (
     "d_llm",
     "adaptability_ratio",
     "rho_structure",
+    "rho_orientation",
     "model_flat",
     "c_center_nemd",
     "score_accuracy",
@@ -57,7 +58,8 @@ COMPARED = (
 PAIRED_COMPARED = (
     *COMPARED,
     *(f"base_{name}" for name in ("e_mean_nemd", "d_llm", "adaptability_ratio", "rho_structure")),
-    *(f"base_{name}" for name in ("c_center_nemd", "score_accuracy", "score_dispersion")),
+    *(f"base_{name}" for name in ("rho_orientation", "c_center_nemd", "score_accuracy")),
+    "base_score_dispersion",
     *(f"base_{name}" for name in ("score_structure", "score_center", "pfs", "pfs_with_center")),
     "base_model_flat",
     "base_binding_term",

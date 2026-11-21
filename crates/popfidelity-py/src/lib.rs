@@ -123,6 +123,7 @@ fn fill_evaluation(row: &Bound<'_, PyDict>, prefix: &str, evaluation: &Evaluatio
     row.set_item(key("adaptability_ratio"), scores.adaptability_ratio)?;
     row.set_item(key("rho_structure"), scores.structure_coefficient)?;
     row.set_item(key("rho_structure_p_value"), scores.structure_p_value)?;
+    row.set_item(key("rho_orientation"), scores.orientation_coefficient)?;
     row.set_item(key("model_flat"), readings.model_flat)?;
     row.set_item(key("c_center_nemd"), scores.c_center)?;
     row.set_item(key("score_accuracy"), scores.accuracy)?;
@@ -638,10 +639,11 @@ fn draws_table<'py>(
     draws: &[popfidelity::Scores],
 ) -> PyResult<Bound<'py, PyDict>> {
     let table = PyDict::new(py);
-    let columns: [(&str, fn(&popfidelity::Scores) -> f64); 9] = [
+    let columns: [(&str, fn(&popfidelity::Scores) -> f64); 10] = [
         ("e_mean_nemd", |scores| scores.e_mean),
         ("adaptability_ratio", |scores| scores.adaptability_ratio),
         ("rho_structure", |scores| scores.structure_coefficient),
+        ("rho_orientation", |scores| scores.orientation_coefficient),
         ("c_center_nemd", |scores| scores.c_center),
         ("score_accuracy", |scores| scores.accuracy),
         ("score_adaptability", |scores| scores.adaptability),

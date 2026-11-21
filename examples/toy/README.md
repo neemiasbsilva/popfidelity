@@ -15,8 +15,18 @@ centre error of 0.2, yet they differ in fidelity:
 
 M1 compresses the differences between cells, M2 keeps them and M3 scrambles which
 cell is which. The **opinion-scale toy** repeats the point on a 101-point scale
-with three groups, as in the paper's Figure 1: a collapsed model, an exaggerated
-one and a swapped one.
+with three groups A, B and C, as in the paper's Figure 1:
+
+| Model | What it does | Accuracy | Adaptability | Structure | PFS |
+| --- | --- | --- | --- | --- | --- |
+| M1 collapsed | gives every group the pooled distribution | 0.927 | 0 | 0 | 0 |
+| M2 exaggerated | pushes the groups apart | 0.933 | 0.599 | 1 | 0.824 |
+| M3 swapped | exchanges B and C | 0.934 | 1 | 0 | 0 |
+| M4 reversed | exchanges A and C | 0.867 | 1 | 0 | 0 |
+
+M4 keeps every pairwise distance, so the correlation of the distances is 1. Its
+group means run in the opposite order, so the orientation correlation is -1 and
+structure is zero; without that term M4 would score 0.95, the highest of the four.
 
 ```bash
 python examples/toy/generate.py
@@ -25,7 +35,8 @@ popfidelity score --survey examples/toy/data/survey_cells.csv \
     --round-pairs 10 --out toy-scores
 ```
 
-`--round-pairs 10` rounds the pairwise distances to ten decimals before ranking,
-which restores the exact ties the examples are built on; floating-point noise
-would otherwise break them. `expected/population.csv` holds the scores at full
-precision, and the Rust, Python and R test suites all check against it.
+`--round-pairs 10` rounds the pairwise distances and the cell means to ten
+decimals before ranking, which restores the exact ties the examples are built on;
+floating-point noise would otherwise break them. `expected/population.csv` holds
+the scores at full precision, and the Rust, Python and R test suites all check
+against it.
