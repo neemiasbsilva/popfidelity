@@ -5,7 +5,7 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
-## [Unreleased]
+## [0.2.0] - 2026-11-21
 
 ### Added
 

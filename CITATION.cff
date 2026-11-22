@@ -6,7 +6,7 @@ message: >-
   you report their measures.
 title: "popfidelity: Population Fidelity of Language-Model Survey Responses"
 type: software
-version: "0.1.2"
+version: "0.2.0"
 license: Apache-2.0
 repository-code: "https://github.com/anonymous/popfidelity"
 url: "https://anonymous.github.io/popfidelity/"
