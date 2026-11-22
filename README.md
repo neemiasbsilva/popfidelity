@@ -34,9 +34,9 @@ with the paper's nine sensitivity specifications.
 
 Beside PFS sits a registry of 126 measures from the literature on synthetic survey
 samples, each with the work it comes from and the work that applied it to language
-models; 66 ship in this release:
+models; 66 ship in release 0.2.0:
 
-| Family | In 0.1 | Examples |
+| Family | In 0.2.0 | Examples |
 | --- | --- | --- |
 | Distances | 23 | nEMD, Wasserstein, total variation, Kullback-Leibler, Jensen-Shannon, Hellinger, Kolmogorov-Smirnov, energy distance, MMD |
 | Alignment scores | 11 | OpinionQA representativeness, steerability and consistency; GlobalOpinionQA similarity; Meister; SimBench; SubPOP with its noise floor; WorldValuesBench curve |
