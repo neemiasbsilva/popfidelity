@@ -5,12 +5,15 @@ import json
 from pathlib import Path
 from types import SimpleNamespace
 
+import numpy as np
 import pandas as pd
 import pytest
 
+from popfidelity.cells import Cells
 from popfidelity.cli import main
 from popfidelity.elicit import TokenUsage, backends, read_config, run
 from popfidelity.elicit.backends import Capabilities
+from popfidelity.uncertainty import bootstrap_difference
 
 from .test_elicit import FakeBackend
 from .test_elicit import write_config as write_fake_config
@@ -145,3 +148,118 @@ def test_aggregate_records_writes_a_provenance_file_beside_the_cells(tmp_path: P
     assert found["cells_sha256"] == sha256(out)
     assert found["config"]["sha256"] == sha256(config)
     assert {"happy/fa.jsonl", "happy/manifest.json"} <= set(found["records_files"])
+
+
+def compare_arguments(repo_root: Path, out: Path, *extra: str) -> list[str]:
+    data = repo_root / "examples" / "twin2k"
+    model = str(data / "data" / "model_cells.csv")
+    return [
+        "compare",
+        "--survey",
+        str(data / "data" / "survey_cells.csv"),
+        "--a",
+        model,
+        "--source-a",
+        "gpt-4.1-mini-persona",
+        "--b",
+        model,
+        "--source-b",
+        "gpt-4.1-mini-demographics",
+        "--questions",
+        str(data / "questions.yaml"),
+        "--facets",
+        str(data / "facets.yaml"),
+        "--min-valid",
+        "20",
+        "--out",
+        str(out),
+        *extra,
+    ]
+
+
+def test_compare_summarises_the_difference_with_an_interval_and_a_binding_flag(
+    repo_root: Path, tmp_path: Path
+) -> None:
+    arguments = compare_arguments(repo_root, tmp_path, "--bootstrap", "300", "--seed", "1")
+    assert main(arguments) == 0
+    summary = pd.read_csv(tmp_path / "comparison.csv")
+    population = summary[summary["group"].eq("population")].set_index("question")
+    carbon = population.loc[["carbon_tax"]].iloc[0]
+    deportations = population.loc[["more_deportations"]].iloc[0]
+    assert carbon["delta_pfs"] == pytest.approx(carbon["pfs_a"] - carbon["pfs_b"])
+    assert (population["ci_low"] <= population["delta_pfs"]).all()
+    assert (population["delta_pfs"] <= population["ci_high"]).all()
+    assert deportations["binding_a"] == "accuracy"
+    assert deportations["binding_b"] == "adaptability"
+    assert bool(deportations["binding_changed"]) is True
+    assert bool(carbon["binding_changed"]) is False
+    assert {"sex", "age", "party"} <= set(summary["group"])
+    paired = pd.read_csv(tmp_path / "paired.csv")
+    assert "delta_pfs_vs_base" in paired.columns
+
+
+def test_compare_without_a_bootstrap_leaves_the_interval_empty(
+    repo_root: Path, tmp_path: Path
+) -> None:
+    assert main(compare_arguments(repo_root, tmp_path)) == 0
+    summary = pd.read_csv(tmp_path / "comparison.csv")
+    assert summary["ci_low"].isna().all()
+    assert summary["delta_pfs"].notna().all()
+
+
+def test_compare_asks_which_source_when_a_table_holds_several(
+    repo_root: Path, tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    data = repo_root / "examples" / "twin2k" / "data"
+    status = main(
+        [
+            "compare",
+            "--survey",
+            str(data / "survey_cells.csv"),
+            "--a",
+            str(data / "model_cells.csv"),
+            "--b",
+            str(data / "model_cells.csv"),
+            "--out",
+            str(tmp_path),
+        ]
+    )
+    assert status == 2
+    assert "holds several sources" in capsys.readouterr().err
+
+
+def test_a_paired_bootstrap_of_a_model_against_itself_has_no_spread() -> None:
+    survey = Cells(
+        labels=("a", "b", "c", "d", "e"),
+        options=("lo", "hi"),
+        shares=np.array([[0.9, 0.1], [0.7, 0.3], [0.5, 0.5], [0.3, 0.7], [0.1, 0.9]]),
+        counts=np.full(5, 40.0),
+    )
+    model = Cells(
+        labels=survey.labels,
+        options=survey.options,
+        shares=np.array([[0.8, 0.2], [0.7, 0.3], [0.6, 0.4], [0.4, 0.6], [0.3, 0.7]]),
+        counts=np.full(5, 40.0),
+    )
+    same = (
+        bootstrap_difference(survey, model, model, draws=200, seed=3)
+        .set_index("metric")
+        .loc[["pfs"]]
+        .iloc[0]
+    )
+    assert same["estimate"] == 0.0
+    assert same["ci_low"] == 0.0
+    assert same["ci_high"] == 0.0
+    flatter = Cells(
+        labels=survey.labels,
+        options=survey.options,
+        shares=np.array([[0.6, 0.4], [0.55, 0.45], [0.5, 0.5], [0.45, 0.55], [0.4, 0.6]]),
+        counts=np.full(5, 40.0),
+    )
+    gap = (
+        bootstrap_difference(survey, model, flatter, draws=200, seed=3)
+        .set_index("metric")
+        .loc[["pfs"]]
+        .iloc[0]
+    )
+    assert gap["ci_low"] > 0.0

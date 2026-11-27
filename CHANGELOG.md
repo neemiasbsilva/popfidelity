@@ -22,6 +22,15 @@ Python package and the R package.
   cells table. `score` embeds it and checks that it still matches the scored file.
 - `popfidelity report` ends with a Provenance section from the manifest, and accepts
   `--manifest` when the manifest is not beside `groups.csv`.
+- `popfidelity compare --survey S --a A --b B` scores two models on the cells they share
+  and writes `comparison.csv`: the difference in PFS for the population and every
+  subgroup, a bootstrap interval with `--bootstrap`, and `binding_changed`, which says
+  whether the limiting component differs between the models. `paired.csv` keeps every
+  component of both. Before, a paired comparison on the command line needed a base
+  condition in the same table (`score --base-source`) and gave no interval.
+- `popfidelity.uncertainty.bootstrap_difference` returns percentile intervals for the
+  score of one model minus another, both resampled on the same cells in every draw. The
+  R package does not have it yet.
 
 ## [0.2.0] - 2026-11-21
 

@@ -83,6 +83,43 @@ def bootstrap(
     return pd.DataFrame(rows)
 
 
+def bootstrap_difference(
+    survey: Cells,
+    first: Cells,
+    second: Cells,
+    variant: Variant = DEFAULT,
+    *,
+    draws: int = 1000,
+    seed: int = 0,
+    confidence: float = 0.95,
+    threads: int | None = None,
+) -> pd.DataFrame:
+    """Percentile intervals for the score of `first` minus that of `second`. Every draw resamples
+    the same cells for both models, so the difference is paired.
+    """
+    survey, first, second = align(survey, first, second)
+    observed = score(survey, first, variant, threads=threads)
+    baseline = score(survey, second, variant, threads=threads)
+    top = _draws("bootstrap", survey, first, variant, draws, seed, threads)
+    bottom = _draws("bootstrap", survey, second, variant, draws, seed, threads)
+    tail = 50.0 * (1.0 - confidence)
+    rows = []
+    for metric in METRICS:
+        change = top[metric] - bottom[metric]
+        finite = change[np.isfinite(change)]
+        low, high = np.percentile(finite, [tail, 100.0 - tail]) if finite.size else (np.nan, np.nan)
+        rows.append(
+            {
+                "metric": metric,
+                "estimate": observed[metric] - baseline[metric],
+                "ci_low": float(low),
+                "ci_high": float(high),
+                "draws": int(finite.size),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
 def permutation_null(
     survey: Cells,
     model: Cells,

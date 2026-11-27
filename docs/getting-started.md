@@ -121,6 +121,25 @@ Provenance section. When the model cells come from `popfidelity aggregate record
 `.provenance.json` file written beside them, with the hashes of the run's records and
 manifests, is carried into the score manifest.
 
+## Compare two models
+
+`compare` scores two models against the same survey on the cells they share and reports
+the difference in PFS, with a bootstrap interval in which both models are resampled on
+the same cells, and whether the limiting component changed:
+
+```bash
+popfidelity compare --survey survey_cells.csv \
+    --a model_cells.csv --source-a gpt-4.1-mini-persona \
+    --b model_cells.csv --source-b gpt-4.1-mini-demographics \
+    --questions questions.yaml --facets facets.yaml \
+    --min-valid 20 --bootstrap 1000 --out comparison
+```
+
+It writes `comparison.csv`, one row per question, subgroup and level with `delta_pfs` (a
+minus b), `ci_low`, `ci_high`, `binding_a`, `binding_b` and `binding_changed`, and
+`paired.csv` with every component of both models. `--a` and `--b` take tables of model
+cells; `--source-a` and `--source-b` pick one `source` when a table holds several.
+
 ## Run the examples
 
 The packages ship only the toy and CES files above. The [examples](examples.md),

@@ -24,7 +24,7 @@ from .metrics import benchmarks, registry
 from .pfs import across_questions, compare, score_cells, score_groups
 from .questions import Question, read_questions
 from .report import markdown
-from .uncertainty import bootstrap
+from .uncertainty import bootstrap, bootstrap_difference
 from .variants import DEFAULT, Variant, variant
 
 if TYPE_CHECKING:
@@ -224,6 +224,125 @@ def command_score(arguments: argparse.Namespace) -> int:
     ]
     print(population[shown].to_string(index=False))
     print(f"wrote {', '.join(written)} to {out}")
+    return 0
+
+
+def _side(
+    path: Path, source: str | None, questions: dict[str, Question] | None
+) -> dict[tuple[tuple[str, str], ...], tuple[dict[str, str], dict[str, Cells]]]:
+    found = [
+        (identity, frame)
+        for identity, frame in _conditions(path)
+        if source is None or identity.get("source") == source
+    ]
+    if not found:
+        raise SpecError(f"{path} has no condition with source {source!r}")
+    if source is None and len({identity.get("source") for identity, _ in found}) > 1:
+        raise SpecError(f"{path} holds several sources; choose one with --source-a or --source-b")
+    return {
+        tuple(sorted((key, value) for key, value in identity.items() if key != "source")): (
+            identity,
+            _cells(frame, questions),
+        )
+        for identity, frame in found
+    }
+
+
+def _members(facets: Facets | None, labels: Sequence[str]) -> dict[tuple[str, str], list[str]]:
+    found = {("population", "all"): list(labels)}
+    if facets is not None:
+        for family in facets.for_cells(labels).families:
+            for level in family.levels:
+                found[(family.name, level)] = [
+                    label
+                    for label, assigned in zip(labels, family.assignment, strict=True)
+                    if assigned == level
+                ]
+    return found
+
+
+def _summary(
+    paired: pd.DataFrame, intervals: dict[tuple[str, str], tuple[float, float]]
+) -> pd.DataFrame:
+    keys = [(group, level) for group, level in zip(paired["group"], paired["level"], strict=True)]
+    return pd.DataFrame(
+        {
+            **{column: paired[column] for column in paired.columns if column in IDENTITY_COLUMNS},
+            "question": paired["question"],
+            "group": paired["group"],
+            "level": paired["level"],
+            "n_cells": paired["n_cells"],
+            "pfs_a": paired["pfs"],
+            "pfs_b": paired["base_pfs"],
+            "delta_pfs": paired["delta_pfs_vs_base"],
+            "ci_low": [intervals[key][0] if key in intervals else float("nan") for key in keys],
+            "ci_high": [intervals[key][1] if key in intervals else float("nan") for key in keys],
+            "binding_a": paired["binding_component"],
+            "binding_b": paired["base_binding_component"],
+            "binding_changed": paired["binding_component"].fillna("")
+            != paired["base_binding_component"].fillna(""),
+        }
+    )
+
+
+def command_compare(arguments: argparse.Namespace) -> int:
+    questions = _questions(arguments.questions)
+    survey = _cells(read_table(arguments.survey), questions)
+    chosen = _variants(arguments.variant)
+    main_variant = (chosen or [DEFAULT])[0]
+    first = _side(arguments.a, arguments.source_a, questions)
+    second = _side(arguments.b, arguments.source_b, questions)
+    full: list[pd.DataFrame] = []
+    summaries: list[pd.DataFrame] = []
+    for key, (identity, models) in first.items():
+        if key not in second:
+            raise SpecError(f"{arguments.b} has no condition to pair with {identity}")
+        partner = second[key][1]
+        for name, model in models.items():
+            if name not in survey or name not in partner:
+                raise SpecError(f"question {name!r} is not in the survey and both models")
+            reference, other = survey[name], partner[name]
+            if arguments.min_valid and model.counts is not None and other.counts is not None:
+                reference, kept = retain(
+                    reference, {"a": model, "b": other}, min_valid=arguments.min_valid
+                )
+                model, other = kept["a"], kept["b"]
+            facets = _facets(arguments, reference.labels)
+            labels = {"question": name, **{k: v for k, v in identity.items() if k != "source"}}
+            paired = compare(reference, model, other, facets, variants=chosen, identity=labels)
+            full.append(paired)
+            rows = paired[paired["variant"].eq(main_variant.name)] if chosen else paired
+            intervals: dict[tuple[str, str], tuple[float, float]] = {}
+            if arguments.bootstrap:
+                common = [
+                    label
+                    for label in reference.labels
+                    if label in set(model.labels) & set(other.labels)
+                ]
+                for found, members in _members(facets, common).items():
+                    drawn = bootstrap_difference(
+                        reference.subset(members),
+                        model.subset(members),
+                        other.subset(members),
+                        main_variant,
+                        draws=arguments.bootstrap,
+                        seed=arguments.seed,
+                    )
+                    low, high = drawn.loc[
+                        drawn["metric"].eq("pfs"), ["ci_low", "ci_high"]
+                    ].to_numpy(dtype=float)[0]
+                    intervals[found] = (float(low), float(high))
+            summaries.append(_summary(rows, intervals))
+    out: Path = arguments.out
+    write_table(pd.concat(full, ignore_index=True), out / "paired.csv")
+    summary = pd.concat(summaries, ignore_index=True)
+    write_table(summary, out / "comparison.csv")
+    population = summary[summary["group"].eq("population")]
+    print(population.to_string(index=False))
+    print(
+        f"wrote paired.csv and comparison.csv to {out}; "
+        f"a is {arguments.source_a or arguments.a}, b is {arguments.source_b or arguments.b}"
+    )
     return 0
 
 
@@ -450,6 +569,22 @@ def parser() -> argparse.ArgumentParser:
     scoring.add_argument("--seed", type=int, default=0)
     scoring.add_argument("--out", type=Path, default=Path("scores"))
     scoring.set_defaults(handler=command_score)
+
+    comparing = commands.add_parser("compare", help="compare two models against the same survey")
+    comparing.add_argument("--survey", type=Path, required=True)
+    comparing.add_argument("--a", type=Path, required=True)
+    comparing.add_argument("--b", type=Path, required=True)
+    comparing.add_argument("--source-a", default=None)
+    comparing.add_argument("--source-b", default=None)
+    comparing.add_argument("--questions", type=Path, default=None)
+    comparing.add_argument("--facets", type=Path, default=None)
+    comparing.add_argument("--facets-table", type=Path, default=None)
+    comparing.add_argument("--variant", nargs="*", default=None)
+    comparing.add_argument("--min-valid", type=int, default=0)
+    comparing.add_argument("--bootstrap", type=int, default=0)
+    comparing.add_argument("--seed", type=int, default=0)
+    comparing.add_argument("--out", type=Path, default=Path("comparison"))
+    comparing.set_defaults(handler=command_compare)
 
     aggregation = commands.add_parser("aggregate", help="build cell distributions")
     targets = aggregation.add_subparsers(dest="target", required=True)
