@@ -6,6 +6,7 @@ import shutil
 import sys
 from collections.abc import Sequence
 from dataclasses import replace
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import TYPE_CHECKING
 
@@ -14,6 +15,7 @@ import pandas as pd
 from . import _core
 from .aggregate import record_cells, retain, survey_cells
 from .cells import Cells
+from .elicit.runner import file_sha256
 from .errors import FidelityError, SpecError
 from .examples import path, synthetic, toy
 from .facets import Facets, read_facets
@@ -85,6 +87,65 @@ def _cells(frame: pd.DataFrame, questions: dict[str, Question] | None) -> dict[s
     }
 
 
+def _retained(
+    reference: Cells, model: Cells, min_valid: int
+) -> tuple[Cells, Cells, dict[str, object]]:
+    counts = dict(zip(model.labels, model.counts, strict=True)) if model.counts is not None else {}
+    missing = sorted(set(reference.labels) - set(model.labels))
+    few = sorted(
+        label
+        for label in reference.labels
+        if min_valid and counts.get(label, min_valid) < min_valid
+    )
+    note: dict[str, object] = {
+        "survey_cells": len(reference.labels),
+        "model_cells": len(model.labels),
+        "min_valid": min_valid,
+        "dropped_not_in_model": missing,
+        "dropped_below_min_valid": few,
+    }
+    if min_valid and model.counts is not None:
+        reference, kept = retain(reference, {"model": model}, min_valid=min_valid)
+        model = kept["model"]
+    note["scored_cells"] = len(set(reference.labels) & set(model.labels))
+    return reference, model, note
+
+
+def _input(path: Path | None) -> dict[str, str] | None:
+    return None if path is None else {"path": str(path), "sha256": file_sha256(path)}
+
+
+def _write_score_manifest(
+    arguments: argparse.Namespace, out: Path, retention: list[dict[str, object]], written: list[str]
+) -> None:
+    sidecar = arguments.model.with_name(arguments.model.name + ".provenance.json")
+    model_provenance = None
+    if sidecar.exists():
+        model_provenance = json.loads(sidecar.read_text(encoding="utf-8"))
+        model_provenance["matches_model_file"] = model_provenance.get(
+            "cells_sha256"
+        ) == file_sha256(arguments.model)
+    manifest = {
+        "library_version": _core.version(),
+        "created_at": datetime.now(UTC).isoformat(timespec="seconds"),
+        "arguments": {
+            key: value
+            for key, value in vars(arguments).items()
+            if key not in {"handler", "command"}
+        },
+        "inputs": {
+            name: _input(getattr(arguments, name))
+            for name in ("survey", "model", "questions", "facets", "facets_table")
+        },
+        "model_provenance": model_provenance,
+        "retention": retention,
+        "written": written,
+    }
+    (out / "score_manifest.json").write_text(
+        json.dumps(manifest, indent=2, ensure_ascii=False, default=str) + "\n", encoding="utf-8"
+    )
+
+
 def command_score(arguments: argparse.Namespace) -> int:
     questions = _questions(arguments.questions)
     survey = _cells(read_table(arguments.survey), questions)
@@ -98,6 +159,7 @@ def command_score(arguments: argparse.Namespace) -> int:
     out: Path = arguments.out
     groups: list[pd.DataFrame] = []
     paired: list[pd.DataFrame] = []
+    retention: list[dict[str, object]] = []
     cells: list[pd.DataFrame] = []
     intervals: list[pd.DataFrame] = []
     base = arguments.base_source
@@ -105,10 +167,8 @@ def command_score(arguments: argparse.Namespace) -> int:
         for name, model in models.items():
             if name not in survey:
                 raise SpecError(f"the survey table has no question {name!r}")
-            reference = survey[name]
-            if arguments.min_valid and model.counts is not None:
-                reference, kept = retain(reference, {"model": model}, min_valid=arguments.min_valid)
-                model = kept["model"]
+            reference, model, note = _retained(survey[name], model, arguments.min_valid)
+            retention.append({"question": name, **identity, **note})
             facets = _facets(arguments, reference.labels)
             labels = {"question": name, **identity}
             groups.append(score_groups(reference, model, facets, variants=chosen, identity=labels))
@@ -144,6 +204,8 @@ def command_score(arguments: argparse.Namespace) -> int:
     if intervals:
         write_table(pd.concat(intervals, ignore_index=True), out / "bootstrap.csv")
         written.append("bootstrap.csv")
+    _write_score_manifest(arguments, out, retention, written)
+    written.append("score_manifest.json")
     population = table[table["group"].eq("population")]
     shown = [
         column
@@ -182,6 +244,30 @@ def command_aggregate_survey(arguments: argparse.Namespace) -> int:
     return 0
 
 
+def _write_aggregate_provenance(
+    config: ElicitConfig, arguments: argparse.Namespace, out: Path
+) -> None:
+    root = config.records / config.run
+    files = {
+        path.relative_to(root).as_posix(): file_sha256(path)
+        for path in sorted(root.rglob("*"))
+        if path.suffix in {".jsonl", ".json"}
+    }
+    provenance = {
+        "library_version": _core.version(),
+        "run": config.run,
+        "replicate": config.replicate,
+        "config": _input(arguments.config),
+        "questions": _input(config.questions),
+        "respondents": _input(config.respondents),
+        "records_directory": str(root),
+        "records_files": files,
+        "cells_sha256": file_sha256(out),
+    }
+    sidecar = out.with_name(out.name + ".provenance.json")
+    sidecar.write_text(json.dumps(provenance, indent=2) + "\n", encoding="utf-8")
+
+
 def command_aggregate_records(arguments: argparse.Namespace) -> int:
     from .elicit import profile_ids, read_config
     from .elicit.records import read_records
@@ -209,6 +295,7 @@ def command_aggregate_records(arguments: argparse.Namespace) -> int:
     if not built:
         raise SpecError(f"no records under {config.records / config.run}")
     write_table(pd.concat(built, ignore_index=True), arguments.out)
+    _write_aggregate_provenance(config, arguments, arguments.out)
     print(f"wrote model cells of run {config.run} to {arguments.out}")
     return 0
 
@@ -293,7 +380,11 @@ def command_elicit(arguments: argparse.Namespace) -> int:
 
 
 def command_report(arguments: argparse.Namespace) -> int:
-    text = markdown(read_table(arguments.groups), title=arguments.title)
+    manifest_path = arguments.manifest or arguments.groups.with_name("score_manifest.json")
+    manifest = (
+        json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else None
+    )
+    text = markdown(read_table(arguments.groups), title=arguments.title, manifest=manifest)
     if arguments.out is None:
         print(text)
     else:
@@ -386,6 +477,7 @@ def parser() -> argparse.ArgumentParser:
 
     reporting = commands.add_parser("report", help="write a Markdown summary of a groups table")
     reporting.add_argument("--groups", type=Path, required=True)
+    reporting.add_argument("--manifest", type=Path, default=None)
     reporting.add_argument("--title", default="Population fidelity")
     reporting.add_argument("--out", type=Path, default=None)
     reporting.set_defaults(handler=command_report)

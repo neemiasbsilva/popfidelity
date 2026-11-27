@@ -13,6 +13,15 @@ Python package and the R package.
   limiting component: adaptability says whether the model flattens or exaggerates the
   differences between groups, structure whether the order of the groups or their
   separation fails.
+- `popfidelity score` writes `score_manifest.json`: the sha256 of its input files, the
+  library version, the arguments, and per question and condition the survey cells
+  dropped because the model lacks them or has fewer than `--min-valid` valid answers.
+  Before, those cells left the scores without a trace.
+- `popfidelity aggregate records` writes `<out>.provenance.json`: the run, the hashes of
+  the configuration, the respondents and every record and manifest file, and of the
+  cells table. `score` embeds it and checks that it still matches the scored file.
+- `popfidelity report` ends with a Provenance section from the manifest, and accepts
+  `--manifest` when the manifest is not beside `groups.csv`.
 
 ## [0.2.0] - 2026-11-21
 

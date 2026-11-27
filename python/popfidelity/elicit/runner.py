@@ -153,7 +153,7 @@ def _now() -> str:
     return datetime.now(UTC).isoformat(timespec="seconds")
 
 
-def _file_digest(path: os.PathLike[str] | str) -> str:
+def file_sha256(path: os.PathLike[str] | str) -> str:
     with open(path, "rb") as handle:
         return hashlib.file_digest(handle, "sha256").hexdigest()
 
@@ -467,7 +467,7 @@ def run(
                 "respondents": os.path.relpath(
                     config.respondents, store.manifest_path(name).parent
                 ),
-                "respondents_sha256": _file_digest(config.respondents),
+                "respondents_sha256": file_sha256(config.respondents),
                 "respondent_sample": len(people),
                 "context_columns": [item.column for item in config.context],
                 "library_version": _core.version(),

@@ -113,7 +113,13 @@ popfidelity report --groups scores/groups.csv --out scores/report.md
 ```
 
 `score` writes `groups.csv`, `cells.csv` and `overall.csv`, plus `paired.csv` with
-`--base-source` and `bootstrap.csv` with `--bootstrap`.
+`--base-source` and `bootstrap.csv` with `--bootstrap`. It also writes
+`score_manifest.json`: the sha256 of every input file, the library version, the
+arguments, and the survey cells dropped for each question and condition, absent from the
+model or below `--min-valid`. `report` reads it from beside `groups.csv` and ends with a
+Provenance section. When the model cells come from `popfidelity aggregate records`, the
+`.provenance.json` file written beside them, with the hashes of the run's records and
+manifests, is carried into the score manifest.
 
 ## Run the examples
 
