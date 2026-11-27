@@ -5,6 +5,15 @@ All notable changes to popfidelity are listed here. The format follows
 [Semantic Versioning](https://semver.org/). One version covers the Rust core, the
 Python package and the R package.
 
+## [Unreleased]
+
+### Added
+
+- `popfidelity report` adds a plain-language verdict under each table, from the
+  limiting component: adaptability says whether the model flattens or exaggerates the
+  differences between groups, structure whether the order of the groups or their
+  separation fails.
+
 ## [0.2.0] - 2026-11-21
 
 ### Added

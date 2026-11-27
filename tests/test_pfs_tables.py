@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import pytest
@@ -141,3 +143,38 @@ def test_cell_table_labels_quality_bands_right_closed() -> None:
     table = pf.score_cells(survey, model, question="q")
     assert table["quality_band"].tolist() == ["very good", "very bad"]
     assert table["question"].tolist() == ["q", "q"]
+
+
+def test_report_verdict_names_the_direction_of_an_adaptability_failure() -> None:
+    from popfidelity.report import verdict
+
+    flat = pd.Series({"binding_component": "adaptability", "adaptability_ratio": 0.4})
+    loud = pd.Series({"binding_component": "adaptability", "adaptability_ratio": 1.55})
+    assert "flattens" in verdict(flat)
+    assert "exaggerates" in verdict(loud)
+
+
+def test_report_verdict_tells_a_reversed_order_from_wrong_groups() -> None:
+    from popfidelity.report import verdict
+
+    base = {"binding_component": "structure", "model_flat": False}
+    reversed_order = pd.Series({**base, "rho_structure": 0.9, "rho_orientation": -0.8})
+    wrong_groups = pd.Series({**base, "rho_structure": 0.1, "rho_orientation": 0.8})
+    flat = pd.Series({**base, "model_flat": True})
+    assert "orders the groups differently" in verdict(reversed_order)
+    assert "do not differ in the model" in verdict(wrong_groups)
+    assert "same answers" in verdict(flat)
+    accuracy = pd.Series({"binding_component": "accuracy", "score_accuracy": 0.5})
+    assert "far from the survey's" in verdict(accuracy)
+    assert "too few cells" in verdict(pd.Series({"binding_component": None}))
+    fine = pd.Series({"binding_component": "adaptability", "score_adaptability": 0.96})
+    assert verdict(fine).startswith("No failure")
+
+
+def test_report_adds_a_verdict_to_each_population_row(repo_root: Path) -> None:
+    from popfidelity.report import markdown
+
+    groups = pd.read_csv(repo_root / "examples" / "twin2k" / "results" / "groups.csv")
+    text = markdown(groups[groups["question"].eq("carbon_tax")])
+    assert "gpt-4.1-mini-demographics: Adaptability binds" in text
+    assert "flattens the differences" in text
