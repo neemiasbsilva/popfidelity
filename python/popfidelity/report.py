@@ -1,6 +1,7 @@
 from __future__ import annotations
 
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
+from typing import Any
 
 import pandas as pd
 
@@ -69,8 +70,43 @@ def _verdicts(frame: pd.DataFrame, identity: Sequence[str], extra: Sequence[str]
     return "\n".join(lines)
 
 
-def markdown(groups: pd.DataFrame, *, title: str = "Population fidelity", worst: int = 5) -> str:
-    """A short Markdown report: the population rows, then the subgroups with the lowest PFS."""
+def provenance(manifest: Mapping[str, Any]) -> str:
+    """The inputs, version and dropped cells behind a result, from a `score_manifest.json`."""
+    lines = [f"- popfidelity {manifest['library_version']}, scored {manifest['created_at']}."]
+    for name, item in manifest["inputs"].items():
+        if item is not None:
+            lines.append(f"- {name}: `{item['path']}` (sha256 {item['sha256'][:12]})")
+    notes = manifest["retention"]
+    missing = sum(len(note["dropped_not_in_model"]) for note in notes)
+    few = sum(len(note["dropped_below_min_valid"]) for note in notes)
+    scored = sum(note["scored_cells"] for note in notes)
+    lines.append(
+        f"- Cells: {scored} scored over {len(notes)} question and condition pairs; "
+        f"{missing} survey cells dropped as absent from the model, {few} for fewer than "
+        f"{notes[0]['min_valid']} valid answers."
+        if notes
+        else "- Cells: none scored."
+    )
+    run = manifest.get("model_provenance")
+    if run is not None:
+        status = "matches" if run.get("matches_model_file") else "does NOT match"
+        lines.append(
+            f"- Elicitation run `{run['run']}`: {len(run['records_files'])} record files hashed "
+            f"in `{run['records_directory']}`; the cells table {status} the scored file."
+        )
+    return "\n".join(lines)
+
+
+def markdown(
+    groups: pd.DataFrame,
+    *,
+    title: str = "Population fidelity",
+    worst: int = 5,
+    manifest: Mapping[str, Any] | None = None,
+) -> str:
+    """A short Markdown report: the population rows, then the subgroups with the lowest PFS,
+    and the provenance of the run when its manifest is given.
+    """
     identity = [
         column
         for column in ("question", "source", "model", "mode", "variant")
@@ -86,6 +122,8 @@ def markdown(groups: pd.DataFrame, *, title: str = "Population fidelity", worst:
         parts += ["", f"## The {worst} subgroups with the lowest PFS", ""]
         parts.append(_table(lowest, [*identity, "group", "level", "n_cells", *COMPONENTS]))
         parts += ["", _verdicts(lowest, identity, ("group", "level"))]
+    if manifest is not None:
+        parts += ["", "## Provenance", "", provenance(manifest)]
     parts += [
         "",
         "PFS is the geometric mean of accuracy, adaptability and structure "
